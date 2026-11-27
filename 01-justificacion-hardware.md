@@ -311,7 +311,7 @@ Con picos de corriente que no superan los $20\text{–}22\,\text{A}$ durante tra
 | **Velocidad Dinámica** | **Alta:** Con manivela de $50\,\text{mm}$ a $45\,\text{RPM}$ produce velocidades lineales instantáneas $> 235\,\text{mm/s}$. | **Baja/Media:** Modelos comerciales asequibles operan entre $15$ y $45\,\text{mm/s}$. Velocidades $> 150\,\text{mm/s}$ requieren husillos de bolas de paso largo con costos prohibitivos. |
 | **Torque y Cargas Dinámicas** | Soporta choques dinámicos e inercias angulares elevadas mediante el conjunto corona-sinfín en baño de aceite. | Elevada fuerza axial estática, pero alta vulnerabilidad a pandeo y fatiga de guías ante esfuerzos cortantes o flexión. |
 | **Complejidad Mecánica** | Requiere diseño de biela/manivela, eje de salida con chavetero y rótulas esféricas (*rod ends*). | Montaje cinemático directo entre dos horquillas; no obstante, requiere holguras axiales mayores. |
-| **Costo Comercial (por eje)** | **Bajo:** Entre $\$1,700$ y $\$2,500\,\text{MXN}$ por conjunto motorreductor. | **Elevado:** Actuadores lineales dinámicos específicos para simulación oscilan entre $\$6,000$ y $\$12,000\,\text{MXN}$. |
+| **Costo Comercial (por eje)** | **Bajo:** Entre 1,700 y 2,500 MXN por conjunto motorreductor. | **Elevado:** Actuadores lineales dinámicos específicos para simulación oscilan entre 6,000 y 12,000 MXN. |
 
 *Tabla 1: Comparativa técnica y económica entre soluciones de accionamiento para simuladores 2DOF.*
 
