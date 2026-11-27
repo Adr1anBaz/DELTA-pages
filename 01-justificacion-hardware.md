@@ -473,7 +473,7 @@ $$\mathbf{t_{\text{total, Pitch}} \approx 38\text{–}59\,\text{ms}}$$
       <strong>Universidad Iberoamericana Ciudad de México</strong> · Ingeniería Mecatrónica y Sistemas Ciberfísicos
     </div>
     <div>
-      <a href="{{ '/02-guia-publicacion-github-pages/' | relative_url }}">Siguiente: Guía de Publicación en GitHub Pages →</a>
+      <a href="{{ '/docs/practicas/' | relative_url }}">Siguiente: Prácticas →</a>
     </div>
   </div>
 </div>

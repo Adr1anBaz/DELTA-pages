@@ -49,18 +49,6 @@ El proyecto **DELTA** es un simulador de dinámica vehicular desarrollado en el 
     </div>
   </div>
 
-  <div class="latex-box" style="margin: 0;">
-    <div class="latex-box-title">
-      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E00034" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-      Publicación y Despliegue
-    </div>
-    <p style="margin: 0; font-size: 0.95rem; color: #444;">
-      Estructura lista para compilar y alojar en <strong>GitHub Pages</strong> usando la plantilla académica <em>Just the Docs</em> con la identidad gráfica oficial de la <strong>Universidad Iberoamericana CDMX</strong>.
-    </p>
-    <div style="margin-top: 1rem;">
-      <a href="{{ '/02-guia-publicacion-github-pages/' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Guía de Publicación →</a>
-    </div>
-  </div>
 </div>
 
 ---
@@ -73,8 +61,7 @@ El proyecto **DELTA** es un simulador de dinámica vehicular desarrollado en el 
    - **Memoria de Cálculo y Validación Dinámica:** Especificaciones de carga, límites operativos, cinemática de frenada crítica, momentos de inercia, torques estáticos y dinámicos en KaTeX, factor de seguridad, validación de motorreductores 200W NMRV040 y tabla comparativa contra actuadores lineales.
    - **Análisis de Latencia PC → Control → Movimiento:** Presupuesto temporal extremo a extremo de lazo cerrado para los ejes de *Pitch* y *Roll*.
 
-2. **[Guía de Publicación en GitHub Pages]({{ '/02-guia-publicacion-github-pages/' | relative_url }}):**
-   - Procedimiento paso a paso para desplegar esta documentación técnica directamente desde el repositorio en GitHub Pages.
+2. **[Prácticas]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
 
 ---
 
