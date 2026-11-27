@@ -45,7 +45,7 @@ El proyecto **DELTA** es un simulador de dinámica vehicular desarrollado en el 
       Extracción directa desde la memoria compartida de Assetto Corsa (100–333 Hz), filtrado de <em>tilt-coordination</em> para la traslación de aceleraciones lineales en inclinaciones angulares de pitch y roll.
     </p>
     <div style="margin-top: 1rem;">
-      <a href="{{ '/01-justificacion-hardware/#3-aproximación-analítica-de-latencia-end-to-end-pc--control--posición-deseada' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Ver Análisis de Latencia →</a>
+      <a href="{{ '/01-justificacion-hardware/#4-aproximación-analítica-de-latencia-end-to-end-pc-rightarrow-control-rightarrow-posición-deseada' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Ver Análisis de Latencia →</a>
     </div>
   </div>
 
