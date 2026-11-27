@@ -1,0 +1,315 @@
+/* ==========================================================================
+   ESTILOS PERSONALIZADOS - JUST THE DOCS (UNIVERSIDAD IBEROAMERICANA CDMX)
+   Paleta: Rojo Ibero (#E00034), Blanco (#ffffff), Acentos (#FFD5DE, #b00028)
+   ========================================================================== */
+
+/* === HEADER (barra superior) === */
+.site-header {
+  background-color: #E00034 !important;
+}
+.site-title, .site-nav a {
+  color: #ffffff !important;
+}
+
+/* === ENLACES EN CONTENIDO === */
+:root {
+  --link-color: #E00034;
+  --ibero-red: #E00034;
+  --ibero-dark-red: #b00028;
+  --ibero-light-red: #FFD5DE;
+  --ibero-soft-bg: #fff5f7;
+}
+
+a, a:visited {
+  color: var(--link-color);
+}
+a {
+  text-decoration-color: rgba(224, 0, 52, 0.4);
+}
+a:hover {
+  color: var(--ibero-dark-red);
+  text-decoration-color: rgba(176, 0, 40, 0.6);
+}
+a:focus {
+  outline: 2px solid var(--ibero-light-red);
+  outline-offset: 2px;
+}
+
+/* === SIDEBAR ROJO COMPLETO === */
+.side-bar,
+.side-bar .site-nav,
+.side-bar .nav-list {
+  background-color: #E00034 !important;
+}
+
+/* Título del sitio en el sidebar */
+.side-bar .site-title {
+  color: #ffffff !important;
+  font-weight: 600;
+  font-size: 1.35rem;
+  letter-spacing: -0.3px;
+  display: flex;
+  align-items: center;
+}
+
+/* Logo en la barra superior / sidebar */
+.site-logo,
+.site-title img {
+  height: 32px;
+  width: auto;
+  vertical-align: middle;
+  margin-right: .65rem;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.15));
+}
+
+@media (max-width: 600px) {
+  .site-logo,
+  .site-title img {
+    height: 26px;
+  }
+}
+
+/* Enlaces del sidebar */
+.nav-list .nav-list-link,
+.nav-list .nav-list-link:visited {
+  color: #ffffff !important;
+}
+.nav-list .nav-list-link,
+.nav-list .nav-list-link.active,
+.nav-list .nav-list-link:hover {
+  background: none !important;
+}
+.nav-list .nav-list-link.active {
+  color: #ffffff !important;
+  font-weight: 600;
+  background-color: rgba(255, 255, 255, 0.20) !important;
+}
+.nav-list .nav-list-link:hover {
+  color: #FFD5DE !important;
+  background-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+/* Flechas (chevrons) del menú */
+.nav-list-expander,
+.nav-list-expander svg {
+  color: #ffffff !important;
+  stroke: #ffffff !important;
+  fill: none !important;
+}
+.nav-list-expander:hover,
+.nav-list-expander:hover svg {
+  color: #FFD5DE !important;
+  stroke: #FFD5DE !important;
+}
+
+/* Footer del sidebar */
+.side-bar .site-footer {
+  color: #ffffff !important;
+}
+.side-bar .site-footer a,
+.side-bar .site-footer a:visited {
+  color: #FFD5DE !important;
+  text-decoration-color: rgba(255, 213, 222, 0.6);
+}
+.side-bar .site-footer a:hover {
+  color: #ffffff !important;
+  text-decoration-color: #ffffff;
+}
+
+/* Menú móvil */
+#menu-toggle + label,
+.menu-label,
+.menu-button,
+.menu-icon,
+.menu-icon svg,
+.site-header .menu-icon,
+.site-header .menu-button {
+  color: #ffffff !important;
+  fill:  #ffffff !important;
+  stroke:#ffffff !important;
+}
+#menu-toggle:focus + label,
+.menu-button:focus {
+  outline: 2px solid #FFD5DE;
+  outline-offset: 2px;
+}
+
+/* Breadcrumbs (migas de pan) */
+.breadcrumbs li a, .breadcrumbs li a:visited {
+  color: #E00034;
+}
+.breadcrumbs li a:hover {
+  color: #b00028;
+}
+
+/* Contenido Principal */
+.page-content {
+  background-color: #ffffff;
+  color: #2b2b2b;
+  font-size: 1rem;
+  line-height: 1.68;
+}
+
+/* Encabezados con estilo formal */
+.main-content h1 {
+  color: #1a1a1a;
+  border-bottom: 2.5px solid #E00034;
+  padding-bottom: 0.4rem;
+  margin-top: 1.8rem;
+  margin-bottom: 1.2rem;
+}
+.main-content h2 {
+  color: #2c2c2c;
+  border-left: 4px solid #E00034;
+  padding-left: 0.65rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.9rem;
+}
+.main-content h3 {
+  color: #3d3d3d;
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+/* Botones y Badges */
+.btn-ibero {
+  display: inline-block;
+  background-color: #E00034;
+  color: #ffffff !important;
+  padding: 0.5rem 1.1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(224, 0, 52, 0.2);
+}
+.btn-ibero:hover {
+  background-color: #b00028;
+  color: #ffffff !important;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(176, 0, 40, 0.3);
+}
+
+.badge-ibero {
+  display: inline-block;
+  background-color: #FFD5DE;
+  color: #920022;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.2rem 0.55rem;
+  border-radius: 4px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Tablas con diseño profesional */
+.main-content table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1.5rem 0;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.main-content table th {
+  background-color: #E00034;
+  color: #ffffff;
+  font-weight: 600;
+  text-align: left;
+  padding: 0.75rem 1rem;
+  border: 1px solid #d0002f;
+}
+.main-content table td {
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #eaecef;
+  border-right: 1px solid #eaecef;
+  vertical-align: top;
+}
+.main-content table tr:nth-child(even) td {
+  background-color: #fafbfc;
+}
+.main-content table tr:hover td {
+  background-color: #fff2f5;
+}
+
+/* === CAJAS LATEX / MEMORIA TÉCNICA === */
+.latex-box {
+  background: #ffffff;
+  border: 1px solid #e1e4e8;
+  border-left: 5px solid #E00034;
+  border-radius: 6px;
+  padding: 1.25rem 1.5rem;
+  margin: 1.5rem 0;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+.latex-box.accent-box {
+  background: #fff8f9;
+  border-color: #ffd0da;
+  border-left: 5px solid #E00034;
+}
+.latex-box-title {
+  font-weight: 700;
+  color: #E00034;
+  font-size: 1.05rem;
+  margin-bottom: 0.6rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Contenedores de Ecuaciones KaTeX */
+.katex-display {
+  background: #fbfbfc;
+  padding: 0.85rem 1.2rem;
+  border-radius: 6px;
+  border: 1px solid #edeef0;
+  margin: 1rem 0 !important;
+  overflow-x: auto;
+  overflow-y: hidden;
+}
+.katex {
+  font-size: 1.08em;
+}
+
+/* Diagramas e Imágenes con Zoom */
+.schematic-wrapper {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1rem;
+  margin: 1.8rem 0;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+.schematic-img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 4px;
+  transition: transform 0.3s ease;
+  cursor: zoom-in;
+}
+.schematic-img:hover {
+  transform: scale(1.015);
+}
+.schematic-caption {
+  margin-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #6c757d;
+  font-style: italic;
+}
+
+/* Footer institucional */
+.custom-footer {
+  margin-top: 3.5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #e5e7eb;
+  color: #6B7280;
+  font-size: 0.92rem;
+}
+.custom-footer a,
+.custom-footer a:visited {
+  color: #E00034;
+}
+.custom-footer a:hover {
+  color: #b00028;
+}

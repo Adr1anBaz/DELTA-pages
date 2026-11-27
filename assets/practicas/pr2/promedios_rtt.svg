@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="570" viewBox="0 0 1000 570">
+<rect width="100%" height="100%" fill="white"/>
+<text x="500.0" y="35" text-anchor="middle" font-family="Arial" font-size="24" font-weight="700" fill="#1F2937">Promedio de RTT por experimento</text>
+<line x1="90" y1="445.0" x2="965" y2="445.0" stroke="#D9DEE7" stroke-width="1"/>
+<text x="80" y="449.0" text-anchor="end" font-family="Arial" font-size="12" fill="#1F2937">0</text>
+<line x1="90" y1="370.0" x2="965" y2="370.0" stroke="#D9DEE7" stroke-width="1"/>
+<text x="80" y="374.0" text-anchor="end" font-family="Arial" font-size="12" fill="#1F2937">7,705</text>
+<line x1="90" y1="295.0" x2="965" y2="295.0" stroke="#D9DEE7" stroke-width="1"/>
+<text x="80" y="299.0" text-anchor="end" font-family="Arial" font-size="12" fill="#1F2937">15,409</text>
+<line x1="90" y1="220.0" x2="965" y2="220.0" stroke="#D9DEE7" stroke-width="1"/>
+<text x="80" y="224.0" text-anchor="end" font-family="Arial" font-size="12" fill="#1F2937">23,114</text>
+<line x1="90" y1="145.0" x2="965" y2="145.0" stroke="#D9DEE7" stroke-width="1"/>
+<text x="80" y="149.0" text-anchor="end" font-family="Arial" font-size="12" fill="#1F2937">30,819</text>
+<line x1="90" y1="70.0" x2="965" y2="70.0" stroke="#D9DEE7" stroke-width="1"/>
+<text x="80" y="74.0" text-anchor="end" font-family="Arial" font-size="12" fill="#1F2937">38,523</text>
+<rect x="108.0" y="139.3" width="89.1" height="305.7" fill="#3B6EA8" rx="4"/>
+<text x="152.6" y="131.3" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">31,403</text>
+<text x="152.6" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 152.6 502)">1 blue</text>
+<rect x="215.1" y="421.3" width="89.1" height="23.7" fill="#F28E2B" rx="4"/>
+<text x="259.7" y="413.3" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">2,439</text>
+<text x="259.7" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 259.7 502)">1 wifi</text>
+<rect x="322.2" y="136.1" width="89.1" height="308.9" fill="#3B6EA8" rx="4"/>
+<text x="366.8" y="128.1" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">31,738</text>
+<text x="366.8" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 366.8 502)">1m blue</text>
+<rect x="429.4" y="436.9" width="89.1" height="8.1" fill="#F28E2B" rx="4"/>
+<text x="473.9" y="428.9" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">831</text>
+<text x="473.9" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 473.9 502)">1m wifi</text>
+<rect x="536.5" y="110.2" width="89.1" height="334.8" fill="#3B6EA8" rx="4"/>
+<text x="581.1" y="102.2" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">34,396</text>
+<text x="581.1" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 581.1 502)">10m blue</text>
+<rect x="643.6" y="434.9" width="89.1" height="10.1" fill="#F28E2B" rx="4"/>
+<text x="688.2" y="426.9" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">1,040</text>
+<text x="688.2" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 688.2 502)">10m wifi</text>
+<rect x="750.8" y="159.6" width="89.1" height="285.4" fill="#3B6EA8" rx="4"/>
+<text x="795.3" y="151.6" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">29,314</text>
+<text x="795.3" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 795.3 502)">obs blue</text>
+<rect x="857.9" y="360.3" width="89.1" height="84.7" fill="#F28E2B" rx="4"/>
+<text x="902.4" y="352.3" text-anchor="middle" font-family="Arial" font-size="12" fill="#1F2937">8,700</text>
+<text x="902.4" y="502" text-anchor="middle" font-family="Arial" font-size="13" fill="#1F2937" transform="rotate(-35 902.4 502)">obs wifi</text>
+<text x="22" y="257.5" text-anchor="middle" font-family="Arial" font-size="15" fill="#1F2937" transform="rotate(-90 22 257.5)">RTT promedio (us)</text>
+<rect x="755" y="528" width="14" height="14" fill="#3B6EA8"/><text x="775" y="540" font-family="Arial" font-size="13" fill="#1F2937">Bluetooth</text>
+<rect x="865" y="528" width="14" height="14" fill="#F28E2B"/><text x="885" y="540" font-family="Arial" font-size="13" fill="#1F2937">WiFi</text>
+</svg>

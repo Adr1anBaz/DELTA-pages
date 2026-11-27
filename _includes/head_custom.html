@@ -1,0 +1,41 @@
+<link rel="stylesheet" href="{{ '/assets/css/custom.css' | relative_url }}">
+<link rel="icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+<link rel="shortcut icon" type="image/png" href="{{ '/assets/img/favicon.png' | relative_url }}">
+<link rel="apple-touch-icon" href="{{ '/assets/img/favicon.png' | relative_url }}">
+
+<!-- KaTeX support for rendering LaTeX math formulas -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css" crossorigin="anonymous">
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.js" crossorigin="anonymous"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/contrib/auto-render.min.js" crossorigin="anonymous"></script>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // 1. Inyectar logotipo de la Universidad Ibero
+    const titleLink = document.querySelector('.site-title');
+    if (titleLink && !titleLink.querySelector('img')) {
+      const img = document.createElement('img');
+      img.src = "{{ '/assets/img/logotipo.png' | relative_url }}";
+      img.alt = "Universidad Iberoamericana CDMX";
+      img.className = "site-logo";
+      titleLink.prepend(img);
+    }
+
+    // 2. Renderizar expresiones KaTeX
+    const renderKatex = () => {
+      if (typeof renderMathInElement === 'function') {
+        renderMathInElement(document.body, {
+          delimiters: [
+            {left: '$$', right: '$$', display: true},
+            {left: '$', right: '$', display: false},
+            {left: '\\(', right: '\\)', display: false},
+            {left: '\\[', right: '\\]', display: true}
+          ],
+          throwOnError: false
+        });
+      } else {
+        setTimeout(renderKatex, 100);
+      }
+    };
+    renderKatex();
+  });
+</script>
