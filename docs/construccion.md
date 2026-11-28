@@ -15,7 +15,7 @@ La construcción de DELTA comenzó con perfiles de aluminio, piezas de unión y 
 <div class="latex-box">
   <div class="latex-box-title">Autoría del diseño mecánico de partida</div>
   <p>El diseño original no es nuestro. Tomamos como referencia la tesis de <strong>Lluís Castella Delgado</strong>, <em>Design and Assembly of a 2-DOF Motion Simulator for Racing Applications</em>, presentada en la EPSEM en enero de 2025, bajo la dirección de la Dra. Mª Dolors Riera Colom.</p>
-  <p>El equipo DELTA construyó y adaptó su propio prototipo a partir de esa referencia. Nuestro montaje tiene cambios respecto al diseño de la tesis; no presentamos la estructura original como un diseño de nuestra autoría.</p>
+  <p>En DELTA usamos esa referencia para construir el prototipo e hicimos adaptaciones durante el montaje y la integración.</p>
   <p><a href="https://drive.google.com/file/d/1WvyUTJh59SUTz-m-xBVwfGI4Lh5N3Nhg/view?usp=sharing" target="_blank" rel="noopener noreferrer">Consultar la tesis de referencia</a></p>
 </div>
 
