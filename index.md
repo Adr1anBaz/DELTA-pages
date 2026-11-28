@@ -38,6 +38,19 @@ El proyecto **DELTA** es un simulador de dinámica vehicular desarrollado en el 
 
   <div class="latex-box" style="margin: 0;">
     <div class="latex-box-title">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E00034" stroke-width="2"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+      Gabinete y Evidencia Electrónica
+    </div>
+    <p style="margin: 0; font-size: 0.95rem; color: #444;">
+      Memoria de fabricación física, diseño CAD y CNC de PCBs, integración en acrílico cortado con láser, cableado industrial con conectores GX-16 y evidencia en video.
+    </p>
+    <div style="margin-top: 1rem;">
+      <a href="{{ '/02-gabinete-control-electronica/' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Ver Gabinete y Evidencia →</a>
+    </div>
+  </div>
+
+  <div class="latex-box" style="margin: 0;">
+    <div class="latex-box-title">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E00034" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
       Telemetría Hard Real-Time
     </div>
@@ -48,7 +61,6 @@ El proyecto **DELTA** es un simulador de dinámica vehicular desarrollado en el 
       <a href="{{ '/01-justificacion-hardware/#4-aproximación-analítica-de-latencia-end-to-end-pc-rightarrow-control-rightarrow-posición-deseada' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Ver Análisis de Latencia →</a>
     </div>
   </div>
-
 </div>
 
 ---
@@ -61,7 +73,13 @@ El proyecto **DELTA** es un simulador de dinámica vehicular desarrollado en el 
    - **Memoria de Cálculo y Validación Dinámica:** Especificaciones de carga, límites operativos, cinemática de frenada crítica, momentos de inercia, torques estáticos y dinámicos en KaTeX, factor de seguridad, validación de motorreductores 200W NMRV040 y tabla comparativa contra actuadores lineales.
    - **Análisis de Latencia PC → Control → Movimiento:** Presupuesto temporal extremo a extremo de lazo cerrado para los ejes de *Pitch* y *Roll*.
 
-2. **[Prácticas]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
+2. **[Gabinete de Control y Evidencia Electrónica]({{ '/02-gabinete-control-electronica/' | relative_url }}):**
+   - **Contexto del Proyecto y Comportamiento del Sistema:** Arquitectura dual-core FreeRTOS, lazo PID a 1 kHz y desacoplamiento de telemetría.
+   - **Selección de Componentes:** Criterios técnicos de fuentes 24V, puentes H BTS7960, encoders AS5600, sondas térmicas DS18B20 y conectores GX-16/XT60.
+   - **Etapas de Desarrollo:** Diseño CAD, manufactura CNC de PCBs, modelado 3D, corte láser CO2 de acrílico y arnés de cableado.
+   - **Evidencia Visual y Registro Audiovisual:** Galería de 16 fotografías técnicas y 8 videos documentando corte láser, pruebas en banco, caracterización de motorreductores, paro de emergencia, tacómetro LED y respuesta en cabina.
+
+3. **[Prácticas]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
 
 ---
 
