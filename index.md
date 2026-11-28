@@ -16,6 +16,8 @@ permalink: /
   </p>
 </div>
 
+El diseño mecánico de partida es de Lluís Castella Delgado (2025). El equipo DELTA lo tomó como referencia y construyó un prototipo con adaptaciones, descritas en [Construcción del simulador]({{ '/construccion/' | relative_url }}).
+
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.2rem; margin: 1.8rem 0;">
   <div class="latex-box" style="margin: 0;">
     <div class="latex-box-title">
@@ -53,6 +55,13 @@ permalink: /
     </p>
     <div style="margin-top: 1rem;">
       <a href="{{ '/01-justificacion-hardware/#4-aproximación-analítica-de-latencia-end-to-end-pc-rightarrow-control-rightarrow-posición-deseada' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Ver Análisis de Latencia →</a>
+    </div>
+  </div>
+  <div class="latex-box" style="margin: 0;">
+    <div class="latex-box-title">Construcción del simulador</div>
+    <p style="margin: 0; font-size: 0.95rem; color: #444;">Fotos y videos del trabajo en el taller, desde la preparación de los perfiles hasta los ensayos con usuario y realidad virtual.</p>
+    <div style="margin-top: 1rem;">
+      <a href="{{ '/construccion/' | relative_url }}" class="btn-ibero" style="font-size: 0.85rem; padding: 0.35rem 0.8rem;">Ver avances de construcción</a>
     </div>
   </div>
 </div>
@@ -492,6 +501,8 @@ A continuación se presentan los registros en video de las pruebas funcionales d
    - **Análisis de Latencia PC → Control → Movimiento:** Presupuesto temporal extremo a extremo de lazo cerrado para los ejes de *Pitch* y *Roll*.
 
 2. **[Prácticas de Sistemas Embebidos]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
+
+3. **[Construcción del simulador]({{ '/construccion/' | relative_url }}):** Fabricación, ensamble y ensayos del prototipo, con crédito al diseño de referencia y un video de la secuencia completa.
 
 ---
 

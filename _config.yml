@@ -39,3 +39,4 @@ exclude:
   - "voice_control"
   - "physical_rail"
   - "persistence"
+  - "fotos_sim"

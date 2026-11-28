@@ -20,6 +20,65 @@
   --ibero-soft-bg: #fff5f7;
 }
 
+/* Evidencias de construcción: mismo ancho, color y ritmo que la documentación. */
+.build-evidence {
+  margin: 1.4rem 0;
+  padding: 0.75rem;
+  border: 1px solid #e7e7e7;
+  border-radius: 6px;
+  background: #fff;
+  min-width: 0;
+}
+.build-evidence img,
+.build-evidence video {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 36rem;
+  object-fit: contain;
+  border-radius: 3px;
+}
+.build-evidence video {
+  background: #171717;
+}
+.build-evidence figcaption {
+  margin-top: 0.65rem;
+  color: #555;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.build-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  align-items: start;
+}
+.build-gallery .build-evidence {
+  margin: 0.5rem 0 1rem;
+}
+.build-supplement {
+  margin: 1.25rem 0;
+  padding: 0.8rem 1rem;
+  border-left: 3px solid var(--ibero-red);
+  background: var(--ibero-soft-bg);
+}
+.build-supplement summary {
+  cursor: pointer;
+  font-weight: 500;
+}
+@media (max-width: 600px) {
+  .build-gallery {
+    grid-template-columns: 1fr;
+  }
+  .build-evidence {
+    padding: 0.5rem;
+  }
+  .build-evidence img,
+  .build-evidence video {
+    max-height: 70vh;
+  }
+}
+
 a, a:visited {
   color: var(--link-color);
 }
