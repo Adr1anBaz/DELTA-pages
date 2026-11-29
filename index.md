@@ -60,10 +60,11 @@ permalink: /
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #0366d6;">
       <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Jose Adrian Bazaldua Huerta</div>
       <div style="display: inline-block; background: #f1f8ff; color: #0366d6; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c8e1ff;">
-        Líder de Manufactura y Componentes de Transmisión
+        Líder de Manufactura, Prototipado 3D y Transmisión
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Manufactura y ensamble estructural de perfiles y soporte del simulador.</li>
+        <li>Prototipado rápido de piezas mecánicas mediante modelado CAD 3D e impresión 3D (FDM).</li>
         <li>Desarrollo y maquinado de brazos de manivela y barras de sujeción (push-rods).</li>
         <li>Montaje, pruebas mecánicas de articulaciones rótula y rigidez estructural.</li>
       </ul>
