@@ -47,7 +47,7 @@ permalink: /
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #2ea44f;">
       <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Elías Santiago Jiménez Hernández</div>
       <div style="display: inline-block; background: #f0fff4; color: #22863a; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c3e6cb;">
-        Ingeniería y Manufactura Mecánica / Estructural
+        Líder de Manufactura Mecánica y Estructura
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Manufactura, ensamble y ajuste de la estructura del chasis móvil.</li>
@@ -60,7 +60,7 @@ permalink: /
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #0366d6;">
       <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Jose Adrian Bazaldua Huerta</div>
       <div style="display: inline-block; background: #f1f8ff; color: #0366d6; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c8e1ff;">
-        Ingeniería de Manufactura y Componentes de Transmisión
+        Líder de Manufactura y Componentes de Transmisión
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Manufactura y ensamble estructural de perfiles y soporte del simulador.</li>
@@ -73,7 +73,7 @@ permalink: /
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #6f42c1;">
       <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Fernando Pérez González</div>
       <div style="display: inline-block; background: #fbf5ff; color: #6f42c1; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #e2d1f9;">
-        Desarrollo de Software y Telemetría de Simulación
+        Líder de Software y Telemetría de Simulación
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Conexión e integración con la API de telemetría de Assetto Corsa.</li>
