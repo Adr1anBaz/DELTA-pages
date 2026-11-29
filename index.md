@@ -65,7 +65,8 @@ permalink: /
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Manufactura y ensamble estructural de perfiles y soporte del simulador.</li>
         <li>Prototipado rápido de piezas mecánicas mediante modelado CAD 3D e impresión 3D (FDM).</li>
-        <li>Desarrollo y maquinado de brazos de manivela y barras de sujeción (push-rods).</li>
+        <li>Diseño y preparación de piezas para corte láser de acero CNC (placas de refuerzo, manivelas y soportes).</li>
+        <li>Desarrollo y ensamble de brazos de manivela y barras de sujeción (push-rods).</li>
         <li>Montaje, pruebas mecánicas de articulaciones rótula y rigidez estructural.</li>
       </ul>
     </div>
