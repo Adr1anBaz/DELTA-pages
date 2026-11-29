@@ -6,7 +6,7 @@ description: "Documentación oficial del proyecto DELTA: Simulador de carreras 2
 permalink: /
 ---
 
-<div style="text-align: center; margin: 1.5rem 0 2rem 0;">
+<div style="text-align: center; margin: 1.5rem 0 1.2rem 0;">
   <span class="badge-ibero">Universidad Iberoamericana CDMX</span>
   <h1 style="border: none; margin-top: 0.8rem; margin-bottom: 0.4rem; font-size: 2.3rem; color: #1a1a1a;">
     Proyecto DELTA · Simulador 2DOF
@@ -14,6 +14,76 @@ permalink: /
   <p style="font-size: 1.15rem; color: #555; max-width: 780px; margin: 0 auto;">
     Plataforma de movimiento de 2 Grados de Libertad (<em>Pitch</em> y <em>Roll</em>) acoplada a telemetría de alta frecuencia de Assetto Corsa con arquitectura de control embebido en tiempo real y gabinete electrónico industrializado.
   </p>
+</div>
+
+<!-- ========================================== -->
+<!-- INTEGRANTES Y ROLES DEL PROYECTO           -->
+<!-- ========================================== -->
+<div class="latex-box" style="margin: 1.5rem 0 2rem 0; border-left: 5px solid #E00034; background: #fafafa;">
+  <div class="latex-box-title" style="font-size: 1.15rem; font-weight: 700; color: #1a1a1a; display: flex; align-items: center; gap: 8px;">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#E00034" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    Equipo de Desarrollo y Roles de Ingeniería
+  </div>
+  <p style="font-size: 0.92rem; color: #555; margin: 0.4rem 0 1rem 0;">
+    Distribución de responsabilidades y especialidades técnicas para el diseño, manufactura, control y software del simulador DELTA 2DOF:
+  </p>
+  <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem;">
+    
+    <!-- SEBASTIAN -->
+    <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #E00034;">
+      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Sebastian de Jesus Enguilo Ruiz</div>
+      <div style="display: inline-block; background: #fff0f2; color: #E00034; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #ffd1d8;">
+        Líder de Electrónica, Control y Cinemática 2DOF
+      </div>
+      <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
+        <li>Diseño de arquitectura y selección de componentes electrónicos.</li>
+        <li>Dimensionamiento de motores NMRV040 y componentes mecánicos base 2DOF.</li>
+        <li>Diseño CAD/CNC, manufactura e integración del gabinete de control con sensado (AS5600, NTC, ACS712).</li>
+        <li>Desarrollo e implementación de la ley de control PID en lazo cerrado @ 1 kHz en FreeRTOS ESP32.</li>
+      </ul>
+    </div>
+
+    <!-- ELIAS SANTIAGO -->
+    <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #2ea44f;">
+      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Elías Santiago Jiménez Hernández</div>
+      <div style="display: inline-block; background: #f0fff4; color: #22863a; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c3e6cb;">
+        Ingeniería y Manufactura Mecánica / Estructural
+      </div>
+      <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
+        <li>Manufactura, ensamble y ajuste de la estructura del chasis móvil.</li>
+        <li>Montaje ergonómico y fijación de asiento de carreras y plataforma del piloto.</li>
+        <li>Fabricación y maquinado de piezas mecánicas estructurales, base y anclajes.</li>
+      </ul>
+    </div>
+
+    <!-- JOSE ADRIAN -->
+    <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #0366d6;">
+      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Jose Adrian Bazaldua Huerta</div>
+      <div style="display: inline-block; background: #f1f8ff; color: #0366d6; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c8e1ff;">
+        Ingeniería de Manufactura y Componentes de Transmisión
+      </div>
+      <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
+        <li>Manufactura y ensamble estructural de perfiles y soporte del simulador.</li>
+        <li>Desarrollo y maquinado de brazos de manivela y barras de sujeción (push-rods).</li>
+        <li>Montaje, pruebas mecánicas de articulaciones rótula y rigidez estructural.</li>
+      </ul>
+    </div>
+
+    <!-- FERNANDO -->
+    <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #6f42c1;">
+      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Fernando Pérez González</div>
+      <div style="display: inline-block; background: #fbf5ff; color: #6f42c1; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #e2d1f9;">
+        Desarrollo de Software y Telemetría de Simulación
+      </div>
+      <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
+        <li>Conexión e integración con la API de telemetría de Assetto Corsa.</li>
+        <li>Extracción de aceleraciones y velocidad angular (Pitch/Roll) en tiempo real.</li>
+        <li>Implementación del puente de comunicación MQTT y pruebas del sistema en planta.</li>
+        <li>Mapeo de telemetría a consignas (targets angulares) y creación de panel interactivo de pruebas.</li>
+      </ul>
+    </div>
+
+  </div>
 </div>
 
 El diseño mecánico de partida es de Lluís Castella Delgado (2025). El equipo DELTA lo tomó como referencia y construyó un prototipo con adaptaciones, descritas en [Construcción del simulador]({{ '/construccion/' | relative_url }}).

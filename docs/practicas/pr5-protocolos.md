@@ -6,6 +6,9 @@ nav_order: 5
 
 # Protocolos de Comunicación entre dos ESP32
 
+**Integrantes:** Sebastian de Jesus Enguilo Ruiz · Jose Adrian Bazaldua Huerta  
+*Universidad Iberoamericana CDMX*
+
 ## Objetivo
 
 Comparar la latencia de cuatro protocolos cableados entre dos ESP32: UART, I2C, SPI y 1-Wire. Para cada alternativa se realizaron **1000 mensajes** y se registró la latencia promedio reportada por el firmware, con el fin de relacionar la arquitectura del bus con su uso posible en un sistema ciberfísico como DELTA.

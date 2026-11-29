@@ -6,6 +6,9 @@ nav_order: 2
 
 # Práctica 2: RTT WiFi vs Bluetooth
 
+**Integrantes:** Sebastian de Jesus Enguilo Ruiz · Jose Adrian Bazaldua Huerta  
+*Universidad Iberoamericana CDMX*
+
 ## Objetivo y método
 
 Se comparó el tiempo de ida y vuelta (*round-trip time*, RTT) de WiFi y Bluetooth en cuatro escenarios: base, a 1 metro, a 10 metros y con obstáculo. Cada registro conserva las mediciones en microsegundos (µs); también se muestra el promedio convertido a milisegundos (ms) para facilitar la comparación.

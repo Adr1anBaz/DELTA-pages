@@ -6,6 +6,9 @@ nav_order: 3
 
 # Práctica 3: Publicación de temperatura con MQTT
 
+**Integrantes:** Sebastian de Jesus Enguilo Ruiz · Jose Adrian Bazaldua Huerta  
+*Universidad Iberoamericana CDMX*
+
 ## Objetivo
 
 Implementar y comprobar una comunicación MQTT local en la que un programa publica mediciones de temperatura y otro las recibe mediante un broker Mosquitto. La práctica verifica el uso del tópico `curso/equipo01/temperatura` con calidad de servicio QoS 1.

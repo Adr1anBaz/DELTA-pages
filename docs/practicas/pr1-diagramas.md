@@ -6,6 +6,9 @@ nav_order: 1
 
 # Práctica 1: Diagramas de bloques del simulador 2DOF
 
+**Integrantes:** Sebastian de Jesus Enguilo Ruiz · Jose Adrian Bazaldua Huerta  
+*Universidad Iberoamericana CDMX*
+
 ## Objetivo
 
 Elaborar el esquema eléctrico y el diagrama de bloques funcional del simulador 2DOF para identificar sus etapas de alimentación, control, potencia, sensado y seguridad.

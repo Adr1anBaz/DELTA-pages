@@ -6,6 +6,9 @@ nav_order: 4
 
 # Práctica: Lectura y escritura de sensores con Firestore
 
+**Integrantes:** Sebastian de Jesus Enguilo Ruiz · Jose Adrian Bazaldua Huerta  
+*Universidad Iberoamericana CDMX*
+
 ## Objetivo
 
 Implementar y comprobar una API REST con Flask que consulte y agregue sensores en Cloud Firestore. La práctica expone un inventario mediante el recurso `/inventario`: una petición GET lo lee y una petición POST incorpora un nuevo registro a la colección `sensores`.

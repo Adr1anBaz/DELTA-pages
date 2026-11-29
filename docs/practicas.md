@@ -6,7 +6,10 @@ has_children: true
 
 # Prácticas
 
-Colección de prácticas de sistemas embebidos y protocolos de comunicación.
+**Integrantes:** Sebastian de Jesus Enguilo Ruiz · Jose Adrian Bazaldua Huerta  
+*Universidad Iberoamericana CDMX · Sistemas Embebidos y Control*
+
+Colección de prácticas de laboratorio, caracterización de sistemas embebidos y protocolos de comunicación.
 
 - [Diagramas de bloques]({{ '/docs/practicas/pr1-diagramas/' | relative_url }})
 - [RTT WiFi vs Bluetooth]({{ '/docs/practicas/pr2-rtt/' | relative_url }})
