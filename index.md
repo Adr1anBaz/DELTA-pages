@@ -155,37 +155,53 @@ El proyecto **DELTA** es un simulador de movimiento de **2 Grados de Libertad (2
 ```mermaid
 flowchart LR
     subgraph PC["Estación de Simulación (PC)"]
+        direction TB
         AC["Assetto Corsa<br/>(Telemetría 60-100 Hz)"] --> App["Python / Web Dashboard<br/>(Filtros Washout + UI)"]
     end
 
     subgraph Gabinete["Gabinete de Control Electrónico DELTA"]
         direction TB
         subgraph ESP["ESP32 Dual-Core (FreeRTOS)"]
+            direction TB
             C0["Core 0 (PRO_CPU)<br/>WiFi / MQTT / Serial<br/>DS18B20 / LED Strip"]
-            C1["Core 1 (APP_CPU)<br/>Lazo Crítico PID (1 kHz)<br/>Lectura I2C Fast-Mode (400 kHz)<br/>PWM 20 kHz"]
+            C1["Core 1 (APP_CPU)<br/>Lazo Crítico PID (1 kHz)<br/>I2C Fast-Mode (400 kHz) · PWM 20 kHz"]
         end
-        PWR["2x Fuentes Conmutadas 24V DC"] --> BTS1["Driver BTS7960 (M1)"]
-        PWR --> BTS2["Driver BTS7960 (M2)"]
-        C1 -->|PWM + EN| BTS1
-        C1 -->|PWM + EN| BTS2
+        PWR["2x Fuentes Conmutadas 24V DC"]
+        BTS1["Driver BTS7960 (M1)"]
+        BTS2["Driver BTS7960 (M2)"]
+        PWR --> BTS1
+        PWR --> BTS2
+        C1 -->|"PWM + EN"| BTS1
+        C1 -->|"PWM + EN"| BTS2
     end
 
     subgraph Plataforma["Chasis y Mecánica 2DOF"]
+        direction TB
         M1["Motorreductor NMRV040 #1 (200W)"]
         M2["Motorreductor NMRV040 #2 (200W)"]
         S1["Encoder AS5600 #1"]
         S2["Encoder AS5600 #2"]
         LED["Tacómetro WS2815"]
-        BTS1 --> M1
-        BTS2 --> M2
         M1 -.-> S1
         M2 -.-> S2
-        S1 -->|I2C Bus 1| C1
-        S2 -->|I2C Bus 2| C1
-        C0 -->|Datos RMT| LED
     end
 
-    App <-->|USB-C (Web Serial) / MQTT| C0
+    App <-->|"USB-C (Web Serial) / MQTT"| C0
+    BTS1 --> M1
+    BTS2 --> M2
+    S1 -->|"I2C Bus 1"| C1
+    S2 -->|"I2C Bus 2"| C1
+    C0 -->|"Datos RMT"| LED
+
+    style AC fill:#fff5f7,stroke:#E00034,stroke-width:1.5px
+    style App fill:#fff5f7,stroke:#E00034,stroke-width:1.5px
+    style C0 fill:#f1f5f9,stroke:#334155,stroke-width:1.5px
+    style C1 fill:#fff0f2,stroke:#E00034,stroke-width:2px
+    style PWR fill:#fef3c7,stroke:#d97706,stroke-width:1.5px
+    style BTS1 fill:#e0f2fe,stroke:#0284c7,stroke-width:1.5px
+    style BTS2 fill:#e0f2fe,stroke:#0284c7,stroke-width:1.5px
+    style M1 fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px
+    style M2 fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px
 ```
 
 ### Comportamiento Operativo del Sistema
@@ -224,10 +240,16 @@ El desarrollo del gabinete electrónico siguió una metodología iterativa divid
 
 ```mermaid
 flowchart TD
-    E1["Etapa 1: Diseño CAD de PCBs a Medida<br/>(Separación de Potencia y Señal)"] --> E2["Etapa 2: Fabricación CNC por Aislamiento<br/>(Fresado de Pistas y Perforado de Vías)"]
-    E2 --> E3["Etapa 3: Modelado 3D y Corte Láser<br/>(Chasis Modular y Gabinete de Acrílico)"]
-    E3 --> E4["Etapa 4: Ensamble Mecatrónico y Cableado<br/>(Conectores GX-16, XT60 y Enrutamiento)"]
-    E4 --> E5["Etapa 5: Pruebas en Banco y Sintonización PID<br/>(Validación de Latencia y Paro de Emergencia)"]
+    E1["<b>Etapa 1:</b> Diseño CAD de PCBs a Medida<br/>(Separación de Potencia y Señal)"] --> E2["<b>Etapa 2:</b> Fabricación CNC por Aislamiento<br/>(Fresado de Pistas y Perforado de Vías)"]
+    E2 --> E3["<b>Etapa 3:</b> Modelado 3D y Corte Láser<br/>(Chasis Modular y Gabinete de Acrílico)"]
+    E3 --> E4["<b>Etapa 4:</b> Ensamble Mecatrónico y Cableado<br/>(Conectores GX-16, XT60 y Enrutamiento)"]
+    E4 --> E5["<b>Etapa 5:</b> Pruebas en Banco y Sintonización PID<br/>(Validación de Latencia y Paro de Emergencia)"]
+
+    style E1 fill:#fff5f7,stroke:#E00034,stroke-width:1.5px
+    style E2 fill:#f8fafc,stroke:#334155,stroke-width:1.5px
+    style E3 fill:#f8fafc,stroke:#334155,stroke-width:1.5px
+    style E4 fill:#f8fafc,stroke:#334155,stroke-width:1.5px
+    style E5 fill:#E00034,stroke:#b00028,stroke-width:2px,color:#ffffff
 ```
 
 ### Etapa 1: Diseño CAD y Ruteado de Circuitos Impresos

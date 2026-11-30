@@ -18,9 +18,14 @@ Elaborar el esquema eléctrico y el diagrama de bloques funcional del simulador 
 El esquema eléctrico reúne las conexiones de alimentación, control y potencia del simulador; el diagrama funcional resume el recorrido de las señales entre el equipo anfitrión, el controlador y los actuadores.
 
 <div class="schematic-wrapper">
-  <a href="{{ '/assets/img/esquema_general_simulador.png' | relative_url }}" target="_blank" title="Clic para ampliar el esquema eléctrico">
-    <img src="{{ '/assets/img/esquema_general_simulador.png' | relative_url }}" alt="Esquema eléctrico general del simulador 2DOF" class="schematic-img">
-  </a>
+  <div style="position: relative; width: 100%; height: 0; padding-top: 100.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 0.4em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;">
+    <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+      src="https://www.canva.com/design/DAHV2gOspq4/JMNL5Z--DPvOk06uLMACOQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+    </iframe>
+  </div>
+  <div style="margin-bottom: 0.5rem; font-size: 0.88rem;">
+    <a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHV2gOspq4&#x2F;JMNL5Z--DPvOk06uLMACOQ&#x2F;view?utm_content=DAHV2gOspq4&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Diagrama simulador 2DOF</a> de SEBASTIAN DE JESUS ENGUILO RUIZ
+  </div>
   <div class="schematic-caption">
     <strong>Figura 1:</strong> Esquema eléctrico y de conexionado del simulador 2DOF, con fuentes de 24 V, paro de emergencia, control, potencia y sensores.
   </div>

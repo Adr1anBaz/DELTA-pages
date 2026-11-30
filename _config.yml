@@ -17,6 +17,10 @@ just_the_docs:
     - "assets/css/custom.css"
   footer_content: "Universidad Iberoamericana Ciudad de México · Departamento de Ingenierías · Proyecto DELTA"
 
+# Renderizado nativo de diagramas Mermaid en Just the Docs
+mermaid:
+  version: "10.9.1"
+
 search_enabled: true
 search:
   heading_level: 3

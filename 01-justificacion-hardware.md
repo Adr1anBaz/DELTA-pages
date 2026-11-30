@@ -31,9 +31,14 @@ Proyecto DELTA · Plataforma de Movimiento 2DOF (*Pitch* y *Roll*)
 El siguiente diagrama esquemático representa la arquitectura electrónica integral del simulador de movimiento 2DOF, ilustrando las conexiones desde la acometida de corriente alterna hasta las etapas de potencia, control embebido, sensores e iluminación dinámica.
 
 <div class="schematic-wrapper">
-  <a href="{{ '/assets/img/esquema_general_simulador.png' | relative_url }}" target="_blank" title="Clic para ampliar diagrama en alta resolución">
-    <img src="{{ '/assets/img/esquema_general_simulador.png' | relative_url }}" alt="Diagrama Esquemático General del Simulador 2DOF" class="schematic-img">
-  </a>
+  <div style="position: relative; width: 100%; height: 0; padding-top: 100.0000%; padding-bottom: 0; box-shadow: 0 2px 8px 0 rgba(63,69,81,0.16); margin-top: 0.4em; margin-bottom: 0.9em; overflow: hidden; border-radius: 8px; will-change: transform;">
+    <iframe loading="lazy" style="position: absolute; width: 100%; height: 100%; top: 0; left: 0; border: none; padding: 0; margin: 0;"
+      src="https://www.canva.com/design/DAHV2gOspq4/JMNL5Z--DPvOk06uLMACOQ/view?embed" allowfullscreen="allowfullscreen" allow="fullscreen">
+    </iframe>
+  </div>
+  <div style="margin-bottom: 0.5rem; font-size: 0.88rem;">
+    <a href="https:&#x2F;&#x2F;www.canva.com&#x2F;design&#x2F;DAHV2gOspq4&#x2F;JMNL5Z--DPvOk06uLMACOQ&#x2F;view?utm_content=DAHV2gOspq4&amp;utm_campaign=designshare&amp;utm_medium=embeds&amp;utm_source=link" target="_blank" rel="noopener">Diagrama simulador 2DOF</a> de SEBASTIAN DE JESUS ENGUILO RUIZ
+  </div>
   <div class="schematic-caption">
     <strong>Figura 1:</strong> Esquema eléctrico y de conexionado integral del simulador 2DOF DELTA (Fuentes conmutadas 24V, E-Stop, drivers BTS7960, motorreductores NMRV040, ESP32 con aislamiento galvánico ADuM3160, encoders AS5600, sondas térmicas DS18B20 y rieles auxiliares).
   </div>
@@ -329,29 +334,33 @@ En un simulador con grados de libertad físicos, la latencia total del lazo cerr
 
 A continuación se modela la cadena analítica de propagación temporal desde la extracción del paquete de física en Assetto Corsa hasta que la plataforma alcanza la orientación deseada en los ejes de **Roll (balanceo)** y **Pitch (cabeceo)**.
 
-```
-[Assetto Corsa] (100–333 Hz)
-      │
-      ▼  Δt₁ ≈ 3.0–5.0 ms (Shared Memory Poll)
-[PC: MCE & Filtro Tilt]
-      │
-      ▼  Δt₂ ≈ 0.5–1.0 ms (Cálculo cinemático en CPU)
-[UART/USB con ADuM3160] (115200–250000 baud)
-      │
-      ▼  Δt₃ ≈ 0.8–1.5 ms (Transmisión paquete binario)
-[ESP32: Core 0 / Core 1]
-      │
-      ▼  Δt₄ ≈ 1.0 ms (Lazo de Control PID a 1000 Hz)
-[BTS7960 Drivers] (PWM 20 kHz)
-      │
-      ▼  Δt₅ ≈ 0.05 ms (Conmutación MOSFET)
-[Constante Eléctrica τₑ = L/R]
-      │
-      ▼  Δt₆ ≈ 1.5–2.5 ms (Subida de corriente en inductancia del motor)
-[Respuesta Mecánica y Aceleración]
-      │
-      ▼  Δt₇ (Dinámica del chasis hasta posición objetivo)
-[POSICIÓN DESEADA ALCANZADA (Roll / Pitch)]
+```mermaid
+flowchart TD
+    AC["<b>Assetto Corsa</b><br/>Motor de física (100–333 Hz)"]
+    PC["<b>PC: MCE &amp; Filtro Tilt</b><br/>Cinemática inversa y washout"]
+    USB["<b>UART / USB con ADuM3160</b><br/>Aislamiento galvánico (115200–250000 baud)"]
+    ESP["<b>ESP32: Core 0 / Core 1</b><br/>Control embebido FreeRTOS"]
+    DRV["<b>Drivers BTS7960</b><br/>Puente H · PWM 20 kHz"]
+    ELEC["<b>Constante Eléctrica τe = L/R</b><br/>Devanado del motor DC 24 V"]
+    MECH["<b>Respuesta Mecánica y Aceleración</b><br/>Motorreductor NMRV040 40:1"]
+    POS["<b>POSICIÓN DESEADA ALCANZADA</b><br/>Orientación física (Roll / Pitch)"]
+
+    AC -->|"Δt₁ ≈ 3.0–5.0 ms<br/>(Shared Memory Poll)"| PC
+    PC -->|"Δt₂ ≈ 0.5–1.0 ms<br/>(Cálculo cinemático en CPU)"| USB
+    USB -->|"Δt₃ ≈ 0.8–1.5 ms<br/>(Transmisión paquete binario)"| ESP
+    ESP -->|"Δt₄ ≈ 1.0 ms<br/>(Lazo de Control PID a 1000 Hz)"| DRV
+    DRV -->|"Δt₅ ≈ 0.05 ms<br/>(Conmutación MOSFET)"| ELEC
+    ELEC -->|"Δt₆ ≈ 1.5–2.5 ms<br/>(Subida de corriente en inductancia)"| MECH
+    MECH -->|"Δt₇<br/>(Dinámica del chasis hasta objetivo)"| POS
+
+    style AC fill:#fff5f7,stroke:#E00034,stroke-width:2px,color:#1a1a1a
+    style PC fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
+    style USB fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
+    style ESP fill:#fff0f2,stroke:#E00034,stroke-width:2px,color:#1a1a1a
+    style DRV fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
+    style ELEC fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
+    style MECH fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
+    style POS fill:#E00034,stroke:#b00028,stroke-width:2px,color:#ffffff
 ```
 
 ### 4.1. Desglose Detallado de Tiempos por Etapa
