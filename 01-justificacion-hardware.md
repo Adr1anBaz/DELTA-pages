@@ -70,7 +70,7 @@ Esta memoria descriptiva detalla la arquitectura del circuito electrónico para 
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E00034" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
     Resumen de Alimentación Primaria
   </div>
-  Red 120V AC con switch bipolar de 30 A $\rightarrow$ Dos fuentes conmutadas independientes de $24\,\text{V}$ / $25\,\text{A}$ ($600\,\text{W}$ por canal) $\rightarrow$ Paro de emergencia (E-Stop) de corte electromecánico y notificación lógica.
+  Red 120V AC con switch bipolar de 30 A $\rightarrow$ Dos fuentes conmutadas independientes de $24\,\text{V}$ / $30\,\text{A}$ ($720\,\text{W}$ por canal) $\rightarrow$ Paro de emergencia (E-Stop) de corte electromecánico y notificación lógica.
 </div>
 
 * **Entrada de Red y Seccionamiento (120V AC):**  
@@ -91,7 +91,7 @@ Esta memoria descriptiva detalla la arquitectura del circuito electrónico para 
 
 * **Módulos de Acondicionamiento y Protección Antirretorno (Bloques de protección):**  
   Ubicados inmediatamente antes de cada puente H:
-  1. **Diodos Schottky de Potencia (ej. MBR4045):** Conectados en serie para evitar que la fuerza contraelectromotriz (*Back-EMF*) generada por los motores en frenadas bruscas o inversiones de giro regrese destructivamente hacia las etapas secundarias de las fuentes conmutadas.
+  1. **Puente Rectificador de Potencia KBPC-5010 (usado como diodo de bloqueo) + Capacitor C1:** Cada canal cuenta con su propia PCB de protección de potencia donde se utiliza únicamente un diodo interno del puente **KBPC-5010** en serie para impedir que las corrientes de retorno (*Back-EMF*) generadas por el motor regresen hacia la fuente conmutada de $24\,\text{V}$ / $30\,\text{A}$ (evitando que se proteja o apague), complementado con un capacitor electrolítico **C1** que amortigua picos de voltaje.
   2. **Supresores de Transitorios (Diodos TVS 1.5KE27A):** Conectados en paralelo con el riel para recortar sobretensiones destructivas transitorias inducidas por la inercia inductiva del sistema.
   3. **Condensadores Buffer Electrolíticos ($4700\,\mu\text{F} \text{ / } 50\,\text{V}$):** Montados directamente en los bornes de alimentación de cada driver para absorber el rizado de conmutación de alta frecuencia del PWM y suministrar picos instantáneos de corriente sin deprimir el riel.
 
@@ -133,8 +133,8 @@ Esta memoria descriptiva detalla la arquitectura del circuito electrónico para 
 
 ### 2.5. Rieles de Voltaje Auxiliar e Inmersión (12V y 3.3V)
 
-* **Reguladores Buck Conmutados (Módulos Step-Down LM2596):**
-  * **Regulador a 12V:** Reduce los $24\,\text{V}$ del riel principal para abastecer los elementos de refrigeración activa y tiras de iluminación inmersiva.
+* **Regulador Buck Conmutado (Step-Down LM2596) + Relé de Paso 12 V + PCB Auxiliar de 12 V:**
+  * **Conversión y conmutación a 12 V:** Los $24\,\text{V}$ de la fuente conmutada se reducen primero a $12\,\text{V}$ mediante el convertidor *step-down* **LM2596**; posteriormente, el **relé** (activado por señal lógica `0/1` desde la PCB principal) únicamente abre o cierra el paso de esos $12\,\text{V}$ hacia la **PCB auxiliar de 12 V**, la cual alimenta las **dos tiras LED** (con un mismo pin de datos repartido hacia ambas) y los **dos ventiladores** de refrigeración del gabinete.
   * **Regulador secundario a 3.3V:** Asegura un riel de baja tensión estabilizado y desacoplado para la lógica de sensores y módulos optoacoplados.
 
 * **Ventiladores de Refrigeración ($2\times 12\,\text{V}$ DC):**  
