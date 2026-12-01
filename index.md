@@ -608,9 +608,13 @@ A continuación se presentan los registros en video de las pruebas funcionales d
    - **Memoria de Cálculo y Validación Dinámica:** Especificaciones de carga, límites operativos, cinemática de frenada crítica, momentos de inercia, torques estáticos y dinámicos en KaTeX.
    - **Análisis de Latencia PC → Control → Movimiento:** Presupuesto temporal extremo a extremo de lazo cerrado para los ejes de *Pitch* y *Roll*.
 
-2. **[Prácticas de Sistemas Embebidos]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
+2. **[Gabinete de Control y Evidencia Electrónica]({{ '/02-gabinete-control-electronica/' | relative_url }}):** Memoria fotográfica y en video del diseño de las 3 PCBs, fresado CNC, corte láser, cableado industrial y pruebas en banco.
 
 3. **[Construcción del simulador]({{ '/construccion/' | relative_url }}):** Fabricación, ensamble y ensayos del prototipo, con crédito al diseño de referencia y un video de la secuencia completa.
+
+4. **[Costos y Corrida Financiera]({{ '/costos-cotizacion/' | relative_url }}):** Presupuesto real ejercido del prototipo (UNIT Electronics unificado, Compras en el Centro y AliExpress), directorio de proveedores CNC y cotización comercial formal llave en mano (MXN / USD).
+
+5. **[Prácticas de Sistemas Embebidos]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
 
 ---
 

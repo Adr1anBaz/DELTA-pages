@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Construcción del simulador
-nav_order: 5
+nav_order: 4
 description: "Del material al ensayo con realidad virtual: fabricación, montaje y pruebas del prototipo DELTA, con crédito al diseño mecánico de referencia."
 permalink: /construccion/
 ---
