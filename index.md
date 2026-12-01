@@ -51,10 +51,7 @@ permalink: /
     <!-- ELIAS SANTIAGO -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #2ea44f;">
       <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
-        <div style="width: 56px; height: 56px; border-radius: 8px; border: 1.5px dashed #86efac; background: #f0fff4; color: #22863a; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 600; flex-shrink: 0;" title="Espacio para foto de Elías Santiago">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22863a" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          <span>Foto</span>
-        </div>
+        <img src="{{ '/assets/img/equipo/foto_elias.jpg' | relative_url }}" alt="Elías Santiago Jiménez Hernández" style="width: 56px; height: 56px; object-fit: cover; object-position: center top; border-radius: 8px; border: 2px solid #2ea44f; flex-shrink: 0;">
         <div style="min-width: 0;">
           <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Elías Santiago Jiménez Hernández</div>
           <div style="display: inline-block; background: #f0fff4; color: #22863a; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #c3e6cb;">
@@ -72,10 +69,7 @@ permalink: /
     <!-- JOSE ADRIAN -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #0366d6;">
       <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
-        <div style="width: 56px; height: 56px; border-radius: 8px; border: 1.5px dashed #93c5fd; background: #f1f8ff; color: #0366d6; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 600; flex-shrink: 0;" title="Espacio para foto de Jose Adrian">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0366d6" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          <span>Foto</span>
-        </div>
+        <img src="{{ '/assets/img/equipo/foto_adrian.jpg' | relative_url }}" alt="Jose Adrian Bazaldua Huerta" style="width: 56px; height: 56px; object-fit: cover; object-position: center top; border-radius: 8px; border: 2px solid #0366d6; flex-shrink: 0;">
         <div style="min-width: 0;">
           <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Jose Adrian Bazaldua Huerta</div>
           <div style="display: inline-block; background: #f1f8ff; color: #0366d6; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #c8e1ff;">
@@ -95,10 +89,7 @@ permalink: /
     <!-- FERNANDO -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #6f42c1;">
       <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
-        <div style="width: 56px; height: 56px; border-radius: 8px; border: 1.5px dashed #d8b4fe; background: #fbf5ff; color: #6f42c1; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 600; flex-shrink: 0;" title="Espacio para foto de Fernando">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6f42c1" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
-          <span>Foto</span>
-        </div>
+        <img src="{{ '/assets/img/equipo/foto_fer.jpg' | relative_url }}" alt="Fernando Pérez González" style="width: 56px; height: 56px; object-fit: cover; object-position: center top; border-radius: 8px; border: 2px solid #6f42c1; flex-shrink: 0;">
         <div style="min-width: 0;">
           <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Fernando Pérez González</div>
           <div style="display: inline-block; background: #fbf5ff; color: #6f42c1; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #e2d1f9;">
