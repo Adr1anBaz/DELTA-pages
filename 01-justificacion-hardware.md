@@ -48,13 +48,75 @@ El siguiente diagrama esquemático representa la arquitectura electrónica integ
 
 A continuación se presenta el diagrama de bloques funcional que sintetiza el flujo de señales de control, buses de comunicación (UART con aislamiento magnético, I2C dual con filtros RC, bus 1-Wire y salidas digitales) y la distribución de potencia hacia los módulos y actuadores.
 
-<div class="schematic-wrapper">
-  <a href="{{ '/assets/img/diagrama_bloques_hardware.jpg' | relative_url }}" target="_blank" title="Clic para ampliar diagrama de bloques en alta resolución">
-    <img src="{{ '/assets/img/diagrama_bloques_hardware.jpg' | relative_url }}" alt="Diagrama de Bloques Funcional del Hardware 2DOF" class="schematic-img">
-  </a>
-  <div class="schematic-caption">
-    <strong>Figura 2:</strong> Diagrama de bloques funcional de la arquitectura de hardware (Interconexión Host PC, aislamiento digital ADuM3160, microcontrolador ESP32 Dev Module, etapa de protección de potencia KBPC-5010/C1, controladores de potencia BTS7960, motorreductores DC 200W + NMRV040, sensores de posición AS5600, sondas térmicas DS18B20 y periféricos de 12V).
-  </div>
+```mermaid
+flowchart LR
+    subgraph ENTRADAS["Host PC y Sensado"]
+        direction TB
+        PC["<b>Host PC</b><br/>Assetto Corsa F4 / Dashboard DELTA"]
+        ISO["<b>Aislador USB</b><br/>ADuM3160"]
+        ENC["<b>2x Encoders Magnéticos</b><br/>AS5600 (12 bits)"]
+        TEMP["<b>2x Sensores de Temperatura</b><br/>DS18B20 (Motores)"]
+        BTN["<b>Paro de Emergencia (E-Stop)</b><br/>+ Switch de Encendido"]
+        PC <-->|"USB Data"| ISO
+    end
+
+    subgraph CONTROL["PCB Principal / General"]
+        direction TB
+        ESP["<b>ESP32 Dev Module (38 pines)</b><br/>Core 0: Comms/Seguridad<br/>Core 1: Control PID 1 kHz<br/>+ Monitoreo Alimentación + GND Aux"]
+    end
+
+    subgraph POTENCIA["Etapa de Potencia 24 V y Actuación"]
+        direction TB
+        PSU["<b>2x Fuentes Conmutadas</b><br/>24 V / 30 A (720 W c/u)"]
+        PROT["<b>2x PCBs de Protección (1 por motor)</b><br/>Puente KBPC-5010 (Diodo bloqueo)<br/>+ Capacitor C1 (4700 µF / 50 V)"]
+        DRV["<b>2x Drivers Puente H</b><br/>BTS7960 (43 A · PWM 20 kHz)"]
+        MOT["<b>2x Motorreductores DC</b><br/>200 W + NMRV040 (40:1)"]
+        PSU -->|"24 V DC"| PROT
+        PROT -->|"24 V Protegido"| DRV
+        DRV <-->|"Potencia 24 V"| MOT
+    end
+
+    subgraph AUX12["Etapa Auxiliar de 12 V"]
+        direction TB
+        BUCK["<b>Step-Down LM2596</b><br/>24 V → 12 V"]
+        REL["<b>Módulo Relé Optoacoplado</b><br/>Abre / Cierra paso de 12 V"]
+        PCB12["<b>PCB Auxiliar de 12 V</b><br/>Distribución 12 V + Pin Datos LED"]
+        LEDS["<b>2x Tiras LED WS2815</b><br/>12 V · Datos compartidos"]
+        FANS["<b>2x Ventiladores 12 V</b><br/>Refrigeración Gabinete"]
+        BUCK -->|"12 V"| REL
+        REL -->|"12 V Conmutado"| PCB12
+        PCB12 -->|"12 V + Datos"| LEDS
+        PCB12 -->|"12 V"| FANS
+    end
+
+    ISO <-->|"UART (RX/TX)"| ESP
+    ENC <-->|"I2C Dual (SDA/SCL) + Filtro RC"| ESP
+    TEMP -->|"Bus 1-Wire"| ESP
+    BTN -->|"GPIO Digital / ISR"| ESP
+    ESP -->|"PWM & Enable (RPWM/LPWM)"| DRV
+    ESP -->|"Control Lógico (0/1)"| REL
+    ESP -->|"Pin Datos LED (RMT)"| PCB12
+    PSU -->|"24 V DC"| BUCK
+
+    style PC fill:#fff5f7,stroke:#E00034,stroke-width:1.5px
+    style ISO fill:#f8fafc,stroke:#334155,stroke-width:1.5px
+    style ENC fill:#f8fafc,stroke:#334155,stroke-width:1.5px
+    style TEMP fill:#f8fafc,stroke:#334155,stroke-width:1.5px
+    style BTN fill:#fee2e2,stroke:#dc2626,stroke-width:1.5px
+    style ESP fill:#fff0f2,stroke:#E00034,stroke-width:2px
+    style PSU fill:#fef3c7,stroke:#d97706,stroke-width:1.5px
+    style PROT fill:#ffedd5,stroke:#ea580c,stroke-width:1.5px
+    style DRV fill:#e0f2fe,stroke:#0284c7,stroke-width:1.5px
+    style MOT fill:#dcfce7,stroke:#16a34a,stroke-width:1.5px
+    style BUCK fill:#f3e8ff,stroke:#7e22ce,stroke-width:1.5px
+    style REL fill:#f3e8ff,stroke:#7e22ce,stroke-width:1.5px
+    style PCB12 fill:#f3e8ff,stroke:#7e22ce,stroke-width:2px
+    style LEDS fill:#ede9fe,stroke:#6d28d9,stroke-width:1.5px
+    style FANS fill:#ede9fe,stroke:#6d28d9,stroke-width:1.5px
+```
+
+<div class="schematic-caption" style="text-align: center; margin-top: -0.8rem; margin-bottom: 1.5rem;">
+  <strong>Figura 2:</strong> Diagrama de bloques funcional definitivo de la arquitectura de hardware DELTA 2DOF (Host PC con Assetto Corsa F4, aislamiento galvánico ADuM3160, PCB principal con ESP32, 2× fuentes 24 V / 30 A, 2× PCBs de protección KBPC-5010 + C1, drivers BTS7960, motorreductores DC 200 W + NMRV040, encoders AS5600, sondas DS18B20 y cadena auxiliar 24 V → LM2596 → Relé → PCB auxiliar 12 V hacia 2× tiras LED WS2815 y 2× ventiladores).
 </div>
 
 ---
