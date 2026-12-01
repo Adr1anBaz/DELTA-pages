@@ -31,9 +31,14 @@ permalink: /
     
     <!-- SEBASTIAN -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #E00034;">
-      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Sebastian de Jesus Enguilo Ruiz</div>
-      <div style="display: inline-block; background: #fff0f2; color: #E00034; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #ffd1d8;">
-        Líder de Electrónica, Control y Cinemática 2DOF
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
+        <img src="{{ '/assets/img/equipo/sebasfoto.png' | relative_url }}" alt="Sebastian de Jesus Enguilo Ruiz" style="width: 56px; height: 56px; object-fit: cover; object-position: center top; border-radius: 8px; border: 2px solid #E00034; flex-shrink: 0;">
+        <div style="min-width: 0;">
+          <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Sebastian de Jesus Enguilo Ruiz</div>
+          <div style="display: inline-block; background: #fff0f2; color: #E00034; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #ffd1d8;">
+            Líder de Electrónica, Control y Cinemática 2DOF
+          </div>
+        </div>
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Diseño de arquitectura y selección de componentes electrónicos.</li>
@@ -45,9 +50,17 @@ permalink: /
 
     <!-- ELIAS SANTIAGO -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #2ea44f;">
-      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Elías Santiago Jiménez Hernández</div>
-      <div style="display: inline-block; background: #f0fff4; color: #22863a; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c3e6cb;">
-        Líder de Manufactura Mecánica y Estructura
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
+        <div style="width: 56px; height: 56px; border-radius: 8px; border: 1.5px dashed #86efac; background: #f0fff4; color: #22863a; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 600; flex-shrink: 0;" title="Espacio para foto de Elías Santiago">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#22863a" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Foto</span>
+        </div>
+        <div style="min-width: 0;">
+          <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Elías Santiago Jiménez Hernández</div>
+          <div style="display: inline-block; background: #f0fff4; color: #22863a; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #c3e6cb;">
+            Líder de Manufactura Mecánica y Estructura
+          </div>
+        </div>
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Manufactura, ensamble y ajuste de la estructura del chasis móvil.</li>
@@ -58,9 +71,17 @@ permalink: /
 
     <!-- JOSE ADRIAN -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #0366d6;">
-      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Jose Adrian Bazaldua Huerta</div>
-      <div style="display: inline-block; background: #f1f8ff; color: #0366d6; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #c8e1ff;">
-        Líder de Manufactura, Prototipado 3D y Transmisión
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
+        <div style="width: 56px; height: 56px; border-radius: 8px; border: 1.5px dashed #93c5fd; background: #f1f8ff; color: #0366d6; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 600; flex-shrink: 0;" title="Espacio para foto de Jose Adrian">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0366d6" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Foto</span>
+        </div>
+        <div style="min-width: 0;">
+          <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Jose Adrian Bazaldua Huerta</div>
+          <div style="display: inline-block; background: #f1f8ff; color: #0366d6; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #c8e1ff;">
+            Líder de Manufactura, Prototipado 3D y Transmisión
+          </div>
+        </div>
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Manufactura y ensamble estructural de perfiles y soporte del simulador.</li>
@@ -73,9 +94,17 @@ permalink: /
 
     <!-- FERNANDO -->
     <div style="background: #ffffff; border: 1px solid #e1e4e8; border-radius: 6px; padding: 1rem; border-top: 3px solid #6f42c1;">
-      <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a;">Fernando Pérez González</div>
-      <div style="display: inline-block; background: #fbf5ff; color: #6f42c1; font-size: 0.78rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin: 4px 0 8px 0; border: 1px solid #e2d1f9;">
-        Líder de Software y Telemetría de Simulación
+      <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.65rem;">
+        <div style="width: 56px; height: 56px; border-radius: 8px; border: 1.5px dashed #d8b4fe; background: #fbf5ff; color: #6f42c1; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 0.65rem; font-weight: 600; flex-shrink: 0;" title="Espacio para foto de Fernando">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6f42c1" stroke-width="1.8"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          <span>Foto</span>
+        </div>
+        <div style="min-width: 0;">
+          <div style="font-weight: 700; font-size: 1rem; color: #1a1a1a; line-height: 1.25;">Fernando Pérez González</div>
+          <div style="display: inline-block; background: #fbf5ff; color: #6f42c1; font-size: 0.76rem; font-weight: 600; padding: 2px 8px; border-radius: 12px; margin-top: 4px; border: 1px solid #e2d1f9;">
+            Líder de Software y Telemetría de Simulación
+          </div>
+        </div>
       </div>
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Conexión e integración con la API de telemetría de Assetto Corsa.</li>
