@@ -6,12 +6,12 @@ description: "Memoria descriptiva de la arquitectura electrónica, memoria de c�
 permalink: /01-justificacion-hardware/
 ---
 
-# Justificación del Hardware del Simulador 2DOF
+# Justificación del Hardware del Simulador de Carreras 2DOF (Fórmula 4)
 {: .no_toc }
 
 **Universidad Iberoamericana Ciudad de México**  
 *Departamento de Ingenierías · Ingeniería Mecatrónica y Sistemas Ciberfísicos*  
-Proyecto DELTA · Plataforma de Movimiento 2DOF (*Pitch* y *Roll*)
+Proyecto DELTA · Simulador de Carreras 2DOF (*Pitch* y *Roll*) orientado a mejorar la experiencia de conducción y especializado en pruebas de vehículos de **Fórmula 4 (F4)**
 {: .fs-5 .text-grey-dk-000 }
 
 ---

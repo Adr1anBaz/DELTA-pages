@@ -26,7 +26,7 @@ Proyecto DELTA · Documentación de Ensamble, Selección de Componentes y Prueba
 
 ## 1. Contexto del Proyecto DELTA y Comportamiento del Sistema
 
-El proyecto **DELTA** es un simulador de movimiento de **2 Grados de Libertad (2DOF: Cabeceo / *Pitch* y Balanceo / *Roll*)** diseñado y construido en la Universidad Iberoamericana CDMX para reproducir fielmente las aceleraciones inerciales (fuerzas longitudinales y laterales) generadas por simuladores de carreras de alto rendimiento como *Assetto Corsa*.
+El proyecto **DELTA** es un **simulador de carreras de 2 Grados de Libertad (2DOF: Cabeceo / *Pitch* y Balanceo / *Roll*)** diseñado y construido en la Universidad Iberoamericana CDMX para **mejorar la experiencia de conducción** y **especializado en pruebas de vehículos de categoría Fórmula 4 (F4)**, reproduciendo fielmente las aceleraciones inerciales (longitudinales y laterales) generadas en *Assetto Corsa*.
 
 ```mermaid
 flowchart LR

@@ -14,7 +14,7 @@ permalink: /costos-cotizacion/
 <span class="badge-ibero">Universidad Iberoamericana CDMX</span>
 <span class="badge-ibero" style="background:#1e293b;">Análisis Financiero &amp; Cotización Comercial</span>
 
-En esta sección se documenta la **inversión real ejecutada** en el prototipo de electrónica y actuación del simulador **DELTA 2DOF**, seguida de la **justificación técnica de costos** y una **cotización comercial formal llave en mano** pensada para la entrega de una unidad completa a un cliente externo.
+En esta sección se documenta la **inversión real ejecutada** en el prototipo de electrónica y actuación del **simulador de carreras DELTA 2DOF** —diseñado para **mejorar la experiencia de conducción** y **especializado en pruebas de vehículos de categoría Fórmula 4 (F4)**—, seguida de la **justificación técnica de costos**, la **valuación del tiempo profesional de los 4 líderes de área con referencia industrial en Estados Unidos** y una **cotización comercial formal llave en mano** pensada para la entrega a un equipo o cliente externo.
 
 > **Nota sobre divisas:** Todos los importes se expresan en **Pesos Mexicanos (MXN)** acompañados de su equivalente referencial en **Dólares Estadounidenses (USD)** calculado a un tipo de cambio de referencia de **$20.00 MXN / USD**.
 
@@ -32,19 +32,19 @@ En esta sección se documenta la **inversión real ejecutada** en el prototipo d
 
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; margin: 1.5rem 0;">
   <div class="latex-box" style="margin: 0; border-top: 4px solid #E00034; text-align: center;">
-    <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Inversión Real Prototipo</div>
+    <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Inversión Real Prototipo (BOM)</div>
     <div style="font-size: 1.7rem; font-weight: 800; color: #E00034; margin: 0.25rem 0;">$16,873.03 MXN</div>
     <div style="font-size: 0.9rem; color: #475569;">≈ $843.65 USD · 128 piezas</div>
   </div>
   <div class="latex-box" style="margin: 0; border-top: 4px solid #0366d6; text-align: center;">
-    <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Cotización Comercial (Subtotal)</div>
-    <div style="font-size: 1.7rem; font-weight: 800; color: #0366d6; margin: 0.25rem 0;">$110,600.00 MXN</div>
-    <div style="font-size: 0.9rem; color: #475569;">≈ $5,530.00 USD · Más IVA</div>
+    <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Cotización Comercial F4 (Subtotal)</div>
+    <div style="font-size: 1.7rem; font-weight: 800; color: #0366d6; margin: 0.25rem 0;">$368,200.00 MXN</div>
+    <div style="font-size: 0.9rem; color: #475569;">≈ $18,410.00 USD · Más IVA</div>
   </div>
   <div class="latex-box" style="margin: 0; border-top: 4px solid #16a34a; text-align: center;">
-    <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Total Llave en Mano (con IVA)</div>
-    <div style="font-size: 1.7rem; font-weight: 800; color: #16a34a; margin: 0.25rem 0;">$128,296.00 MXN</div>
-    <div style="font-size: 0.9rem; color: #475569;">≈ $6,414.80 USD · IVA 16% incl.</div>
+    <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Total Llave en Mano F4 (con IVA)</div>
+    <div style="font-size: 1.7rem; font-weight: 800; color: #16a34a; margin: 0.25rem 0;">$427,112.00 MXN</div>
+    <div style="font-size: 0.9rem; color: #475569;">≈ $21,355.60 USD · IVA 16% incl.</div>
   </div>
 </div>
 
@@ -161,16 +161,89 @@ Para la fabricación de placas de refuerzo, manivelas y anclajes de acero al car
 
 ---
 
-## 3. Justificación de Costos para una Cotización Comercial Real
+## 3. Justificación de Costos y Valuación de Ingeniería (Estándar Industrial EE. UU.)
 
-El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisición de componentes electrónicos y actuadores del prototipo académico. Al trasladar el proyecto **DELTA 2DOF** a un **producto comercial llave en mano** para un tercero (centro de entrenamiento, sala de simulación, universidad o cliente privado), una cotización profesional debe contemplar integralmente:
+El presupuesto del prototipo (**$16,873.03 MXN**) refleja exclusivamente la adquisición de componentes electrónicos y actuadores del banco académico. Al llevar el simulador **DELTA 2DOF** a un **equipo comercial llave en mano orientado a mejorar la experiencia de conducción y especializado en pruebas de vehículos de Fórmula 4 (F4)** para una escudería, academia de manejo o cliente externo, una cotización profesional debe integrar tres pilares: **hardware y periféricos grado competición**, **horas-hombre de ingeniería especializada de los 4 líderes de área** e **instalación con soporte técnico dedicado**.
 
-1. **Integración completa de hardware de control y potencia:** Incluye la electrónica validada del prototipo más microcontrolador ESP32, drivers BTS7960, corte láser CNC de gabinete acrílico, fresado de las 4 PCBs (principal, 2× protección KBPC-5010/C1 y auxiliar 12 V) y consumibles de ensamble industrial.
-2. **Estructura mecánica certificada y ergonomía:** Perfil de aluminio estructural extruido (40×40 / 40×80), escuadras, tornillería T-nut, corte láser de placas de acero CNC (manivelas, base y soportes) y asiento deportivo tipo *bucket* con rieles ajustables y arnés de 4 puntos.
-3. **Ecosistema de conducción Direct Drive (MOZA Racing):** Para una entrega comercial de alto realismo se especifica un kit **MOZA Racing Direct Drive** (base de volante de transmisión directa, volante deportivo y pedalera metálica progresiva), superior en torque y durabilidad frente a periféricos de entrada.
-4. **Inmersión en Realidad Virtual (Meta Quest 3):** Visor **Meta Quest 3** con cable Link de alta velocidad y correa ergonómica para sesiones prolongadas sin fatiga.
-5. **Respaldo eléctrico profesional (No-Break / UPS):** Unidad **UPS de 1500 VA / 900 W** con regulación automática de voltaje (AVR) y protección contra sobrecargas, indispensable para evitar cortes bruscos que desenergicen la plataforma en plena maniobra o dañen la electrónica.
-6. **Software, calibración e instalación llave en mano:** Integración de telemetría de *Assetto Corsa*, puente MQTT/Serial, panel interactivo de diagnóstico, traslado, armado en sitio, calibración de ceros magnéticos AS5600, sintonización fina del PID y capacitación técnica al operador.
+### 3.1. Alcance de Hardware y Periféricos Comerciales F4
+
+1. **Integración completa de hardware de control y potencia:** Electrónica validada del prototipo más microcontrolador ESP32, drivers BTS7960, corte láser CNC de gabinete acrílico, fresado de las 4 PCBs (principal, 2× protección KBPC-5010/C1 y auxiliar 12 V) y consumibles de ensamble industrial.
+2. **Estructura mecánica certificada y ergonomía F4:** Perfil de aluminio estructural extruido (40×40 / 40×80), escuadras, tornillería T-nut, corte láser de placas de acero CNC (manivelas, base y soportes) y asiento deportivo tipo *bucket* con rieles ajustables y arnés de 4 puntos.
+3. **Ecosistema de conducción Direct Drive (MOZA Racing):** Kit **MOZA Racing Direct Drive** (base de volante de transmisión directa, volante deportivo y pedalera metálica progresiva), indispensable para replicar la fidelidad de dirección y frenada de un monoplaza **Fórmula 4**.
+4. **Inmersión en Realidad Virtual (Meta Quest 3):** Visor **Meta Quest 3** con cable Link de alta velocidad y correa ergonómica para sesiones continuas de práctica en pista sin fatiga.
+5. **Respaldo eléctrico profesional (No-Break / UPS):** Unidad **UPS de 1500 VA / 900 W** con regulación automática de voltaje (AVR) y protección contra sobrecargas, evitando cortes bruscos que desenergicen la plataforma en plena prueba F4.
+
+### 3.2. Valuación del Tiempo Profesional — 4 Líderes de Área (Tarifas de Referencia en EE. UU.)
+
+En la industria de ingeniería mecatrónica, manufactura avanzada y simulación automotriz en **Estados Unidos**, los especialistas líderes (*Lead Engineers / Senior Consultants*) facturan entre **$84 y $98 USD/hora** dependiendo de su disciplina (electrónica embebida/control en tiempo real, manufactura mecánica/CNC y software de telemetría). El siguiente desglose cuantifica el esfuerzo profesional de los **4 líderes de área de DELTA** requerido para personalizar, manufacturar, integrar, validar y dar soporte técnico a un simulador F4 llave en mano:
+
+<div style="overflow-x: auto; margin: 1rem 0 1.5rem 0;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
+    <thead>
+      <tr style="background: #1e293b; color: #ffffff;">
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a;">Líder de Área / Especialidad</th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a;">Responsable DELTA</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Tarifa Ref. EE. UU. (USD/hr)</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Equiv. (MXN/hr)</th>
+        <th style="padding: 0.65rem; text-align: center; border: 1px solid #0f172a;">Horas Proyecto</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Subtotal (MXN)</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Subtotal (USD)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Líder de Electrónica, Control y Cinemática 2DOF</strong><br/><span style="font-size: 0.8rem; color: #475569;">Diseño de 3 PCBs, gabinete de control, sensado AS5600/DS18B20 y sintonización PID 1 kHz para dinámica F4</span></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Sebastian de Jesus Enguilo Ruiz</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$98.00 USD</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,960.00</td>
+        <td style="padding: 0.6rem; text-align: center; border: 1px solid #e2e8f0;">35 hrs</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$68,600.00</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$3,430.00</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Líder de Manufactura Mecánica y Estructura</strong><br/><span style="font-size: 0.8rem; color: #475569;">Ensamble de chasis estructural, ergonomía de puesto de conducción F4, montaje de asiento y rigidez</span></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Elías Santiago Jiménez Hernández</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$84.00 USD</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,680.00</td>
+        <td style="padding: 0.6rem; text-align: center; border: 1px solid #e2e8f0;">25 hrs</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$42,000.00</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$2,100.00</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Líder de Manufactura, Prototipado 3D y Transmisión</strong><br/><span style="font-size: 0.8rem; color: #475569;">Modelado CAD 3D, corte láser de acero CNC, impresión 3D, manivelas y barras de sujeción (push-rods)</span></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Jose Adrian Bazaldua Huerta</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$84.00 USD</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,680.00</td>
+        <td style="padding: 0.6rem; text-align: center; border: 1px solid #e2e8f0;">25 hrs</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$42,000.00</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$2,100.00</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Líder de Software y Telemetría de Simulación</strong><br/><span style="font-size: 0.8rem; color: #475569;">Telemetría Assetto Corsa F4, puente MQTT/Serial, mapeo de consignas angulares y panel interactivo</span></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Fernando Pérez González</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$98.00 USD</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,960.00</td>
+        <td style="padding: 0.6rem; text-align: center; border: 1px solid #e2e8f0;">35 hrs</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$68,600.00</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$3,430.00</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr style="background: #f1f5f9;">
+        <td colspan="4" style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">TOTAL INGENIERÍA ESPECIALIZADA (4 LÍDERES DE ÁREA)</td>
+        <td style="padding: 0.65rem; text-align: center; border: 1px solid #cbd5e1; font-weight: 700;">120 hrs</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800; white-space: nowrap;">$221,200.00 MXN</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800; white-space: nowrap;">$11,060.00 USD</td>
+      </tr>
+      <tr style="background: #fff5f7;">
+        <td colspan="4" style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 700; color: #b00028;">+ BOLSA DE SOPORTE TÉCNICO ESPECIALIZADO F4 (5 hrs por cada líder)</td>
+        <td style="padding: 0.65rem; text-align: center; border: 1px solid #f5c2c7; font-weight: 700; color: #b00028;">20 hrs</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; color: #b00028; white-space: nowrap;">$36,400.00 MXN</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; color: #b00028; white-space: nowrap;">$1,820.00 USD</td>
+      </tr>
+    </tfoot>
+  </table>
+</div>
 
 ---
 
@@ -180,8 +253,8 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
 
   <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; border-bottom: 2px solid #E00034; padding-bottom: 1rem; margin-bottom: 1.2rem;">
     <div>
-      <div style="font-size: 1.35rem; font-weight: 800; color: #1a1a1a;">DELTA MOTION SYSTEMS · INGENIERÍA 2DOF</div>
-      <div style="font-size: 0.88rem; color: #555;">Diseño Mecatrónico, Control Embebido y Simuladores de Movimiento · Ciudad de México</div>
+      <div style="font-size: 1.35rem; font-weight: 800; color: #1a1a1a;">DELTA MOTION SYSTEMS · INGENIERÍA 2DOF (FÓRMULA 4)</div>
+      <div style="font-size: 0.88rem; color: #555;">Simuladores de Carreras 2DOF para Pruebas y Entrenamiento F4 · Ciudad de México</div>
     </div>
     <div style="text-align: right; font-size: 0.88rem; color: #334155;">
       <div><strong>Folio:</strong> COT-DELTA-2026-001</div>
@@ -190,7 +263,7 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
     </div>
   </div>
 
-  <h3 style="margin-top: 0.5rem; color: #1a1a1a;">Propuesta Económica — Simulador de Movimiento Total «DELTA 2DOF Pro» (Llave en Mano)</h3>
+  <h3 style="margin-top: 0.5rem; color: #1a1a1a;">Propuesta Económica — Simulador de Carreras «DELTA 2DOF Pro · Edición Fórmula 4 (F4)» (Llave en Mano)</h3>
 
   <div style="overflow-x: auto; margin: 1rem 0;">
     <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
@@ -219,7 +292,7 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
         <tr style="background: #f8fafc;">
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">02</td>
           <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
-            <strong>Estructura Mecánica, Chasis de Aluminio, Corte Láser CNC y Asiento Deportivo</strong><br/>
+            <strong>Estructura Mecánica, Chasis de Aluminio, Corte Láser CNC y Asiento Deportivo F4</strong><br/>
             <span style="font-size: 0.82rem; color: #475569;">Perfiles de aluminio estructural 40×40 y 40×80 con escuadras y tornillería T-nut, corte láser de placas de acero CNC (base, refuerzos y manivelas), asiento deportivo tipo <em>bucket</em> con correderas y arnés de 4 puntos.</span>
           </td>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
@@ -231,7 +304,7 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">03</td>
           <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
             <strong>Periféricos de Conducción Direct Drive — Ecosistema MOZA Racing</strong><br/>
-            <span style="font-size: 0.82rem; color: #475569;">Bundle MOZA Racing Direct Drive (base de motor directo, volante deportivo con levas metálicas y pedalera metálica de alta precisión con montaje rígido al chasis).</span>
+            <span style="font-size: 0.82rem; color: #475569;">Bundle MOZA Racing Direct Drive (base de motor directo, volante deportivo con levas metálicas y pedalera metálica de alta precisión calibrada para frenada de monoplaza Fórmula 4).</span>
           </td>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
           <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$20,300.00</td>
@@ -242,7 +315,7 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">04</td>
           <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
             <strong>Sistema de Realidad Virtual Inmersiva — Meta Quest 3</strong><br/>
-            <span style="font-size: 0.82rem; color: #475569;">Visor Meta Quest 3, cable Link de alta velocidad (5 m) y correa ergonómica de sujeción balanceada para sesiones continuas de simulación.</span>
+            <span style="font-size: 0.82rem; color: #475569;">Visor Meta Quest 3, cable Link de alta velocidad (5 m) y correa ergonómica de sujeción balanceada para sesiones continuas de entrenamiento en circuito.</span>
           </td>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
           <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$17,500.00</td>
@@ -263,8 +336,8 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
         <tr style="background: #f8fafc;">
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">06</td>
           <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
-            <strong>Suite de Software DELTA, Telemetría Assetto Corsa y Sintonización PID</strong><br/>
-            <span style="font-size: 0.82rem; color: #475569;">Instalación y configuración de puente de telemetría (Assetto Corsa → MQTT/Serial), panel web interactivo de diagnóstico/control, perfiles de movimiento y ajuste fino de controladores PID @ 1 kHz.</span>
+            <strong>Suite de Software DELTA, Telemetría F4 (Assetto Corsa) y Sintonización PID</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Licenciamiento e integración de puente de telemetría (Assetto Corsa F4 → MQTT/Serial), panel web interactivo de diagnóstico/control, perfiles de circuitos F4 y ajuste fino de controladores PID @ 1 kHz.</span>
           </td>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
           <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$8,400.00</td>
@@ -274,30 +347,41 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
         <tr>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">07</td>
           <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
-            <strong>Instalación en Sitio, Puesta en Marcha y Capacitación Técnica</strong><br/>
-            <span style="font-size: 0.82rem; color: #475569;">Traslado en CDMX y Área Metropolitana, ensamble integral en sitio, nivelación, calibración de ceros magnéticos AS5600, pruebas de seguridad (E-Stop) y capacitación operativa al equipo del cliente.</span>
+            <strong>Ingeniería Especializada — 4 Líderes de Área (120 hrs · Referencia Industrial EE. UU.)</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Tiempo profesional dedicado de los 4 líderes especialistas: Electrónica/Control PID (35 hrs), Manufactura Mecánica y Estructura (25 hrs), CAD 3D/Corte Láser CNC/Transmisión (25 hrs) y Software/Telemetría F4 (35 hrs).</span>
           </td>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$10,500.00</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$10,500.00</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$525.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$221,200.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$221,200.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$11,060.00</td>
+        </tr>
+        <tr style="background: #f8fafc;">
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">08</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Instalación en Sitio, Puesta en Marcha y Póliza de Soporte Técnico Especializado F4</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Traslado, ensamble integral en sitio, nivelación, calibración de ceros magnéticos AS5600, pruebas de seguridad (E-Stop), capacitación operativa y <strong>bolsa de 20 horas de soporte técnico especializado</strong> impartido directamente por los 4 líderes de área.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$46,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$46,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$2,345.00</td>
         </tr>
       </tbody>
       <tfoot>
         <tr style="background: #f1f5f9;">
-          <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">SUBTOTAL EQUIPO LLAVE EN MANO (SIN IVA)</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$110,600.00</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$5,530.00</td>
+          <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">SUBTOTAL EQUIPO LLAVE EN MANO F4 (SIN IVA)</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$368,200.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$18,410.00</td>
         </tr>
         <tr style="background: #f8fafc;">
           <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600;">IVA (16% — México)</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$17,696.00</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$884.80</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$58,912.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$2,945.60</td>
         </tr>
         <tr style="background: #fff0f2; color: #b00028;">
           <td colspan="4" style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem;">TOTAL COTIZACIÓN FORMAL (IVA INCLUIDO)</td>
-          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$128,296.00 MXN</td>
-          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$6,414.80 USD</td>
+          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$427,112.00 MXN</td>
+          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$21,355.60 USD</td>
         </tr>
       </tfoot>
     </table>

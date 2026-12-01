@@ -9,10 +9,10 @@ permalink: /
 <div style="text-align: center; margin: 1.5rem 0 1.2rem 0;">
   <span class="badge-ibero">Universidad Iberoamericana CDMX</span>
   <h1 style="border: none; margin-top: 0.8rem; margin-bottom: 0.4rem; font-size: 2.3rem; color: #1a1a1a;">
-    Proyecto DELTA · Simulador 2DOF
+    Proyecto DELTA · Simulador de Carreras 2DOF (Fórmula 4)
   </h1>
-  <p style="font-size: 1.15rem; color: #555; max-width: 780px; margin: 0 auto;">
-    Plataforma de movimiento de 2 Grados de Libertad (<em>Pitch</em> y <em>Roll</em>) acoplada a telemetría de alta frecuencia de Assetto Corsa con arquitectura de control embebido en tiempo real y gabinete electrónico industrializado.
+  <p style="font-size: 1.15rem; color: #555; max-width: 820px; margin: 0 auto;">
+    Simulador de carreras de <strong>2 Grados de Libertad (<em>Pitch</em> y <em>Roll</em>)</strong> diseñado para <strong>mejorar la experiencia de conducción y el entrenamiento de pilotos</strong>, especializado en <strong>pruebas de vehículos de categoría Fórmula 4 (F4)</strong> mediante telemetría de alta frecuencia en Assetto Corsa, control embebido en tiempo real y gabinete electrónico industrializado.
   </p>
 </div>
 
@@ -150,7 +150,7 @@ El diseño mecánico de partida es de Lluís Castella Delgado (2025). El equipo 
 
 ## 1. Contexto del Proyecto DELTA y Comportamiento del Sistema
 
-El proyecto **DELTA** es un simulador de movimiento de **2 Grados de Libertad (2DOF: Cabeceo / *Pitch* y Balanceo / *Roll*)** desarrollado en el **Departamento de Ingenierías de la Universidad Iberoamericana Ciudad de México (Ingeniería Mecatrónica y Sistemas Ciberfísicos)**. Su objetivo es reproducir con máxima fidelidad y sin retardo perceptible las aceleraciones inerciales (longitudinales y transversales) generadas por simuladores de dinámicas vehiculares avanzadas como *Assetto Corsa*.
+El proyecto **DELTA** es un **simulador de carreras de 2 Grados de Libertad (2DOF: Cabeceo / *Pitch* y Balanceo / *Roll*)** desarrollado en el **Departamento de Ingenierías de la Universidad Iberoamericana Ciudad de México (Ingeniería Mecatrónica y Sistemas Ciberfísicos)**. Está diseñado para **mejorar la experiencia de conducción y el entrenamiento técnico**, y **especializado en pruebas dinámicas de vehículos de categoría Fórmula 4 (F4)**, reproduciendo con máxima fidelidad y sin retardo perceptible las aceleraciones inerciales (frenadas intensas, aceleraciones longitudinales y fuerzas laterales en curva) generadas en *Assetto Corsa*.
 
 ```mermaid
 flowchart LR
