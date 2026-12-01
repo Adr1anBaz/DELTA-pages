@@ -38,7 +38,7 @@ permalink: /
       <ul style="margin: 0; padding-left: 1.2rem; font-size: 0.88rem; color: #444; line-height: 1.45;">
         <li>Diseño de arquitectura y selección de componentes electrónicos.</li>
         <li>Dimensionamiento de motores NMRV040 y componentes mecánicos base 2DOF.</li>
-        <li>Diseño CAD/CNC, manufactura e integración del gabinete de control con sensado (AS5600, NTC, ACS712).</li>
+        <li>Diseño CAD/CNC, manufactura e integración del gabinete de control con sensado (AS5600 y DS18B20).</li>
         <li>Desarrollo e implementación de la ley de control PID en lazo cerrado @ 1 kHz en FreeRTOS ESP32.</li>
       </ul>
     </div>

@@ -78,7 +78,7 @@ Incluye tanto los módulos principales adquiridos inicialmente como los componen
 | Componente / Descripción | Cant. | Precio Unit. (MXN) | Subtotal (MXN) | Equivalente (USD) |
 |:---|---:|---:|---:|---:|
 | Botón de encendido | 1 | $86.00 | $86.00 | $4.30 |
-| Fuente de alimentación 24 V (fuentes conmutadas para motores) | 2 | $560.00 | $1,120.00 | $56.00 |
+| Fuente de alimentación conmutada 24 V / 30 A (para motores) | 2 | $560.00 | $1,120.00 | $56.00 |
 | Sensor de temperatura digital DS18B20 | 2 | $30.00 | $60.00 | $3.00 |
 | Regulador Step-Down LM2596 | 1 | $36.00 | $36.00 | $1.80 |
 | Módulo relevador con optoacoplador | 2 | $38.00 | $76.00 | $3.80 |
@@ -178,48 +178,171 @@ El presupuesto anterior (**$16,873.03 MXN**) refleja exclusivamente la adquisici
 
 <div class="latex-box" style="border-left: 5px solid #E00034; background: #ffffff; padding: 1.5rem; margin: 1.5rem 0;">
 
-<div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; border-bottom: 2px solid #E00034; padding-bottom: 1rem; margin-bottom: 1.2rem;">
-  <div>
-    <div style="font-size: 1.35rem; font-weight: 800; color: #1a1a1a;">DELTA MOTION SYSTEMS · INGENIERÍA 2DOF</div>
-    <div style="font-size: 0.88rem; color: #555;">Diseño Mecatrónico, Control Embebido y Simuladores de Movimiento · Ciudad de México</div>
+  <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem; border-bottom: 2px solid #E00034; padding-bottom: 1rem; margin-bottom: 1.2rem;">
+    <div>
+      <div style="font-size: 1.35rem; font-weight: 800; color: #1a1a1a;">DELTA MOTION SYSTEMS · INGENIERÍA 2DOF</div>
+      <div style="font-size: 0.88rem; color: #555;">Diseño Mecatrónico, Control Embebido y Simuladores de Movimiento · Ciudad de México</div>
+    </div>
+    <div style="text-align: right; font-size: 0.88rem; color: #334155;">
+      <div><strong>Folio:</strong> COT-DELTA-2026-001</div>
+      <div><strong>Moneda:</strong> MXN (Equiv. USD @ $20.00)</div>
+      <div><strong>Vigencia:</strong> 30 días naturales</div>
+    </div>
   </div>
-  <div style="text-align: right; font-size: 0.88rem; color: #334155;">
-    <div><strong>Folio:</strong> COT-DELTA-2026-001</div>
-    <div><strong>Moneda:</strong> MXN (Equiv. USD @ $20.00)</div>
-    <div><strong>Vigencia:</strong> 30 días naturales</div>
+
+  <h3 style="margin-top: 0.5rem; color: #1a1a1a;">Propuesta Económica — Simulador de Movimiento Total «DELTA 2DOF Pro» (Llave en Mano)</h3>
+
+  <div style="overflow-x: auto; margin: 1rem 0;">
+    <table style="width: 100%; border-collapse: collapse; font-size: 0.9rem;">
+      <thead>
+        <tr style="background: #E00034; color: #ffffff;">
+          <th style="padding: 0.65rem; text-align: center; border: 1px solid #b00028; width: 7%;">Partida</th>
+          <th style="padding: 0.65rem; text-align: left; border: 1px solid #b00028; width: 49%;">Concepto y Alcance Técnico Incluido</th>
+          <th style="padding: 0.65rem; text-align: center; border: 1px solid #b00028; width: 6%;">Cant.</th>
+          <th style="padding: 0.65rem; text-align: right; border: 1px solid #b00028; width: 13%;">P. Unit. (MXN)</th>
+          <th style="padding: 0.65rem; text-align: right; border: 1px solid #b00028; width: 13%;">Importe (MXN)</th>
+          <th style="padding: 0.65rem; text-align: right; border: 1px solid #b00028; width: 12%;">Equiv. (USD)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">01</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Sistema de Actuación 2DOF y Gabinete de Control Electrónico DELTA</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">2× motorreductores NMRV040 200W DC, ejes, acoplamiento universal, rótulas M10, 2× fuentes conmutadas 24V/30A, 2× drivers BTS7960, ESP32 Dual-Core, 4 PCBs CNC (principal, 2× protección KBPC-5010/C1, auxiliar 12V), encoders AS5600, sondas DS18B20, relé 12V, step-down LM2596, conectores GX-16/XT60, paro de emergencia, iluminación WS2815 y gabinete de acrílico + impresión 3D.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$25,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$25,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,295.00</td>
+        </tr>
+        <tr style="background: #f8fafc;">
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">02</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Estructura Mecánica, Chasis de Aluminio, Corte Láser CNC y Asiento Deportivo</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Perfiles de aluminio estructural 40×40 y 40×80 con escuadras y tornillería T-nut, corte láser de placas de acero CNC (base, refuerzos y manivelas), asiento deportivo tipo <em>bucket</em> con correderas y arnés de 4 puntos.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$23,100.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$23,100.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,155.00</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">03</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Periféricos de Conducción Direct Drive — Ecosistema MOZA Racing</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Bundle MOZA Racing Direct Drive (base de motor directo, volante deportivo con levas metálicas y pedalera metálica de alta precisión con montaje rígido al chasis).</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$20,300.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$20,300.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,015.00</td>
+        </tr>
+        <tr style="background: #f8fafc;">
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">04</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Sistema de Realidad Virtual Inmersiva — Meta Quest 3</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Visor Meta Quest 3, cable Link de alta velocidad (5 m) y correa ergonómica de sujeción balanceada para sesiones continuas de simulación.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$17,500.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$17,500.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$875.00</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">05</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Sistema de Respaldo Eléctrico y Protección — No-Break / UPS</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Unidad UPS interactiva de 1500 VA / 900 W con regulación automática de voltaje (AVR) y supresor de picos para protección ante cortes de energía y apagado seguro del gabinete.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$4,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$4,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$245.00</td>
+        </tr>
+        <tr style="background: #f8fafc;">
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">06</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Suite de Software DELTA, Telemetría Assetto Corsa y Sintonización PID</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Instalación y configuración de puente de telemetría (Assetto Corsa → MQTT/Serial), panel web interactivo de diagnóstico/control, perfiles de movimiento y ajuste fino de controladores PID @ 1 kHz.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$8,400.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$8,400.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$420.00</td>
+        </tr>
+        <tr>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">07</td>
+          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
+            <strong>Instalación en Sitio, Puesta en Marcha y Capacitación Técnica</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Traslado en CDMX y Área Metropolitana, ensamble integral en sitio, nivelación, calibración de ceros magnéticos AS5600, pruebas de seguridad (E-Stop) y capacitación operativa al equipo del cliente.</span>
+          </td>
+          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$10,500.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$10,500.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$525.00</td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr style="background: #f1f5f9;">
+          <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">SUBTOTAL EQUIPO LLAVE EN MANO (SIN IVA)</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$110,600.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$5,530.00</td>
+        </tr>
+        <tr style="background: #f8fafc;">
+          <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600;">IVA (16% — México)</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$17,696.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$884.80</td>
+        </tr>
+        <tr style="background: #fff0f2; color: #b00028;">
+          <td colspan="4" style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem;">TOTAL COTIZACIÓN FORMAL (IVA INCLUIDO)</td>
+          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$128,296.00 MXN</td>
+          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$6,414.80 USD</td>
+        </tr>
+      </tfoot>
+    </table>
   </div>
-</div>
 
-### Propuesta Económica — Simulador de Movimiento Total «DELTA 2DOF Pro» (Llave en Mano)
+  <h4 style="margin-top: 1.5rem; color: #1a1a1a;">Partida Opcional (Si el cliente no dispone de estación de cómputo propia)</h4>
 
-| Partida | Concepto y Alcance Técnico Incluido | Cant. | Precio Unitario (MXN) | Importe Total (MXN) | Equivalente (USD) |
-|:---:|:---|---:|---:|---:|---:|
-| **01** | **Sistema de Actuación 2DOF y Gabinete de Control Electrónico DELTA**<br/><small>2× motorreductores NMRV040 200W DC, ejes, acoplamiento universal, rótulas M10, 2× fuentes conmutadas 24V/30A, 2× drivers BTS7960, ESP32 Dual-Core, 4 PCBs CNC (principal, 2× protección KBPC-5010/C1, auxiliar 12V), encoders AS5600, sondas DS18B20, relé 12V, step-down LM2596, conectores GX-16/XT60, paro de emergencia, iluminación WS2815 y gabinete de acrílico + impresión 3D.</small> | 1 | $25,900.00 | **$25,900.00** | $1,295.00 |
-| **02** | **Estructura Mecánica, Chasis de Aluminio, Corte Láser CNC y Asiento Deportivo**<br/><small>Perfiles de aluminio estructural 40×40 y 40×80 con escuadras y tornillería T-nut, corte láser de placas de acero CNC (base, refuerzos y manivelas), asiento deportivo tipo <em>bucket</em> con correderas y arnés de 4 puntos.</small> | 1 | $23,100.00 | **$23,100.00** | $1,155.00 |
-| **03** | **Periféricos de Conducción Direct Drive — Ecosistema MOZA Racing**<br/><small>Bundle MOZA Racing Direct Drive (base de motor directo, volante deportivo con levas metálicas y pedalera metálica de alta precisión con montaje rígido al chasis).</small> | 1 | $20,300.00 | **$20,300.00** | $1,015.00 |
-| **04** | **Sistema de Realidad Virtual Inmersiva — Meta Quest 3**<br/><small>Visor Meta Quest 3, cable Link de alta velocidad (5 m) y correa ergonómica de sujeción balanceada para sesiones continuas de simulación.</small> | 1 | $17,500.00 | **$17,500.00** | $875.00 |
-| **05** | **Sistema de Respaldo Eléctrico y Protección — No-Break / UPS**<br/><small>Unidad UPS interactiva de 1500 VA / 900 W con regulación automática de voltaje (AVR) y supresor de picos para protección ante cortes de energía y apagado seguro del gabinete.</small> | 1 | $4,900.00 | **$4,900.00** | $245.00 |
-| **06** | **Suite de Software DELTA, Telemetría Assetto Corsa y Sintonización PID**<br/><small>Instalación y configuración de puente de telemetría (Assetto Corsa → MQTT/Serial), panel web interactivo de diagnóstico/control, perfiles de movimiento y ajuste fino de controladores PID @ 1 kHz.</small> | 1 | $8,400.00 | **$8,400.00** | $420.00 |
-| **07** | **Instalación en Sitio, Puesta en Marcha y Capacitación Técnica**<br/><small>Traslado en CDMX y Área Metropolitana, ensamble integral en sitio, nivelación, calibración de ceros magnéticos AS5600, pruebas de seguridad (E-Stop) y capacitación operativa al equipo del cliente.</small> | 1 | $10,500.00 | **$10,500.00** | $525.00 |
-| | **SUBTOTAL EQUIPO LLAVE EN MANO (SIN IVA)** | | | **$110,600.00** | **$5,530.00** |
-| | **IVA (16% — México)** | | | **$17,696.00** | **$884.80** |
-| | **TOTAL COTIZACIÓN FORMAL (IVA INCLUIDO)** | | | **$128,296.00 MXN** | **$6,414.80 USD** |
+  <div style="overflow-x: auto; margin: 0.75rem 0 1.25rem 0;">
+    <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
+      <thead>
+        <tr style="background: #334155; color: #ffffff;">
+          <th style="padding: 0.6rem; text-align: center; border: 1px solid #1e293b; width: 10%;">Partida</th>
+          <th style="padding: 0.6rem; text-align: left; border: 1px solid #1e293b; width: 50%;">Concepto Opcional</th>
+          <th style="padding: 0.6rem; text-align: center; border: 1px solid #1e293b; width: 6%;">Cant.</th>
+          <th style="padding: 0.6rem; text-align: right; border: 1px solid #1e293b; width: 11%;">P. Unit. (MXN)</th>
+          <th style="padding: 0.6rem; text-align: right; border: 1px solid #1e293b; width: 12%;">Total + IVA (MXN)</th>
+          <th style="padding: 0.6rem; text-align: right; border: 1px solid #1e293b; width: 11%;">Equiv. (USD)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr style="background: #f8fafc;">
+          <td style="padding: 0.6rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">OPT-01</td>
+          <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">
+            <strong>Estación PC Gamer VR-Ready</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Procesador gama alta, 32 GB RAM, SSD NVMe 1 TB, GPU dedicada RTX serie 4070, configurada con Assetto Corsa y drivers VR.</span>
+          </td>
+          <td style="padding: 0.6rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
+          <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$35,000.00</td>
+          <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$40,600.00 MXN</td>
+          <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$2,030.00 USD</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 
-#### Partida Opcional (Si el cliente no dispone de estación de cómputo propia)
+  <hr style="border: none; border-top: 1px solid #e2e8f0; margin: 1.25rem 0;" />
 
-| Partida | Concepto Opcional | Cant. | Precio Unitario (MXN) | Importe + IVA (MXN) | Equivalente + IVA (USD) |
-|:---:|:---|---:|---:|---:|---:|
-| **OPT-01** | **Estación PC Gamer VR-Ready** *(Procesador gama alta, 32 GB RAM, SSD NVMe 1 TB, GPU dedicada RTX serie 4070, configurada con Assetto Corsa y drivers VR)* | 1 | $35,000.00 | **$40,600.00 MXN** | **$2,030.00 USD** |
-
----
-
-### Condiciones Comerciales y Garantía
-
-- **Forma de pago:** 50% de anticipo al confirmar la orden de compra, 30% contra evidencia de ensamble y pruebas en banco de laboratorio, y 20% restante contra entrega, instalación y firma de acta de aceptación en sitio.
-- **Tiempo de fabricación y entrega:** 4 a 6 semanas hábiles a partir de la recepción del anticipo.
-- **Garantía:** 12 meses contra defectos de fabricación en estructura metálica, gabinete de control y PCBs propias; garantía directa de fabricante en periféricos MOZA Racing, Meta Quest 3 y UPS.
-- **Soporte técnico:** Incluye 30 días de acompañamiento remoto para ajuste de perfiles de pista y telemetría posteriores a la puesta en marcha.
-- **Requisitos del sitio:** Contacto eléctrico polarizado de 120 V AC / 20 A con tierra física verificada y espacio libre mínimo de 2.2 m × 1.6 m.
+  <h3 style="margin-top: 0.5rem; color: #1a1a1a;">Condiciones Comerciales y Garantía</h3>
+  <ul style="margin: 0.5rem 0 0 0; padding-left: 1.25rem; font-size: 0.9rem; color: #334155; line-height: 1.55;">
+    <li><strong>Forma de pago:</strong> 50% de anticipo al confirmar la orden de compra, 30% contra evidencia de ensamble y pruebas en banco de laboratorio, y 20% restante contra entrega, instalación y firma de acta de aceptación en sitio.</li>
+    <li><strong>Tiempo de fabricación y entrega:</strong> 4 a 6 semanas hábiles a partir de la recepción del anticipo.</li>
+    <li><strong>Garantía:</strong> 12 meses contra defectos de fabricación en estructura metálica, gabinete de control y PCBs propias; garantía directa de fabricante en periféricos MOZA Racing, Meta Quest 3 y UPS.</li>
+    <li><strong>Soporte técnico:</strong> Incluye 30 días de acompañamiento remoto para ajuste de perfiles de pista y telemetría posteriores a la puesta en marcha.</li>
+    <li><strong>Requisitos del sitio:</strong> Contacto eléctrico polarizado de 120 V AC / 20 A con tierra física verificada y espacio libre mínimo de 2.2 m × 1.6 m.</li>
+  </ul>
 
 </div>
 

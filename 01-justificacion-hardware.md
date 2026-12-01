@@ -53,7 +53,7 @@ A continuación se presenta el diagrama de bloques funcional que sintetiza el fl
     <img src="{{ '/assets/img/diagrama_bloques_hardware.jpg' | relative_url }}" alt="Diagrama de Bloques Funcional del Hardware 2DOF" class="schematic-img">
   </a>
   <div class="schematic-caption">
-    <strong>Figura 2:</strong> Diagrama de bloques funcional de la arquitectura de hardware (Interconexión Host PC, aislamiento digital ADuM3160, microcontrolador ESP32 Dev Module, etapa de protección Schottky/TVS/Buffer, controladores de potencia BTS7960, motorreductores DC 200W + NMRV040, sensores de posición AS5600 y periféricos).
+    <strong>Figura 2:</strong> Diagrama de bloques funcional de la arquitectura de hardware (Interconexión Host PC, aislamiento digital ADuM3160, microcontrolador ESP32 Dev Module, etapa de protección de potencia KBPC-5010/C1, controladores de potencia BTS7960, motorreductores DC 200W + NMRV040, sensores de posición AS5600, sondas térmicas DS18B20 y periféricos de 12V).
   </div>
 </div>
 
@@ -76,8 +76,8 @@ Esta memoria descriptiva detalla la arquitectura del circuito electrónico para 
 * **Entrada de Red y Seccionamiento (120V AC):**  
   La red eléctrica pasa por un **interruptor general tipo switch de 2 vías** (capacidad nominal para carga inductiva/conmutada de hasta $30\,\text{A}$). Permite energizar y desenergizar simultáneamente la fase de ambas fuentes de alimentación de forma manual y segura.
 
-* **Fuentes Conmutadas Industriales ($2\times 24\,\text{V}$ a $25\,\text{A}$):**  
-  Dos fuentes de alimentación conmutadas idénticas entregan rieles independientes de $+24\,\text{V}$ DC y $25\,\text{A}$ nominales continuos cada una ($600\,\text{W}$ por canal, para un total de $1200\,\text{W}$ disponibles). Cada fuente se destina al accionamiento exclusivo de un actuador, evitando interferencias mutuas por caídas transitorias de voltaje (*voltage sags*) durante arranques simultáneos.
+* **Fuentes Conmutadas Industriales ($2\times 24\,\text{V}$ a $30\,\text{A}$):**  
+  Dos fuentes de alimentación conmutadas idénticas entregan rieles independientes de $+24\,\text{V}$ DC y $30\,\text{A}$ nominales continuos cada una ($720\,\text{W}$ por canal, para un total de $1440\,\text{W}$ disponibles). Cada fuente se destina al accionamiento exclusivo de un actuador, evitando interferencias mutuas por caídas transitorias de voltaje (*voltage sags*) durante arranques simultáneos.
 
 * **Sistema de Paro de Emergencia (E-Stop):**  
   Un botón de paro de emergencia tipo hongo con enclavamiento mecánico corta físicamente la línea positiva de $+24\,\text{V}$ antes de alcanzar los módulos de conmutación y drivers de potencia. En paralelo, un contacto auxiliar conmuta un nivel lógico hacia el microcontrolador para deshabilitar de forma inmediata por software las señales de modulación PWM (`RPWM`/`LPWM`) y poner los puentes en alta impedancia.
@@ -111,8 +111,8 @@ Esta memoria descriptiva detalla la arquitectura del circuito electrónico para 
 * **Aislamiento Galvánico USB (Módulo ADuM3160):**  
   Intercalado entre el puerto micro-USB del ESP32 y la PC anfitriona de simulación. Aísla completamente las líneas diferenciales de datos (D+/D-) y la masa eléctrica (GND) mediante acoplamiento inductivo magnético digital, protegiendo la placa madre y puertos USB de la computadora frente a transitorios inductivos, bucles de tierra (*ground loops*) o descargas electrostáticas.
 
-* **Módulo Relevador con Optoacoplador:**  
-  Permite al ESP32 controlar el encendido/apagado lógico de los rieles de potencia y habilitar etapas secundarias únicamente tras completar con éxito las rutinas de comprobación inicial y autodiagnóstico.
+* **Módulo Relevador con Optoacoplador (Control de Paso 12 V):**  
+  Recibe su alimentación, polarización y señal de control lógico (`0/1`) desde la PCB principal; su función específica es **abrir o cerrar el paso de los $12\,\text{V}$** (previamente convertidos desde $24\,\text{V}$ en el *step-down* LM2596) hacia la **PCB auxiliar de 12 V** que energiza las dos tiras LED y los dos ventiladores de refrigeración.
 
 * **Botón de Encendido:**  
   Pulsador industrial metálico conectado a un pin GPIO del ESP32 con filtro de rebote para iniciar la secuencia de arranque controlado, calibración a ceros (*homing*) y transición de estados del simulador.
