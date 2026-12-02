@@ -110,6 +110,19 @@ Los ensayos con carga real permitieron validar tanto el dimensionamiento mecáni
 
 ---
 
+### 3.4. Hallazgo Crítico en Etapa 1: Concurrencia WiFi (App Móvil) vs. Control en un Solo ESP32
+
+El **único problema operativo relevante** detectado durante las pruebas integrales ocurrió al activar simultáneamente la conexión **WiFi para la aplicación móvil** junto con la operación completa del simulador sobre un **único microcontrolador ESP32**:
+
+- **Comportamiento observado:** A pesar de tener los procesos divididos en los dos núcleos del ESP32, al sumar la pila WiFi con la gran cantidad de entradas y salidas activas (2 encoders I2C, 2 motores PWM, 2 sensores de temperatura, paro de emergencia, relé, LEDs y UART), el sistema comenzó a presentar pequeñas anomalías de sincronización manifestadas como **"tics" o micro-tirones** en los motores.
+- **Validación de la partición Dual-Core:** Es importante destacar que **cada subsistema probado por separado funcionó correctamente**, y que **la división en dos núcleos sí fue efectiva** para separar sensores y tareas no críticas en tiempo real (como las sondas de temperatura DS18B20 y monitoreo auxiliar) en el Core 0, manteniendo un excelente tiempo de respuesta del lazo **PID** para los dos motores en el Core 1.
+- **Solución aplicada para cierre de Etapa 1:** Se optó por **deshabilitar temporalmente el módulo WiFi** en el ESP32 principal, dejándolo dedicado al enlace cableado UART, control PID y sensado local. Con esta medida los *"tics"* desaparecieron por completo y se logró la operación continua estable de **~2 horas**.
+- **Decisión de arquitectura para la Etapa 2 (Sistema con Doble ESP32):** Para habilitar de forma simultánea y sin interferencias la aplicación móvil WiFi junto con el control de movimiento de alta frecuencia, la siguiente versión contemplará **dos microcontroladores ESP32 independientes**:
+  1. **ESP32 #1 (Telemetría, Cálculos y Conectividad WiFi):** Encargado de la conexión WiFi con la aplicación móvil, puente MQTT, cálculos de telemetría y periféricos auxiliares no críticos (temperatura, iluminación).
+  2. **ESP32 #2 (Control Crítico en Tiempo Real):** Dedicado **exclusivamente** al lazo cerrado **PID de los dos motores** y a la lectura continua de los **dos encoders magnéticos AS5600**, eliminando por completo cualquier contención por interrupciones de red.
+
+---
+
 ## 4. Evaluación Experimental con Usuarios ($N = 10$): Cuantificación de Percepción
 
 Para complementar los datos instrumentados con la experiencia real del piloto (*Human-in-the-Loop*), se realizaron pruebas controladas con una muestra de **$N = 10$ participantes** utilizando el simulador con visores VR. Las observaciones cualitativas se estructuraron en tres métricas objetivas:
@@ -151,6 +164,6 @@ pie showData
     <li><strong>Plataforma Electromecánica Sobradamente Validada:</strong> La arquitectura de 2 motorreductores NMRV040 (200 W), fuentes conmutadas 24 V / 30 A, PCBs de protección KBPC-5010/C1 y junta universal 2DOF soportó jornadas continuas de <strong>~2 horas</strong> con pilotos de <strong>80–85 kg</strong> operando apenas a <strong>5–8 A por motor</strong> y temperaturas tibias estables.</li>
     <li><strong>Baja Latencia y Cero Cinetosis en VR:</strong> La telemetría por UART aislada y el lazo PID a 1 kHz mantuvieron la respuesta electrónica en <strong>~7–11 ms</strong>, logrando <strong>0% de mareo</strong> en todas las pruebas con realidad virtual y <strong>80% de aprobación en realismo</strong>.</li>
     <li><strong>Cinemática y Rigidez Confirmadas:</strong> La longitud de manivela, las barras roscadas M10 y la junta universal demostraron respuesta ágil en frenado y resistencia mecánica sin daños ni holguras.</li>
-    <li><strong>Mejoras Prioritarias para la Etapa 2:</strong> Con base en el 30% de usuarios que percibió movimientos bruscos, la siguiente iteración de software incorporará <strong>perfiles seleccionables de intensidad y filtrado <em>washout</em></strong> (<em>Confort / F4 Estándar / Competición</em>), registro automático de telemetría de corriente y temperatura en el dashboard, y la migración comercial a periféricos Direct Drive (MOZA Racing).</li>
+    <li><strong>Mejoras Prioritarias para la Etapa 2:</strong> (a) Migrar a una <strong>arquitectura de doble ESP32</strong> (un ESP32 dedicado a WiFi/App móvil/telemetría y un segundo ESP32 exclusivo para el lazo PID de los 2 motores y lectura de los 2 encoders AS5600) para eliminar los "tics" al usar la app móvil; (b) incorporar <strong>perfiles seleccionables de intensidad y filtrado <em>washout</em></strong> (<em>Confort / F4 Estándar / Competición</em>) atendiendo al 30% de usuarios que percibió movimientos bruscos; y (c) avanzar hacia periféricos Direct Drive (MOZA Racing).</li>
   </ol>
 </div>
