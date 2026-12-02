@@ -8,26 +8,26 @@ permalink: /construccion/
 
 # Construcción del simulador
 
-La construcción de DELTA comenzó con perfiles de aluminio, piezas de unión y un asiento. Durante el montaje incorporamos los soportes del volante y los pedales, la base inferior y el sistema de movimiento. Las fotos y los videos recogen ese proceso entre octubre y noviembre de 2026.
+El proceso de construcción del simulador DELTA comprendió la preparación de perfiles de aluminio y elementos de unión, el ensamble del chasis y el asiento, la instalación de los soportes del volante y los pedales, y la integración de la base inferior y del sistema de movimiento. El registro de fabricación y pruebas corresponde a octubre y noviembre de 2026.
 
 ## Diseño de referencia
 
 <div class="latex-box">
   <div class="latex-box-title">Autoría del diseño mecánico de partida</div>
-  <p>El diseño original no es nuestro. Tomamos como referencia la tesis de <strong>Lluís Castella Delgado</strong>, <em>Design and Assembly of a 2-DOF Motion Simulator for Racing Applications</em>, presentada en la EPSEM en enero de 2025, bajo la dirección de la Dra. Mª Dolors Riera Colom.</p>
-  <p>En DELTA usamos esa referencia para construir el prototipo e hicimos adaptaciones durante el montaje y la integración.</p>
+  <p>El diseño mecánico original es obra de <strong>Lluís Castella Delgado</strong> y se documenta en su tesis <em>Design and Assembly of a 2-DOF Motion Simulator for Racing Applications</em>, presentada en la EPSEM en enero de 2025, bajo la dirección de la Dra. Mª Dolors Riera Colom.</p>
+  <p>A partir de ese diseño de referencia, el equipo DELTA realizó la construcción del prototipo y las adaptaciones de montaje e integración.</p>
   <p><a href="https://drive.google.com/file/d/1WvyUTJh59SUTz-m-xBVwfGI4Lh5N3Nhg/view?usp=sharing" target="_blank" rel="noopener noreferrer">Consultar la tesis de referencia</a></p>
 </div>
 
-Las fechas indicadas corresponden a la captura registrada en los archivos. La fotografía de los perfiles sobre la mesa no conserva una fecha. Todos los videos se reproducen sin audio.
+La cronología se establece a partir de las fechas de captura de los archivos. La fotografía de los perfiles preparados sobre la mesa carece de fecha registrada. Los videos se presentan sin audio.
 
 ## 1. Preparación de materiales y periféricos
 
-Antes del ensamble reunimos los perfiles y los elementos de unión. Las ranuras de los perfiles permiten colocar soportes y moverlos durante el ajuste del asiento, el volante y la pedalera.
+La preparación del ensamble incluyó la organización de los perfiles de aluminio y los elementos de unión. La configuración ranurada de los perfiles permite desplazar los puntos de fijación para ajustar la posición del asiento, el volante y la pedalera.
 
 <figure class="build-evidence">
   <a href="{{ '/assets/construccion/perfiles-mesa.jpg' | relative_url }}"><img src="{{ '/assets/construccion/perfiles-mesa.jpg' | relative_url }}" alt="Perfiles de aluminio cortados y elementos de unión ordenados sobre una mesa" width="900" height="1600" loading="lazy"></a>
-  <figcaption>Perfiles y herrajes preparados para el montaje. Esta fotografía no tiene fecha de captura disponible.</figcaption>
+  <figcaption>Preparación de perfiles y herrajes para el ensamble. Fecha de captura no registrada.</figcaption>
 </figure>
 
 <div class="build-gallery">
@@ -43,19 +43,19 @@ Antes del ensamble reunimos los perfiles y los elementos de unión. Las ranuras 
 
 ## 2. Fabricación de piezas
 
-El registro del 9 de octubre muestra el corte de una placa metálica en el taller. Se distinguen contornos y perforaciones de varias piezas distribuidas en la misma placa.
+El 9 de octubre se registró el corte de piezas sobre placa metálica en el taller. El registro de la operación incluye los contornos y las perforaciones de varias piezas distribuidas en una misma placa.
 
 <figure class="build-evidence">
   <video controls muted playsinline preload="none" width="1024" height="576" poster="{{ '/assets/construccion/corte-placas.jpg' | relative_url }}" aria-label="Corte de piezas en placa metálica" aria-describedby="corte-caption">
     <source src="{{ '/assets/construccion/corte-placas.mp4' | relative_url }}" type="video/mp4">
-    Tu navegador no puede reproducir este video. <a href="{{ '/assets/construccion/corte-placas.mp4' | relative_url }}">Descargar el video del corte.</a>
+    Reproducción de video no disponible en este navegador. <a href="{{ '/assets/construccion/corte-placas.mp4' | relative_url }}">Descargar el video del corte.</a>
   </video>
   <figcaption id="corte-caption">Fabricación de piezas en placa, 9 de octubre. Duración aproximada: 17 segundos.</figcaption>
 </figure>
 
 ## 3. Ensamble del chasis y el asiento
 
-Para el 12 de octubre ya estaban unidos los largueros y el soporte del asiento. Probamos la posición de una persona sentada para revisar la disposición del conjunto antes de completar los soportes de los periféricos.
+El ensamble registrado el 12 de octubre comprende la unión de los largueros y la fijación del soporte del asiento. Se realizó una revisión de la posición de conducción con un ocupante, previa a la instalación completa de los soportes de los periféricos.
 
 <div class="build-gallery">
   <figure class="build-evidence">
@@ -70,7 +70,7 @@ Para el 12 de octubre ya estaban unidos los largueros y el soporte del asiento. 
 
 ## 4. Montaje del volante y los soportes
 
-La fotografía del 21 de octubre muestra el volante sujeto a su soporte. El asiento todavía no aparece instalado en esta vista y hay perfiles y piezas alrededor: el ensamble seguía abierto a ajustes.
+En el ensamble del 21 de octubre, el volante se encontraba fijado a su soporte sobre el chasis de aluminio. La estructura permanecía en proceso de ajuste, sin el asiento visible en el registro de esta fase.
 
 <figure class="build-evidence">
   <a href="{{ '/assets/construccion/soporte-volante.jpg' | relative_url }}"><img src="{{ '/assets/construccion/soporte-volante.jpg' | relative_url }}" alt="Chasis de aluminio en proceso de montaje con el volante instalado en su soporte" loading="lazy"></a>
@@ -79,7 +79,7 @@ La fotografía del 21 de octubre muestra el volante sujeto a su soporte. El asie
 
 <details class="build-supplement">
   <summary>Registro complementario del taller</summary>
-  <p>Este recorrido breve muestra el espacio de trabajo y sus máquinas. Corresponde al 21 de octubre.</p>
+  <p>Registro del espacio de trabajo y de la maquinaria del taller correspondiente al 21 de octubre.</p>
   <figure class="build-evidence">
     <video controls muted playsinline preload="none" width="720" height="1280" poster="{{ '/assets/construccion/taller.jpg' | relative_url }}" aria-label="Recorrido breve del taller">
       <source src="{{ '/assets/construccion/taller.mp4' | relative_url }}" type="video/mp4">
@@ -91,14 +91,14 @@ La fotografía del 21 de octubre muestra el volante sujeto a su soporte. El asie
 
 ## 5. Ensayos con los periféricos y el conjunto montado
 
-El 2 de noviembre registramos una sesión con usuario, volante y pedales frente al simulador de conducción. En el segundo video se ve el conjunto sin ocupante, con la base inferior y los soportes ya montados.
+El 2 de noviembre se realizó una sesión de operación del simulador con un ocupante, volante y pedales frente a la simulación de conducción. El registro complementario presenta el conjunto sin ocupante, con la base inferior y los soportes instalados.
 
 <figure class="build-evidence">
   <video controls muted playsinline preload="none" width="720" height="1280" poster="{{ '/assets/construccion/prueba-conduccion.jpg' | relative_url }}" aria-label="Sesión de conducción con volante y pedales" aria-describedby="conduccion-caption">
     <source src="{{ '/assets/construccion/prueba-conduccion.mp4' | relative_url }}" type="video/mp4">
     <a href="{{ '/assets/construccion/prueba-conduccion.mp4' | relative_url }}">Descargar el video de conducción.</a>
   </video>
-  <figcaption id="conduccion-caption">Sesión de uso de los periféricos, 2 de noviembre. Se conserva la secuencia completa de aproximadamente 64 segundos.</figcaption>
+  <figcaption id="conduccion-caption">Registro completo del ensayo de operación de los periféricos, 2 de noviembre. Duración aproximada: 64 segundos.</figcaption>
 </figure>
 
 <figure class="build-evidence">
@@ -111,12 +111,12 @@ El 2 de noviembre registramos una sesión con usuario, volante y pedales frente 
 
 ## 6. Ajustes del montaje
 
-En el registro del 17 de noviembre el simulador ya tiene el arnés azul y el conjunto de conducción instalado. El equipo trabaja junto a la base y al mecanismo. La segunda fotografía, del 19 de noviembre, recoge una pieza metálica perforada durante esta etapa de ajustes.
+El montaje de esta etapa integra el asiento con arnés azul y los periféricos de conducción. El 17 de noviembre se documentó el trabajo del equipo sobre la base y el mecanismo de movimiento. Como parte del mismo periodo de ajustes, el 19 de noviembre se registró el detalle de una pieza metálica perforada.
 
 <div class="build-gallery">
   <figure class="build-evidence">
     <a href="{{ '/assets/construccion/conjunto-arnes.jpg' | relative_url }}"><img src="{{ '/assets/construccion/conjunto-arnes.jpg' | relative_url }}" alt="Simulador con asiento, arnés azul, volante y pedalera durante los ajustes de la base" loading="lazy"></a>
-    <figcaption>Trabajo sobre el conjunto montado, 17 de noviembre.</figcaption>
+    <figcaption>Ajustes en la base y el mecanismo del conjunto montado, 17 de noviembre.</figcaption>
   </figure>
   <figure class="build-evidence">
     <a href="{{ '/assets/construccion/pieza-ajuste.jpg' | relative_url }}"><img src="{{ '/assets/construccion/pieza-ajuste.jpg' | relative_url }}" alt="Detalle de una pieza metálica con perforaciones" loading="lazy"></a>
@@ -126,7 +126,7 @@ En el registro del 17 de noviembre el simulador ya tiene el arnés azul y el con
 
 ## 7. Ensayo con usuario y realidad virtual
 
-El 24 de noviembre probamos el conjunto con una persona que utiliza el visor de realidad virtual, el volante y los pedales, con el arnés colocado. Este registro muestra el estado del prototipo en esa sesión.
+El ensayo del 24 de noviembre integró el uso del visor de realidad virtual con el volante y la pedalera. La prueba se realizó sobre el conjunto montado hasta esa fecha, con un ocupante y el arnés colocado.
 
 <figure class="build-evidence">
   <video controls muted playsinline preload="none" width="1280" height="720" poster="{{ '/assets/construccion/ensayo-vr.jpg' | relative_url }}" aria-label="Ensayo del simulador con usuario y visor de realidad virtual" aria-describedby="vr-caption">
@@ -138,7 +138,7 @@ El 24 de noviembre probamos el conjunto con una persona que utiliza el visor de 
 
 ### Diferencias en la configuración documentada
 
-La tesis de Castella Delgado describe el sistema de movimiento en los apartados 3.2.1 y 3.2.3. Nuestra [memoria de hardware]({{ '/01-justificacion-hardware/' | relative_url }}) recoge una configuración distinta:
+La tesis de Castella Delgado describe el sistema de movimiento en los apartados 3.2.1 y 3.2.3. La [memoria de hardware de DELTA]({{ '/01-justificacion-hardware/' | relative_url }}) documenta las siguientes diferencias de configuración:
 
 | Elemento | Tesis de referencia | Documentación de DELTA |
 |:---|:---|:---|
@@ -146,18 +146,18 @@ La tesis de Castella Delgado describe el sistema de movimiento en los apartados 
 | Actuación | Motores MY1016Z | Motorreductores NMRV040 |
 | Lectura de posición | Sensor Hall con poleas y correa | Encoders magnéticos AS5600 |
 
-Estas diferencias corresponden a las especificaciones de ambos documentos. Las vistas generales no permiten comprobar qué sensor o controlador estaba instalado en cada sesión. Los ensayos grabados tampoco miden precisión, latencia o carga admisible; esos resultados necesitan pruebas específicas.
+La comparación corresponde a las especificaciones de ambos documentos. Las vistas generales del montaje no permiten identificar el sensor o controlador instalado en cada sesión. La precisión, la latencia y la carga admisible requieren ensayos instrumentados; las grabaciones de uso no aportan esas mediciones.
 
 El montaje electrónico y los ensayos en banco se describen en [Gabinete de control y evidencia electrónica]({{ '/02-gabinete-control-electronica/' | relative_url }}).
 
 ## 8. Secuencia completa
 
-El siguiente video reúne la secuencia completa del trabajo en el simulador, desde los avances de construcción hasta el conjunto en uso.
+La secuencia audiovisual comprende las etapas de construcción y los ensayos de operación del prototipo.
 
 <figure class="build-evidence">
   <video controls muted playsinline preload="none" width="960" height="540" aria-label="Secuencia completa de la construcción y uso del simulador DELTA" aria-describedby="final-caption">
     <source src="{{ '/assets/construccion/secuencia-completa.mp4' | relative_url }}" type="video/mp4">
-    Tu navegador no puede reproducir este video. <a href="{{ '/assets/construccion/secuencia-completa.mp4' | relative_url }}">Descargar la secuencia completa.</a>
+    Reproducción de video no disponible en este navegador. <a href="{{ '/assets/construccion/secuencia-completa.mp4' | relative_url }}">Descargar la secuencia completa.</a>
   </video>
   <figcaption id="final-caption">Secuencia completa del proyecto. Duración: 2 minutos y 23 segundos. Sin audio.</figcaption>
 </figure>
