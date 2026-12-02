@@ -416,4 +416,167 @@ En la industria de ingeniería mecatrónica, manufactura avanzada y simulación 
 
 </div>
 
+---
+
+## 5. Modelos de Negocio y Esquemas de Comercialización
+
+Además de la venta unitaria, **DELTA 2DOF Pro** está concebido para operar bajo **tres modalidades comerciales escalables**, adaptadas tanto a clientes B2B (academias y escuderías de Fórmula 4) como a la operación de centros propios de simulación de alta afluencia:
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin: 1.4rem 0;">
+
+  <div class="latex-box" style="margin: 0; border-top: 4px solid #E00034; background: #ffffff;">
+    <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #E00034;">Modelo de Negocio 1 · Local Propio</div>
+    <h4 style="margin: 0.25rem 0 0.5rem 0; color: #1a1a1a;">Centro / Lounge F4 (20 Unidades)</h4>
+    <div style="font-size: 1.25rem; font-weight: 800; color: #1a1a1a; margin-bottom: 0.5rem;">$250 MXN <span style="font-size: 0.8rem; font-weight: 500; color: #64748b;">/ sesión 30 min</span></div>
+    <p style="font-size: 0.86rem; color: #475569; margin: 0;">Operación de local propio con <strong>20 cabinas DELTA 2DOF</strong> gestionadas mediante la <strong>App Móvil ApexMotion 2DOF</strong> (agenda digital y desbloqueo por <strong>código QR</strong>). ROI estimado de <strong>4 a 10 meses</strong> según ocupación (20%–35%).</p>
+  </div>
+
+  <div class="latex-box" style="margin: 0; border-top: 4px solid #0366d6; background: #ffffff;">
+    <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #0366d6;">Opción 2 · Arrendamiento B2B</div>
+    <h4 style="margin: 0.25rem 0 0.5rem 0; color: #1a1a1a;">Renta Mensual (Academias / Escuderías)</h4>
+    <div style="font-size: 1.25rem; font-weight: 800; color: #1a1a1a; margin-bottom: 0.5rem;">$19,500 MXN <span style="font-size: 0.8rem; font-weight: 500; color: #64748b;">/ mes + IVA</span></div>
+    <p style="font-size: 0.86rem; color: #475569; margin: 0;">($22,620 MXN IVA incl. / $1,131 USD/mes). Equipo completo sin descapitalización inicial, mantenimiento preventivo, soporte directo de los 4 líderes y <strong>opción a compra</strong> acreditando hasta el 40% de rentas.</p>
+  </div>
+
+  <div class="latex-box" style="margin: 0; border-top: 4px solid #16a34a; background: #ffffff;">
+    <div style="font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: #16a34a;">Opción 3 · Venta Directa</div>
+    <h4 style="margin: 0.25rem 0 0.5rem 0; color: #1a1a1a;">Compra Llave en Mano F4</h4>
+    <div style="font-size: 1.25rem; font-weight: 800; color: #1a1a1a; margin-bottom: 0.5rem;">$146,160 MXN <span style="font-size: 0.8rem; font-weight: 500; color: #64748b;">IVA incl.</span></div>
+    <p style="font-size: 0.86rem; color: #475569; margin: 0;">($126,000 MXN + IVA / $7,308 USD). Propiedad total, 12 meses de garantía, instalación en sitio y recuperación de inversión equivalente a <strong>~2 jornadas reales de pista F4</strong> ahorradas.</p>
+  </div>
+
+</div>
+
+### 5.1. Modelo de Negocio 1: Corrida Financiera de Local Propio (20 Unidades + App Móvil QR)
+
+Este esquema aprovecha el auge del *simracing* y del automovilismo (Fórmula 1 / Fórmula 4 en México) instalando un **centro comercial de simulación con 20 unidades DELTA 2DOF**, dirigido a pilotos junior en formación, entusiastas del automovilismo, ligas universitarias y grupos corporativos.
+
+Toda la operación del local se automatiza a través del repositorio independiente **[ApexMotion 2DOF App](https://github.com/SebasEng/apexmotion-2dof-app)** (React Native + Supabase + MQTT):
+- El cliente inicia sesión con Google, elige su cabina (`CAB-01` a `CAB-20`), fecha, horario y duración.
+- Al llegar al local, **escanea el código QR físico de la cabina**; el sistema valida su reserva vigente en Supabase y habilita automáticamente la cabina y su mesa de control (modo F4, telemetría 3D en vivo, iluminación WS2815 y paro de seguridad remoto).
+
+<div style="overflow-x: auto; margin: 1rem 0 1.5rem 0;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
+    <thead>
+      <tr style="background: #1e293b; color: #ffffff;">
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a;">Concepto Financiero (Local de 20 Cabinas DELTA 2DOF)</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Escenario Conservador (20% ocup.)</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Escenario Objetivo (35% ocup.)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>CAPEX — Flota de 20 unidades DELTA 2DOF</strong> *(costo directo volumen ~$79,000 MXN c/u)*</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$1,580,000 MXN ($79,000 USD)</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$1,580,000 MXN ($79,000 USD)</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>CAPEX — Adecuación de local, red eléctrica/UPS, mobiliario y lanzamiento</strong></td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$420,000 MXN ($21,000 USD)</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$420,000 MXN ($21,000 USD)</td>
+      </tr>
+      <tr style="background: #f1f5f9;">
+        <td style="padding: 0.65rem; border: 1px solid #cbd5e1; font-weight: 700;">INVERSIÓN INICIAL TOTAL (CAPEX)</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">$2,000,000 MXN ($100,000 USD)</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">$2,000,000 MXN ($100,000 USD)</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Horas vendidas/mes *(20 cabinas × 10 h/día × 26 días × % ocupación)*</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">1,040 horas / mes</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">1,820 horas / mes</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Ingresos Mensuales Brutos</strong> *(tarifa $250 MXN / 30 min = $500 MXN / hora)*</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$520,000 MXN ($26,000 USD)</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$910,000 MXN ($45,500 USD)</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>OPEX Mensual Estimado</strong> *(renta local CDMX $120k, nómina $110k, luz/red $35k, manto./mkt $55k)*</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">-$320,000 MXN (-$16,000 USD)</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">-$320,000 MXN (-$16,000 USD)</td>
+      </tr>
+      <tr style="background: #f0fff4; color: #166534;">
+        <td style="padding: 0.7rem; border: 1px solid #bbf7d0; font-weight: 800;">UTILIDAD OPERATIVA MENSUAL ESTIMADA (EBITDA)</td>
+        <td style="padding: 0.7rem; text-align: right; border: 1px solid #bbf7d0; font-weight: 800;">$200,000 MXN ($10,000 USD)</td>
+        <td style="padding: 0.7rem; text-align: right; border: 1px solid #bbf7d0; font-weight: 800;">$590,000 MXN ($29,500 USD)</td>
+      </tr>
+      <tr style="background: #fff0f2; color: #b00028;">
+        <td style="padding: 0.7rem; border: 1px solid #f5c2c7; font-weight: 800;">RETORNO DE INVERSIÓN ESTIMADO (PAYBACK)</td>
+        <td style="padding: 0.7rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800;">~10.0 meses</td>
+        <td style="padding: 0.7rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800;">~3.4 a 5.0 meses</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 5.2. Opción 2: Renta Mensual B2B para Academias y Escuderías F4
+
+Pensada para **academias de karting/F4, universidades y escuderías** que desean incorporar entrenamiento en simulador sin desembolsar capital inicial (gasto operativo deducible):
+
+- **Renta mensual por unidad:** **$19,500.00 MXN + IVA** (**$22,620.00 MXN IVA incl.** / **$1,131.00 USD/mes**), contrato mínimo de 6 meses.
+- **Descuento por flotilla (3+ unidades):** 10% de descuento en la renta mensual.
+- **Incluye:** Plataforma 2DOF completa con MOZA Direct Drive, Meta Quest 3, UPS, integración F4, mantenimiento preventivo mensual y soporte técnico prioritario por los 4 líderes de área.
+- **Opción a compra:** Si la academia decide adquirir definitivamente el equipo al término del contrato, se acredita hasta el **40% de las rentas pagadas** hacia el valor de compra llave en mano.
+
+### 5.3. Opción 3: Compra Directa Llave en Mano
+
+Detallada en la **Sección 4 (`COT-DELTA-2026-001`)** por **$126,000.00 MXN + IVA** (**$146,160.00 MXN IVA incluido** / **$7,308.00 USD**). Frente a un costo promedio de **$60,000 a $120,000 MXN por jornada real de pista en Fórmula 4**, el cliente amortiza la inversión completa en **~2 días de pruebas ahorrados**.
+
+---
+
+## 6. Benchmark Comparativo del Mercado (DELTA vs. Competencia)
+
+Para demostrar la competitividad de **DELTA 2DOF Pro (Edición Fórmula 4)** frente a las alternativas disponibles actualmente para un cliente en México:
+
+<div style="overflow-x: auto; margin: 1rem 0 1.5rem 0;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
+    <thead>
+      <tr style="background: #1e293b; color: #ffffff;">
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 22%;">Factor de Evaluación</th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 24%;">Simulador Estático Comercial</th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 26%;">2DOF / 3DOF Importado<br/><small style="font-weight:400;">(D-BOX / NLR / DOF Reality + periféricos)</small></th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #b00028; background: #E00034; width: 28%;">DELTA 2DOF Pro (Fórmula 4)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Precio Llave en Mano</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">$50,000 – $70,000 MXN</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">$260,000 – $500,000+ MXN<br/><small style="color:#64748b;">(+ flete internacional y aduanas)</small></td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; background: #fff5f7; font-weight: 700; color: #b00028;">$146,160 MXN IVA incl.<br/><small>($7,308 USD · Hasta 55% menor costo)</small></td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Retroalimentación Física (Pitch / Roll)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Nula (solo visual)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Sí (2DOF / 3DOF)</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; background: #fff5f7; font-weight: 600;">Sí · Lazo PID 1 kHz (~7–11 ms · 0% mareo VR)</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Periféricos (Direct Drive + VR + UPS)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Generalmente se venden aparte</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">No incluidos en precio base del actuador</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; background: #fff5f7; font-weight: 600;">MOZA Direct Drive + Meta Quest 3 + UPS incluidos</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">App Móvil con Agenda y QR (Locales)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">No incluye</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Software propietario cerrado / licencias anuales</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; background: #fff5f7; font-weight: 600;">ApexMotion 2DOF propia (reservas, QR y control 3D)</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Soporte Técnico y Refacciones</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Básico / terceros</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Extranjero (semanas de espera y envío en USD)</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; background: #fff5f7; font-weight: 600;">Directo en CDMX por los 4 líderes · Refacciones locales</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Esquemas de Renta B2B / Local</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Poco atractivo comercialmente</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Solo compra de contado</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; background: #fff5f7; font-weight: 600;">Compra, Renta Mensual B2B y Modelo Local 20 u.</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
 </div>

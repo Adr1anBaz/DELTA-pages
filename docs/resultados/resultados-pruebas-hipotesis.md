@@ -109,11 +109,84 @@ Los ensayos con carga real permitieron validar tanto el dimensionamiento mecáni
 
 > **Validación de la selección de actuadores:** El hecho de que los motores demanden picos de solo **5 a 8 A** moviendo un conjunto piloto+chasis de **110–120 kg** demuestra que el **balanceo de masas sobre la junta universal 2DOF** y la **relación 40:1 de los reductores NMRV040** fueron dimensionados correctamente: los motores solo vencen el momento de inercia y el desbalanceo dinámico sin trabajar forzados ni sobrecalentarse.
 
+### Visualización Comparativa de Márgenes de Ingeniería (Pruebas de Simulación)
+
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.2rem; margin: 1.2rem 0 1.8rem 0;">
+
+  <div class="latex-box" style="margin: 0; background: #ffffff;">
+    <div style="font-weight: 700; font-size: 0.95rem; color: #1a1a1a; margin-bottom: 0.9rem;">Margen Eléctrico por Motor (Amperes)</div>
+    <div style="margin-bottom: 0.75rem;">
+      <div style="display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 3px;">
+        <span><strong>Pico real medido (piloto 80–85 kg)</strong></span>
+        <span style="font-weight: 700; color: #16a34a;">5 – 8 A</span>
+      </div>
+      <div style="background: #e2e8f0; border-radius: 6px; height: 14px; overflow: hidden;">
+        <div style="width: 18.6%; background: #16a34a; height: 100%; border-radius: 6px;"></div>
+      </div>
+    </div>
+    <div style="margin-bottom: 0.75rem;">
+      <div style="display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 3px;">
+        <span>Capacidad nominal Fuente 24 V</span>
+        <span style="font-weight: 700; color: #0366d6;">30 A (3.75× margen)</span>
+      </div>
+      <div style="background: #e2e8f0; border-radius: 6px; height: 14px; overflow: hidden;">
+        <div style="width: 69.8%; background: #0366d6; height: 100%; border-radius: 6px;"></div>
+      </div>
+    </div>
+    <div>
+      <div style="display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 3px;">
+        <span>Capacidad pico Driver BTS7960</span>
+        <span style="font-weight: 700; color: #64748b;">43 A (5.38× margen)</span>
+      </div>
+      <div style="background: #e2e8f0; border-radius: 6px; height: 14px; overflow: hidden;">
+        <div style="width: 100%; background: #64748b; height: 100%; border-radius: 6px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="latex-box" style="margin: 0; background: #ffffff;">
+    <div style="font-weight: 700; font-size: 0.95rem; color: #1a1a1a; margin-bottom: 0.9rem;">Margen de Latencia Anti-Mareo en VR (ms)</div>
+    <div style="margin-bottom: 0.75rem;">
+      <div style="display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 3px;">
+        <span><strong>DELTA 2DOF (PC → UART → PID 1 kHz)</strong></span>
+        <span style="font-weight: 700; color: #16a34a;">~7 – 11 ms (0% mareo)</span>
+      </div>
+      <div style="background: #e2e8f0; border-radius: 6px; height: 14px; overflow: hidden;">
+        <div style="width: 22%; background: #16a34a; height: 100%; border-radius: 6px;"></div>
+      </div>
+    </div>
+    <div style="margin-bottom: 0.75rem;">
+      <div style="display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 3px;">
+        <span>Inicio umbral perceptual visuo-vestibular</span>
+        <span style="font-weight: 700; color: #d97706;">20 ms</span>
+      </div>
+      <div style="background: #e2e8f0; border-radius: 6px; height: 14px; overflow: hidden;">
+        <div style="width: 40%; background: #f59e0b; height: 100%; border-radius: 6px;"></div>
+      </div>
+    </div>
+    <div>
+      <div style="display: flex; justify-content: space-between; font-size: 0.82rem; margin-bottom: 3px;">
+        <span>Umbral crítico de cinetosis (mareo VR)</span>
+        <span style="font-weight: 700; color: #E00034;">50 ms</span>
+      </div>
+      <div style="background: #e2e8f0; border-radius: 6px; height: 14px; overflow: hidden;">
+        <div style="width: 100%; background: #E00034; height: 100%; border-radius: 6px;"></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
 ---
 
-### 3.4. Hallazgo Crítico en Etapa 1: Concurrencia WiFi (App Móvil) vs. Control en un Solo ESP32
+### 3.4. Hallazgo Crítico en Etapa 1: Concurrencia WiFi (App Móvil ApexMotion 2DOF) vs. Control en un Solo ESP32
 
-El **único problema operativo relevante** detectado durante las pruebas integrales ocurrió al activar simultáneamente la conexión **WiFi para la aplicación móvil** junto con la operación completa del simulador sobre un **único microcontrolador ESP32**:
+El proyecto DELTA se complementa con una aplicación móvil desarrollada en un repositorio independiente —**[ApexMotion 2DOF App](https://github.com/SebasEng/apexmotion-2dof-app)** (*React Native / Expo SDK 58 + Supabase + MQTT*)—, diseñada específicamente para habilitar el **modelo de negocio de locales comerciales (20 unidades)** mediante:
+- **Agenda y reservas por cabina** (login con Google OAuth + PKCE, selección de cabina, fecha, hora y duración).
+- **Check-in y desbloqueo por código QR** (escaneo del QR físico de la cabina para emitir credenciales temporales MQTT solo durante la sesión vigente).
+- **Mesa de control («Garage») en tiempo real:** gemelo digital 3D del monoplaza sincronizado con la telemetría, selector de modo **Fórmula 4 (F4)**, control de tiras LED WS2815, monitoreo MQTT y botón de paro remoto de seguridad.
+
+Al realizar la integración simultánea de esta aplicación vía **WiFi** con el control completo del simulador sobre un **único microcontrolador ESP32**, se presentó el **único problema operativo relevante** de la Etapa 1 (Hipótesis **H6 — No Validada**):
 
 - **Comportamiento observado:** A pesar de tener los procesos divididos en los dos núcleos del ESP32, al sumar la pila WiFi con la gran cantidad de entradas y salidas activas (2 encoders I2C, 2 motores PWM, 2 sensores de temperatura, paro de emergencia, relé, LEDs y UART), el sistema comenzó a presentar pequeñas anomalías de sincronización manifestadas como **"tics" o micro-tirones** en los motores.
 - **Validación de la partición Dual-Core:** Es importante destacar que **cada subsistema probado por separado funcionó correctamente**, y que **la división en dos núcleos sí fue efectiva** para separar sensores y tareas no críticas en tiempo real (como las sondas de temperatura DS18B20 y monitoreo auxiliar) en el Core 0, manteniendo un excelente tiempo de respuesta del lazo **PID** para los dos motores en el Core 1.
