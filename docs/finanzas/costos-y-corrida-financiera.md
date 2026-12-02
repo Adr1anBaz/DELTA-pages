@@ -59,9 +59,10 @@ Para facilitar el control presupuestal, las compras de componentes base y acceso
 | **Compras en el Centro (CDMX)** | 64 | **$2,648.50** | $132.43 | **15.70%** | Electrónica discreta, encoders AS5600, KBPC-5010, placas fenólicas, LED WS2815 y rótulas M10 |
 | **GRAN TOTAL PROTOTIPO** | **128** | **$16,873.03** | **$843.65** | **100.00%** | **Electrónica, potencia, sensado y actuación 2DOF** |
 
+<h4 style="text-align: center; margin: 1.5rem 0 0.25rem 0; color: #1a1a1a;">Distribución del Gasto Real del Prototipo (MXN)</h4>
+
 ```mermaid
 pie showData
-    title Distribución del Gasto Real del Prototipo (MXN)
     "AliExpress (Actuación 2DOF - 62.3%)" : 10504.53
     "UNIT Electronics Unificado (22.0%)" : 3720.00
     "Compras en el Centro CDMX (15.7%)" : 2648.50

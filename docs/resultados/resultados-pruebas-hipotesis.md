@@ -53,7 +53,7 @@ Esta sección concentra los **resultados objetivos y cuantitativos** obtenidos d
 
 ## 2. Matriz de Validación de Hipótesis de Ingeniería
 
-Para evaluar de manera objetiva la **Etapa 1** del simulador **DELTA 2DOF**, se definieron cinco hipótesis técnicas verificables mediante pruebas instrumentadas en laboratorio y ensayos con pilotos:
+Para evaluar de manera objetiva la **Etapa 1** del simulador **DELTA 2DOF**, se definieron seis hipótesis técnicas verificables mediante pruebas instrumentadas en laboratorio y ensayos con pilotos:
 
 | ID | Hipótesis Planteada | Criterio Objetivo de Validación | Resultado Experimental Observado | Dictamen |
 |:---:|:---|:---|:---|:---:|
@@ -62,6 +62,7 @@ Para evaluar de manera objetiva la **Etapa 1** del simulador **DELTA 2DOF**, se 
 | **H3** | El gabinete de control con ventilación forzada (12 V) y las fuentes **24 V / 30 A** sostienen sesiones extensas sin sobrecalentamiento. | Operación continua $\ge 1.5\,\text{h}$ sin disparos térmicos en DS18B20 ni sobretemperatura en drivers/fuentes. | Prueba continua de **~2 horas** sin fatiga del sistema: sondas **DS18B20** en rango estándar; inspección manual en **BTS7960** y **fuentes 24 V / 30 A** confirmó temperatura tibia habitual. | **VALIDADA** |
 | **H4** | La longitud seleccionada de **manivela** y **barra roscada M10** proporciona reacción rápida y fidelidad dinámica en frenadas y curvas de **Fórmula 4**. | Respuesta ágil sin holguras mecánicas y sensación física coherente con la telemetría de frenado/giro. | Excelente tiempo de respuesta y reacción inmediata al frenado; los participantes confirmaron que los movimientos corresponden a los de conducción real. | **VALIDADA** |
 | **H5** | La experiencia integral (movimiento 2DOF + visores VR) resulta realista y cómoda para usuarios de distinto perfil. | $\ge 75\%$ de percepción de realismo y $\ge 70\%$ de comodidad operativa en pruebas con $N = 10$ usuarios. | **80% (8/10)** calificó la experiencia con VR como muy realista y **70% (7/10)** se sintió muy cómodo; **30% (3/10)** percibió la intensidad como brusca/exagerada. | **VALIDADA** *(Ajuste de perfiles en Etapa 2)* |
+| **H6** | Un solo microcontrolador **ESP32** (dividido en dos núcleos) puede ejecutar simultáneamente la conexión **WiFi con la aplicación móvil**, lectura de sensores no críticos y el control **PID de los dos motores** sin degradación. | Operación simultánea fluida de app móvil WiFi + sensores auxiliares + lazo PID 1 kHz libre de interrupciones o micro-tirones. | Al activar WiFi junto con todas las E/S en un solo ESP32 aparecieron comportamientos tipo **"tics"** en los motores. Probados por separado funcionan correctamente, pero se concluye la necesidad de **dos ESP32 dedicados** (uno para WiFi/app móvil/sensores no críticos y otro exclusivo para control PID de los 2 motores y 2 encoders AS5600). | **NO VALIDADA** *(Requiere 2× ESP32 en Etapa 2)* |
 
 ---
 
@@ -121,6 +122,16 @@ El **único problema operativo relevante** detectado durante las pruebas integra
   1. **ESP32 #1 (Telemetría, Cálculos y Conectividad WiFi):** Encargado de la conexión WiFi con la aplicación móvil, puente MQTT, cálculos de telemetría y periféricos auxiliares no críticos (temperatura, iluminación).
   2. **ESP32 #2 (Control Crítico en Tiempo Real):** Dedicado **exclusivamente** al lazo cerrado **PID de los dos motores** y a la lectura continua de los **dos encoders magnéticos AS5600**, eliminando por completo cualquier contención por interrupciones de red.
 
+<div class="schematic-wrapper" style="margin: 1.4rem 0;">
+  <video controls playsinline preload="metadata" style="width: 100%; max-height: 480px; border-radius: 6px; background: #000;">
+    <source src="{{ '/assets/video/video_hallazgo_wifi_app_movil_tics.mp4' | relative_url }}#t=0.5" type="video/mp4">
+    Su navegador no soporta reproducción de video HTML5. <a href="{{ '/assets/video/video_hallazgo_wifi_app_movil_tics.mp4' | relative_url }}">Descargar video</a>.
+  </video>
+  <div class="schematic-caption">
+    <strong>Evidencia en Video (Hipótesis H6 — No Validada):</strong> Registro del comportamiento tipo <em>"tics"</em> y anomalías de sincronización al operar simultáneamente la conexión WiFi / aplicación móvil y el control de movimiento sobre un único ESP32, motivo por el cual se define la arquitectura de doble ESP32 para la Etapa 2.
+  </div>
+</div>
+
 ---
 
 ## 4. Evaluación Experimental con Usuarios ($N = 10$): Cuantificación de Percepción
@@ -133,16 +144,18 @@ Para complementar los datos instrumentados con la experiencia real del piloto (*
 | **Realismo e inmersión con visores VR** | **8 / 10 (80%)**<br/>Muy realista | **2 / 10 (20%)**<br/>Dificultad inicial para abstraerse | Alta coherencia entre movimiento físico y visual; el 20% refleja la curva normal de adaptación inicial al VR. |
 | **Tolerancia vestibular (ausencia de mareo)** | **10 / 10 (100%)**<br/>Sin mareo | **0 / 10 (0%)**<br/>Casos de cinetosis | Valida la baja latencia UART + PID 1 kHz y la correcta dirección de las fuerzas *Pitch/Roll*. |
 
+<h4 style="text-align: center; margin: 1.5rem 0 0.25rem 0; color: #1a1a1a;">Comodidad e Intensidad de Movimiento (N = 10)</h4>
+
 ```mermaid
 pie showData
-    title Comodidad e Intensidad de Movimiento (N = 10)
     "Muy cómodos (70%)" : 7
     "Sensación brusca / exagerada (30%)" : 3
 ```
 
+<h4 style="text-align: center; margin: 1.5rem 0 0.25rem 0; color: #1a1a1a;">Realismo Percibido con Visores VR (N = 10)</h4>
+
 ```mermaid
 pie showData
-    title Realismo Percibido con Visores VR (N = 10)
     "Muy realista (80%)" : 8
     "Adaptación inicial requerida (20%)" : 2
 ```
