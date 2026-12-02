@@ -651,7 +651,9 @@ A continuación se presentan los registros en video de las pruebas funcionales d
 
 4. **[Costos y Corrida Financiera]({{ '/costos-cotizacion/' | relative_url }}):** Presupuesto real ejercido del prototipo (UNIT Electronics unificado, Compras en el Centro y AliExpress), directorio de proveedores CNC y cotización comercial formal llave en mano (MXN / USD).
 
-5. **[Prácticas de Sistemas Embebidos]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
+5. **[Resultados, Pruebas e Hipótesis]({{ '/resultados-validacion/' | relative_url }}):** Validación de hipótesis (Etapa 1), pruebas continuas de 2 horas, mediciones térmicas y de corriente (5–8 A), latencia UART/PID, evaluación con usuarios ($N = 10$) y conclusiones.
+
+6. **[Prácticas de Sistemas Embebidos]({{ '/docs/practicas/' | relative_url }}):** Diagramas de bloques, RTT WiFi vs Bluetooth, MQTT, Firestore y protocolos de comunicación.
 
 ---
 

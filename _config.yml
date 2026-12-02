@@ -10,6 +10,7 @@ plugins:
 # Configuración para GitHub Pages
 url: "https://adr1anbaz.github.io"
 baseurl: "/DELTA-pages"
+favicon_ico: "/assets/img/favicon.png"
 
 # Configuración Formato, Header y Footer
 just_the_docs:
