@@ -38,13 +38,13 @@ En esta sección se documenta la **inversión real ejecutada** en el prototipo d
   </div>
   <div class="latex-box" style="margin: 0; border-top: 4px solid #0366d6; text-align: center;">
     <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Cotización Comercial F4 (Subtotal)</div>
-    <div style="font-size: 1.7rem; font-weight: 800; color: #0366d6; margin: 0.25rem 0;">$368,200.00 MXN</div>
-    <div style="font-size: 0.9rem; color: #475569;">≈ $18,410.00 USD · Más IVA</div>
+    <div style="font-size: 1.7rem; font-weight: 800; color: #0366d6; margin: 0.25rem 0;">$126,000.00 MXN</div>
+    <div style="font-size: 0.9rem; color: #475569;">≈ $6,300.00 USD · Más IVA</div>
   </div>
   <div class="latex-box" style="margin: 0; border-top: 4px solid #16a34a; text-align: center;">
     <div style="font-size: 0.82rem; text-transform: uppercase; color: #64748b; font-weight: 600;">Total Llave en Mano F4 (con IVA)</div>
-    <div style="font-size: 1.7rem; font-weight: 800; color: #16a34a; margin: 0.25rem 0;">$427,112.00 MXN</div>
-    <div style="font-size: 0.9rem; color: #475569;">≈ $21,355.60 USD · IVA 16% incl.</div>
+    <div style="font-size: 1.7rem; font-weight: 800; color: #16a34a; margin: 0.25rem 0;">$146,160.00 MXN</div>
+    <div style="font-size: 0.9rem; color: #475569;">≈ $7,308.00 USD · IVA 16% incl.</div>
   </div>
 </div>
 
@@ -173,9 +173,11 @@ El presupuesto del prototipo (**$16,873.03 MXN**) refleja exclusivamente la adqu
 4. **Inmersión en Realidad Virtual (Meta Quest 3):** Visor **Meta Quest 3** con cable Link de alta velocidad y correa ergonómica para sesiones continuas de práctica en pista sin fatiga.
 5. **Respaldo eléctrico profesional (No-Break / UPS):** Unidad **UPS de 1500 VA / 900 W** con regulación automática de voltaje (AVR) y protección contra sobrecargas, evitando cortes bruscos que desenergicen la plataforma en plena prueba F4.
 
-### 3.2. Valuación del Tiempo Profesional — 4 Líderes de Área (Tarifas de Referencia en EE. UU.)
+### 3.2. Valuación de Ingeniería de Desarrollo 0 → 1 (Costo NRE — Referencia Industrial EE. UU.)
 
-En la industria de ingeniería mecatrónica, manufactura avanzada y simulación automotriz en **Estados Unidos**, los especialistas líderes (*Lead Engineers / Senior Consultants*) facturan entre **$84 y $98 USD/hora** dependiendo de su disciplina (electrónica embebida/control en tiempo real, manufactura mecánica/CNC y software de telemetría). El siguiente desglose cuantifica el esfuerzo profesional de los **4 líderes de área de DELTA** requerido para personalizar, manufacturar, integrar, validar y dar soporte técnico a un simulador F4 llave en mano:
+En la industria de ingeniería mecatrónica, manufactura avanzada y simulación automotriz en **Estados Unidos**, los especialistas líderes (*Lead Engineers / Senior Consultants*) facturan entre **$84 y $98 USD/hora**. La siguiente tabla cuantifica el **valor económico del tiempo profesional (Ingeniería No Recurrente / NRE)** que representó desarrollar el simulador DELTA 2DOF **de cero a uno** (diseño de PCBs, arquitectura dual-core PID, estructura CAD/CNC y telemetría F4):
+
+> **Nota financiera clave:** Esta valuación refleja el **valor de desarrollo inicial (0 → 1)** ya amortizado en la plataforma DELTA. **No se traslada como cargo directo a la cotización comercial por unidad**, ya que los diseños, firmware, PCBs y software ya están construidos y validados; en la propuesta comercial al cliente, el valor de los 4 líderes se engloba únicamente en la partida de **Instalación en Sitio, Puesta en Marcha y Soporte Técnico Especializado F4**.
 
 <div style="overflow-x: auto; margin: 1rem 0 1.5rem 0;">
   <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
@@ -185,9 +187,9 @@ En la industria de ingeniería mecatrónica, manufactura avanzada y simulación 
         <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a;">Responsable DELTA</th>
         <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Tarifa Ref. EE. UU. (USD/hr)</th>
         <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Equiv. (MXN/hr)</th>
-        <th style="padding: 0.65rem; text-align: center; border: 1px solid #0f172a;">Horas Proyecto</th>
-        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Subtotal (MXN)</th>
-        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Subtotal (USD)</th>
+        <th style="padding: 0.65rem; text-align: center; border: 1px solid #0f172a;">Horas 0 → 1</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Valuación (MXN)</th>
+        <th style="padding: 0.65rem; text-align: right; border: 1px solid #0f172a;">Valuación (USD)</th>
       </tr>
     </thead>
     <tbody>
@@ -230,16 +232,10 @@ En la industria de ingeniería mecatrónica, manufactura avanzada y simulación 
     </tbody>
     <tfoot>
       <tr style="background: #f1f5f9;">
-        <td colspan="4" style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">TOTAL INGENIERÍA ESPECIALIZADA (4 LÍDERES DE ÁREA)</td>
+        <td colspan="4" style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">VALUACIÓN TOTAL DE DESARROLLO 0 → 1 (NRE — REFERENCIA)</td>
         <td style="padding: 0.65rem; text-align: center; border: 1px solid #cbd5e1; font-weight: 700;">120 hrs</td>
         <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800; white-space: nowrap;">$221,200.00 MXN</td>
         <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800; white-space: nowrap;">$11,060.00 USD</td>
-      </tr>
-      <tr style="background: #fff5f7;">
-        <td colspan="4" style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 700; color: #b00028;">+ BOLSA DE SOPORTE TÉCNICO ESPECIALIZADO F4 (5 hrs por cada líder)</td>
-        <td style="padding: 0.65rem; text-align: center; border: 1px solid #f5c2c7; font-weight: 700; color: #b00028;">20 hrs</td>
-        <td style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; color: #b00028; white-space: nowrap;">$36,400.00 MXN</td>
-        <td style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; color: #b00028; white-space: nowrap;">$1,820.00 USD</td>
       </tr>
     </tfoot>
   </table>
@@ -347,41 +343,30 @@ En la industria de ingeniería mecatrónica, manufactura avanzada y simulación 
         <tr>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">07</td>
           <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
-            <strong>Ingeniería Especializada — 4 Líderes de Área (120 hrs · Referencia Industrial EE. UU.)</strong><br/>
-            <span style="font-size: 0.82rem; color: #475569;">Tiempo profesional dedicado de los 4 líderes especialistas: Electrónica/Control PID (35 hrs), Manufactura Mecánica y Estructura (25 hrs), CAD 3D/Corte Láser CNC/Transmisión (25 hrs) y Software/Telemetría F4 (35 hrs).</span>
+            <strong>Instalación en Sitio, Puesta en Marcha y Soporte Técnico Especializado F4</strong><br/>
+            <span style="font-size: 0.82rem; color: #475569;">Traslado en CDMX y Área Metropolitana, ensamble integral en sitio, nivelación, calibración de ceros magnéticos AS5600, pruebas de seguridad (E-Stop), capacitación operativa y <strong>soporte técnico especializado F4</strong> impartido directamente por los líderes de área (ajuste de perfiles de circuito, telemetría y mantenimiento preventivo).</span>
           </td>
           <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$221,200.00</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$221,200.00</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$11,060.00</td>
-        </tr>
-        <tr style="background: #f8fafc;">
-          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">08</td>
-          <td style="padding: 0.65rem; border: 1px solid #e2e8f0;">
-            <strong>Instalación en Sitio, Puesta en Marcha y Póliza de Soporte Técnico Especializado F4</strong><br/>
-            <span style="font-size: 0.82rem; color: #475569;">Traslado, ensamble integral en sitio, nivelación, calibración de ceros magnéticos AS5600, pruebas de seguridad (E-Stop), capacitación operativa y <strong>bolsa de 20 horas de soporte técnico especializado</strong> impartido directamente por los 4 líderes de área.</span>
-          </td>
-          <td style="padding: 0.65rem; text-align: center; border: 1px solid #e2e8f0;">1</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$46,900.00</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$46,900.00</td>
-          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$2,345.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$25,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700; white-space: nowrap;">$25,900.00</td>
+          <td style="padding: 0.65rem; text-align: right; border: 1px solid #e2e8f0; white-space: nowrap;">$1,295.00</td>
         </tr>
       </tbody>
       <tfoot>
         <tr style="background: #f1f5f9;">
           <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700;">SUBTOTAL EQUIPO LLAVE EN MANO F4 (SIN IVA)</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$368,200.00</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$18,410.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$126,000.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 700; white-space: nowrap;">$6,300.00</td>
         </tr>
         <tr style="background: #f8fafc;">
           <td colspan="4" style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600;">IVA (16% — México)</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$58,912.00</td>
-          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$2,945.60</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$20,160.00</td>
+          <td style="padding: 0.7rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 600; white-space: nowrap;">$1,008.00</td>
         </tr>
         <tr style="background: #fff0f2; color: #b00028;">
           <td colspan="4" style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem;">TOTAL COTIZACIÓN FORMAL (IVA INCLUIDO)</td>
-          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$427,112.00 MXN</td>
-          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$21,355.60 USD</td>
+          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$146,160.00 MXN</td>
+          <td style="padding: 0.85rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800; font-size: 1rem; white-space: nowrap;">$7,308.00 USD</td>
         </tr>
       </tfoot>
     </table>
