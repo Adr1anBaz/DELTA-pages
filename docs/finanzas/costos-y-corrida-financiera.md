@@ -466,34 +466,46 @@ Toda la operación del local se automatiza a través del repositorio independien
     </thead>
     <tbody>
       <tr>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>CAPEX — Flota de 20 unidades DELTA 2DOF</strong> *(costo directo volumen ~$79,000 MXN c/u)*</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$1,580,000 MXN ($79,000 USD)</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$1,580,000 MXN ($79,000 USD)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">
+          <strong>CAPEX — Flota de 20 unidades DELTA 2DOF</strong><br/>
+          <span style="font-size: 0.8rem; color: #64748b;"><em>Costo directo por volumen: ~$79,000 MXN c/u</em></span>
+        </td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$1,580,000 MXN<br/><span style="font-size: 0.8rem; color: #64748b;">($79,000 USD)</span></td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$1,580,000 MXN<br/><span style="font-size: 0.8rem; color: #64748b;">($79,000 USD)</span></td>
       </tr>
       <tr style="background: #f8fafc;">
         <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>CAPEX — Adecuación de local, red eléctrica/UPS, mobiliario y lanzamiento</strong></td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$420,000 MXN ($21,000 USD)</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$420,000 MXN ($21,000 USD)</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$420,000 MXN<br/><span style="font-size: 0.8rem; color: #64748b;">($21,000 USD)</span></td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">$420,000 MXN<br/><span style="font-size: 0.8rem; color: #64748b;">($21,000 USD)</span></td>
       </tr>
       <tr style="background: #f1f5f9;">
         <td style="padding: 0.65rem; border: 1px solid #cbd5e1; font-weight: 700;">INVERSIÓN INICIAL TOTAL (CAPEX)</td>
-        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">$2,000,000 MXN ($100,000 USD)</td>
-        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">$2,000,000 MXN ($100,000 USD)</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">$2,000,000 MXN<br/><span style="font-size: 0.8rem; font-weight: 600; color: #475569;">($100,000 USD)</span></td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">$2,000,000 MXN<br/><span style="font-size: 0.8rem; font-weight: 600; color: #475569;">($100,000 USD)</span></td>
       </tr>
       <tr>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Horas vendidas/mes *(20 cabinas × 10 h/día × 26 días × % ocupación)*</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">1,040 horas / mes</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">1,820 horas / mes</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">
+          <strong>Horas vendidas / mes</strong><br/>
+          <span style="font-size: 0.8rem; color: #64748b;"><em>20 cabinas × 10 h/día × 26 días × % ocupación</em></span>
+        </td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 600;">1,040 horas / mes</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 600;">1,820 horas / mes</td>
       </tr>
       <tr style="background: #f8fafc;">
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Ingresos Mensuales Brutos</strong> *(tarifa $250 MXN / 30 min = $500 MXN / hora)*</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$520,000 MXN ($26,000 USD)</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$910,000 MXN ($45,500 USD)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">
+          <strong>Ingresos Mensuales Brutos</strong><br/>
+          <span style="font-size: 0.8rem; color: #64748b;"><em>Tarifa $250 MXN / 30 min = $500 MXN / hora</em></span>
+        </td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$520,000 MXN<br/><span style="font-size: 0.8rem; font-weight: 500; color: #64748b;">($26,000 USD)</span></td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$910,000 MXN<br/><span style="font-size: 0.8rem; font-weight: 500; color: #64748b;">($45,500 USD)</span></td>
       </tr>
       <tr>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>OPEX Mensual Estimado</strong> *(renta local CDMX $120k, nómina $110k, luz/red $35k, manto./mkt $55k)*</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">-$320,000 MXN (-$16,000 USD)</td>
-        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">-$320,000 MXN (-$16,000 USD)</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">
+          <strong>OPEX Mensual Estimado</strong><br/>
+          <span style="font-size: 0.8rem; color: #64748b;"><em>Renta local CDMX $120k · Nómina $110k · Luz/red $35k · Manto./mkt $55k</em></span>
+        </td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">-$320,000 MXN<br/><span style="font-size: 0.8rem; color: #64748b;">(-$16,000 USD)</span></td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #e2e8f0;">-$320,000 MXN<br/><span style="font-size: 0.8rem; color: #64748b;">(-$16,000 USD)</span></td>
       </tr>
       <tr style="background: #f0fff4; color: #166534;">
         <td style="padding: 0.7rem; border: 1px solid #bbf7d0; font-weight: 800;">UTILIDAD OPERATIVA MENSUAL ESTIMADA (EBITDA)</td>
