@@ -24,14 +24,14 @@ permalink: /
 <div class="schematic-wrapper" style="margin: 1.4rem 0 1.8rem 0; border-top: 3px solid #E00034;">
   <div style="font-weight: 700; font-size: 1.08rem; color: #1a1a1a; margin-bottom: 0.75rem; display: flex; align-items: center; justify-content: center; gap: 8px;">
     <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#E00034" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-    Demostración Principal en Operación: Simulador de Carreras DELTA 2DOF (Fórmula 4)
+    Presentación y Demostración Completa: Simulador de Carreras DELTA 2DOF (Fórmula 4)
   </div>
   <video controls playsinline preload="metadata" style="width: 100%; max-height: 520px; border-radius: 6px; background: #000;">
-    <source src="{{ '/assets/video/video_demostracion_principal_delta_2dof_f4.mp4' | relative_url }}#t=0.5" type="video/mp4">
-    Su navegador no soporta reproducción de video HTML5. <a href="{{ '/assets/video/video_demostracion_principal_delta_2dof_f4.mp4' | relative_url }}">Descargar video</a>.
+    <source src="{{ '/assets/video/video_presentacion_completa_delta_2dof_f4.mp4' | relative_url }}#t=0.5" type="video/mp4">
+    Su navegador no soporta reproducción de video HTML5. <a href="{{ '/assets/video/video_presentacion_completa_delta_2dof_f4.mp4' | relative_url }}">Descargar video</a>.
   </video>
   <div class="schematic-caption">
-    <strong>Video Principal:</strong> Demostración en vivo del simulador de carreras <strong>DELTA 2DOF</strong> operando en pruebas de conducción para <strong>Fórmula 4 (F4)</strong>, integrando movimiento de cabeceo (<em>Pitch</em>) y balanceo (<em>Roll</em>) en tiempo real, realidad virtual y gabinete de control electrónico.
+    <strong>Video Principal (~5 min):</strong> Presentación y demostración integral del proyecto <strong>DELTA 2DOF (Fórmula 4)</strong>, mostrando la arquitectura del sistema, el gabinete de control electrónico, la respuesta dinámica en <em>Pitch</em> y <em>Roll</em> en tiempo real y la experiencia de conducción inmersiva.
   </div>
 </div>
 

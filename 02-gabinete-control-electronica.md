@@ -457,6 +457,18 @@ A continuación se presentan los registros en video de las pruebas funcionales d
 
 </div>
 
+### 5.8. Demostración en Operación: Cabina 2DOF con Realidad Virtual y Gabinete Integrado
+
+<div class="schematic-wrapper">
+  <video controls playsinline preload="metadata" style="width: 100%; max-height: 480px; border-radius: 6px; background: #000;">
+    <source src="{{ '/assets/video/video_demostracion_principal_delta_2dof_f4.mp4' | relative_url }}#t=0.5" type="video/mp4">
+    Su navegador no soporta reproducción de video HTML5. <a href="{{ '/assets/video/video_demostracion_principal_delta_2dof_f4.mp4' | relative_url }}">Descargar video</a>.
+  </video>
+  <div class="schematic-caption">
+    <strong>Video 5.9:</strong> Prueba integrada en vivo del simulador <strong>DELTA 2DOF</strong> operando en pruebas de conducción para <strong>Fórmula 4 (F4)</strong> con movimiento de cabeceo (<em>Pitch</em>) y balanceo (<em>Roll</em>) sincronizado, realidad virtual y gabinete de control electrónico en operación.
+  </div>
+</div>
+
 ---
 
 ## 6. Resumen de Estado del Proyecto y Conclusiones Técnicas
