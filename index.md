@@ -241,74 +241,221 @@ permalink: /
 
 ---
 
-## Cronograma de Desarrollo del Proyecto (Semestre Otoño 2026)
+## Cronograma de Desarrollo del Proyecto · Etapa 1 (Otoño 2026)
 
-Evolución cronológica de las actividades de diseño, manufactura, integración electrónica, pruebas de simulación y cierre de la **Etapa 1** del simulador **DELTA 2DOF (Fórmula 4)** desde **agosto hasta diciembre de 2026**:
+Cronograma tipo Gantt de las **10 actividades ejecutadas desde agosto hasta el 3 de diciembre de 2026**, indicando el **peso porcentual de cada actividad** sobre el alcance total de la Etapa 1 y su **progreso acumulado hasta alcanzar el 100%**:
 
-</div>
+<div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 10px; padding: 1.25rem; margin: 1.2rem 0 1.6rem 0; box-shadow: 0 4px 14px rgba(0,0,0,0.05);">
+  <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.75rem; margin-bottom: 1rem;">
+    <div>
+      <div style="font-size: 1.18rem; font-weight: 800; color: #1a1a1a;">Cronograma de Actividades · Simulador DELTA 2DOF (Fórmula 4)</div>
+      <div style="font-size: 0.82rem; color: #64748b;">Semestre Otoño 2026 · Inicio: Agosto 2026 · Cierre Etapa 1: <strong>3 de diciembre de 2026 (100%)</strong></div>
+    </div>
+    <span style="display: inline-block; background: #fff0f2; color: #E00034; font-weight: 700; font-size: 0.8rem; padding: 4px 10px; border-radius: 999px; border: 1px solid #f5c2c7;">
+      Etapa 1: 100% Completada (3 Dic 2026)
+    </span>
+  </div>
 
-```mermaid
-flowchart TD
-    M1["<b>AGOSTO 2026 · Conceptualización y Diseño Base</b><br/>Definición F4 · Análisis tesis referencia · Diagrama de bloques y esquemático<br/>Dimensionamiento analítico NMRV040 (200 W, 40:1) y fuentes 24 V / 30 A"]
-    M2["<b>SEPTIEMBRE 2026 · Procura y Protocolos</b><br/>Adquisición de componentes (AliExpress, UNIT Electronics, Centro CDMX)<br/>Pruebas de latencia UART/I2C/SPI/1-Wire, RTT WiFi vs. BT y broker MQTT"]
-    M3["<b>OCTUBRE 2026 · Manufactura Mecánica y CAD</b><br/>Corte láser de acero CNC (9 oct) · Ensamble chasis aluminio y asiento (12 oct)<br/>Modelado Simulink · Montaje volante/pedales (21 oct) · CAD gabinete control (28 oct)"]
-    M4["<b>NOVIEMBRE 2026 · Gabinete CNC, PID y Validación</b><br/>Fresado CNC de 3 modelos de PCB (4 placas) e impresión 3D (2–6 nov)<br/>Corte láser acrílico gabinete y cableado GX-16/XT60 (10–11 nov)<br/>Sintonización PID 1 kHz · Pruebas 2 h (5–8 A, 0% mareo VR) · Encuesta N=10 · Hallazgo H6 App"]
-    M5["<b>DICIEMBRE 2026 · Documentación y Presentación Final</b><br/>Corrida financiera, 3 modelos de negocio y sitio GitHub Pages DELTA<br/>Video oficial de demostración (~5 min) · Presentación Final en el LAM (3 dic)"]
+  <div style="overflow-x: auto;">
+    <table style="width: 100%; min-width: 780px; border-collapse: collapse; font-size: 0.8rem; table-layout: fixed;">
+      <thead>
+        <tr>
+          <th rowspan="2" style="width: 34%; padding: 0.65rem; text-align: left; border: 1px solid #cbd5e1; background: #f8fafc; color: #1a1a1a; font-size: 0.88rem; font-weight: 800;">Actividades (Etapa 1)</th>
+          <th rowspan="2" style="width: 6%; padding: 0.45rem; text-align: center; border: 1px solid #cbd5e1; background: #f8fafc; color: #1a1a1a; font-weight: 700;">Peso</th>
+          <th rowspan="2" style="width: 7%; padding: 0.45rem; text-align: center; border: 1px solid #cbd5e1; background: #f8fafc; color: #E00034; font-weight: 800;">Acum.</th>
+          <th colspan="17" style="padding: 0.45rem; text-align: center; border: 1px solid #cbd5e1; background: #1e293b; color: #ffffff; font-size: 0.86rem; letter-spacing: 0.3px;">Meses (Semanas · Otoño 2026)</th>
+        </tr>
+        <tr style="background: #f1f5f9; color: #1e293b; font-weight: 700;">
+          <th colspan="4" style="padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1;">Agosto</th>
+          <th colspan="4" style="padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1;">Septiembre</th>
+          <th colspan="4" style="padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1;">Octubre</th>
+          <th colspan="4" style="padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1;">Noviembre</th>
+          <th colspan="1" style="padding: 0.4rem; text-align: center; border: 1px solid #cbd5e1; background: #fff0f2; color: #E00034;">Dic</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- 1. Definición F4 y cálculo (8% | 8%) Ago S1-S3 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>1. Definición F4 y cálculo dinámico</strong><br/><span style="font-size: 0.72rem; color: #64748b;">Referencia tesis · NMRV040 · Fuentes 24V/30A</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">8%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">8%</td>
+          <td style="border: 1px solid #e2e8f0; background: #ef4444;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #ef4444;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #ef4444;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 2. Arquitectura y diagramas (8% | 16%) Ago S3-S4 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>2. Arquitectura y diagramas base</strong><br/><span style="font-size: 0.72rem; color: #64748b;">Esquemático general y diagrama de bloques</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">8%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">16%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #f97316;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #f97316;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 3. Procura y compra BOM (10% | 26%) Sep S1-S3 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>3. Procura y compra de BOM</strong><br/><span style="font-size: 0.72rem; color: #64748b;">AliExpress, UNIT Electronics y Centro ($16,873)</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">10%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">26%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #facc15;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #facc15;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #facc15;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 4. Protocolos y telemetría (8% | 34%) Sep S2-S4 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>4. Protocolos y telemetría base</strong><br/><span style="font-size: 0.72rem; color: #64748b;">UART/I2C/SPI, RTT, MQTT y Assetto Corsa</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">8%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">34%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #a3e635;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #a3e635;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #a3e635;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 5. Manufactura mecánica y chasis (15% | 49%) Oct S1-S4 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>5. Manufactura chasis y corte láser CNC</strong><br/><span style="font-size: 0.72rem; color: #64748b;">Perfiles, acero CNC (9 oct), asiento (12 oct), volante (21 oct)</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">15%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">49%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #22c55e;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #22c55e;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #22c55e;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #22c55e;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 6. PCBs CNC + Gabinete acrílico (15% | 64%) Oct S4 - Nov S2 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>6. PCBs CNC (4 placas) y gabinete</strong><br/><span style="font-size: 0.72rem; color: #64748b;">Fresado 3 diseños, 3D PETG, láser acrílico (10–11 nov)</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">15%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">64%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #06b6d4;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #06b6d4;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #06b6d4;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 7. Control PID 1 kHz y banco (12% | 76%) Nov S2-S3 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>7. Control PID 1 kHz y pruebas banco</strong><br/><span style="font-size: 0.72rem; color: #64748b;">ESP32 Dual-Core, AS5600, DS18B20, relé 12V y E-Stop</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">12%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">76%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #3b82f6;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #3b82f6;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 8. Pruebas VR 2 h, N=10 y App QR (10% | 86%) Nov S3-S4 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>8. Validación VR (2 h), N=10 y App QR</strong><br/><span style="font-size: 0.72rem; color: #64748b;">5–8 A/motor · 0% mareo · 80% realismo · Hallazgo H6</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">10%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">86%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #8b5cf6;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #8b5cf6;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td>
+        </tr>
+        <!-- 9. Documentación, finanzas y video (8% | 94%) Nov S4 - Dic S1 -->
+        <tr>
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #e2e8f0; color: #1e293b;"><strong>9. Documentación, finanzas y video 5 min</strong><br/><span style="font-size: 0.72rem; color: #64748b;">Sitio web, cotización &lt;$150k y 3 modelos de negocio</span></td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">8%</td>
+          <td style="text-align: center; border: 1px solid #e2e8f0; font-weight: 700; color: #475569;">94%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #d946ef;"></td>
+          <td style="border: 1px solid #e2e8f0; background: #d946ef;"></td>
+        </tr>
+        <!-- 10. Presentación final LAM (6% | 100%) Dic S1 (3 dic) -->
+        <tr style="background: #fff5f7;">
+          <td style="padding: 0.5rem 0.6rem; border: 1px solid #f5c2c7; color: #b00028;"><strong>10. Cierre Etapa 1 y Presentación LAM</strong><br/><span style="font-size: 0.72rem; color: #9f1239;">Demostración en vivo y entrega · 3 de diciembre 2026</span></td>
+          <td style="text-align: center; border: 1px solid #f5c2c7; font-weight: 800; color: #b00028;">6%</td>
+          <td style="text-align: center; border: 1px solid #f5c2c7; font-weight: 800; color: #E00034;">100%</td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td><td style="border: 1px solid #e2e8f0;"></td>
+          <td style="border: 1px solid #f5c2c7; background: #E00034;"></td>
+        </tr>
+      </tbody>
+      <tfoot>
+        <tr style="background: #f1f5f9; font-weight: 800; color: #1e293b;">
+          <td style="padding: 0.55rem 0.6rem; border: 1px solid #cbd5e1; text-align: right;">TOTAL AVANCE ETAPA 1 (AL 3 DE DICIEMBRE DE 2026)</td>
+          <td style="text-align: center; border: 1px solid #cbd5e1;">100%</td>
+          <td style="text-align: center; border: 1px solid #cbd5e1; color: #16a34a;">100%</td>
+          <td colspan="4" style="text-align: center; border: 1px solid #cbd5e1; font-size: 0.74rem; color: #475569;">Cierre Ago: 16%</td>
+          <td colspan="4" style="text-align: center; border: 1px solid #cbd5e1; font-size: 0.74rem; color: #475569;">Cierre Sep: 34%</td>
+          <td colspan="4" style="text-align: center; border: 1px solid #cbd5e1; font-size: 0.74rem; color: #475569;">Cierre Oct: 49%</td>
+          <td colspan="4" style="text-align: center; border: 1px solid #cbd5e1; font-size: 0.74rem; color: #475569;">Cierre Nov: 86%</td>
+          <td colspan="1" style="text-align: center; border: 1px solid #cbd5e1; font-size: 0.74rem; background: #dcfce7; color: #166534;">100%</td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
 
-    M1 --> M2 --> M3 --> M4 --> M5
-
-    style M1 fill:#fff5f7,stroke:#E00034,stroke-width:1.5px,color:#1a1a1a
-    style M2 fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
-    style M3 fill:#f0fff4,stroke:#2ea44f,stroke-width:1.5px,color:#1a1a1a
-    style M4 fill:#f1f8ff,stroke:#0366d6,stroke-width:2px,color:#1a1a1a
-    style M5 fill:#E00034,stroke:#b00028,stroke-width:2px,color:#ffffff
-```
-
-<div class="no-katex" markdown="1">
-
-<div style="overflow-x: auto; margin: 1.2rem 0 1.8rem 0;">
-  <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
-    <thead>
-      <tr style="background: #1e293b; color: #ffffff;">
-        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 16%;">Periodo (2026)</th>
-        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 24%;">Fase del Proyecto</th>
-        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 42%;">Hitos y Entregables Ejecutados</th>
-        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 18%;">Áreas Líderes</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Agosto</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Diseño Conceptual y Cálculo</strong></td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Definición del alcance Fórmula 4 (F4), estudio del diseño de referencia, memoria de cálculo de torque/inercia y diagramas eléctricos/bloques iniciales.</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Electrónica y Control · Manufactura</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Septiembre</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Procura y Comunicaciones</strong></td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Compra de motorreductores NMRV040, cardán, fuentes 24 V / 30 A y sensado (BOM $16,873.03 MXN); caracterización de buses UART/I2C/SPI/1-Wire, RTT y MQTT.</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Electrónica · Software y Telemetría</td>
-      </tr>
-      <tr>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Octubre</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Manufactura Mecánica y CAD</strong></td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Preparación de perfiles de aluminio (5–8 oct), corte láser de acero CNC (9 oct), ensamble de chasis y asiento (12 oct), montaje de volante/soportes (21 oct), modelo Simulink y CAD del gabinete (28 oct).</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Manufactura Estructural · CAD/CNC 3D · Electrónica</td>
-      </tr>
-      <tr style="background: #f8fafc;">
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Noviembre</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Gabinete CNC, PID y Validación</strong></td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Fresado CNC de las 4 PCBs (principal, 2× KBPC-5010/C1, auxiliar 12 V) e impresión 3D (2–6 nov); corte láser acrílico y cableado GX-16/XT60 (10–11 nov); control PID 1 kHz, pruebas continuas de 2 h (5–8 A, 0% mareo VR), encuesta N = 10 y pruebas con App ApexMotion (hallazgo H6).</td>
-        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Todo el equipo (4 Líderes de Área)</td>
-      </tr>
-      <tr style="background: #fff5f7;">
-        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; font-weight: 700; color: #b00028;">Diciembre</td>
-        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; color: #b00028;"><strong>Cierre y Presentación Final</strong></td>
-        <td style="padding: 0.6rem; border: 1px solid #f5c2c7;">Publicación del portal técnico-comercial DELTA, corrida financiera (3 modelos de negocio), video oficial (~5 min) y presentación final con demostración en vivo en el LAM (Universidad Iberoamericana CDMX).</td>
-        <td style="padding: 0.6rem; border: 1px solid #f5c2c7;">Todo el equipo (4 Líderes de Área)</td>
-      </tr>
-    </tbody>
-  </table>
+  <!-- Progresión Mensual Acumulada hacia el 100% -->
+  <div style="margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid #e2e8f0;">
+    <div style="font-weight: 700; font-size: 0.92rem; color: #1a1a1a; margin-bottom: 0.75rem;">
+      Evolución del Cumplimiento Acumulado de la Etapa 1 (Agosto → 3 de Diciembre de 2026)
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 0.75rem;">
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.65rem;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;"><span>Agosto</span><span style="color: #ef4444;">16%</span></div>
+        <div style="background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden;"><div style="width: 16%; background: #ef4444; height: 100%;"></div></div>
+        <div style="font-size: 0.72rem; color: #64748b; margin-top: 4px;">+16% · Diseño y cálculo</div>
+      </div>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.65rem;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;"><span>Septiembre</span><span style="color: #ca8a04;">34%</span></div>
+        <div style="background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden;"><div style="width: 34%; background: #eab308; height: 100%;"></div></div>
+        <div style="font-size: 0.72rem; color: #64748b; margin-top: 4px;">+18% · BOM y protocolos</div>
+      </div>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.65rem;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;"><span>Octubre</span><span style="color: #16a34a;">49%</span></div>
+        <div style="background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden;"><div style="width: 49%; background: #22c55e; height: 100%;"></div></div>
+        <div style="font-size: 0.72rem; color: #64748b; margin-top: 4px;">+15% · Chasis y acero CNC</div>
+      </div>
+      <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 0.65rem;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 700; margin-bottom: 4px;"><span>Noviembre</span><span style="color: #2563eb;">86%</span></div>
+        <div style="background: #e2e8f0; height: 8px; border-radius: 4px; overflow: hidden;"><div style="width: 86%; background: #3b82f6; height: 100%;"></div></div>
+        <div style="font-size: 0.72rem; color: #64748b; margin-top: 4px;">+37% · Gabinete, PID y VR</div>
+      </div>
+      <div style="background: #fff5f7; border: 1px solid #f5c2c7; border-radius: 6px; padding: 0.65rem;">
+        <div style="display: flex; justify-content: space-between; font-size: 0.78rem; font-weight: 800; margin-bottom: 4px; color: #b00028;"><span>3 Dic 2026</span><span style="color: #E00034;">100%</span></div>
+        <div style="background: #fecdd3; height: 8px; border-radius: 4px; overflow: hidden;"><div style="width: 100%; background: #E00034; height: 100%;"></div></div>
+        <div style="font-size: 0.72rem; color: #9f1239; margin-top: 4px;">+14% · Cierre y LAM</div>
+      </div>
+    </div>
+  </div>
 </div>
 
 ---
