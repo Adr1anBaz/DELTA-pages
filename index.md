@@ -241,6 +241,78 @@ permalink: /
 
 ---
 
+## Cronograma de Desarrollo del Proyecto (Semestre Otoño 2026)
+
+Evolución cronológica de las actividades de diseño, manufactura, integración electrónica, pruebas de simulación y cierre de la **Etapa 1** del simulador **DELTA 2DOF (Fórmula 4)** desde **agosto hasta diciembre de 2026**:
+
+</div>
+
+```mermaid
+flowchart TD
+    M1["<b>AGOSTO 2026 · Conceptualización y Diseño Base</b><br/>Definición F4 · Análisis tesis referencia · Diagrama de bloques y esquemático<br/>Dimensionamiento analítico NMRV040 (200 W, 40:1) y fuentes 24 V / 30 A"]
+    M2["<b>SEPTIEMBRE 2026 · Procura y Protocolos</b><br/>Adquisición de componentes (AliExpress, UNIT Electronics, Centro CDMX)<br/>Pruebas de latencia UART/I2C/SPI/1-Wire, RTT WiFi vs. BT y broker MQTT"]
+    M3["<b>OCTUBRE 2026 · Manufactura Mecánica y CAD</b><br/>Corte láser de acero CNC (9 oct) · Ensamble chasis aluminio y asiento (12 oct)<br/>Modelado Simulink · Montaje volante/pedales (21 oct) · CAD gabinete control (28 oct)"]
+    M4["<b>NOVIEMBRE 2026 · Gabinete CNC, PID y Validación</b><br/>Fresado CNC de 3 modelos de PCB (4 placas) e impresión 3D (2–6 nov)<br/>Corte láser acrílico gabinete y cableado GX-16/XT60 (10–11 nov)<br/>Sintonización PID 1 kHz · Pruebas 2 h (5–8 A, 0% mareo VR) · Encuesta N=10 · Hallazgo H6 App"]
+    M5["<b>DICIEMBRE 2026 · Documentación y Presentación Final</b><br/>Corrida financiera, 3 modelos de negocio y sitio GitHub Pages DELTA<br/>Video oficial de demostración (~5 min) · Presentación Final en el LAM (3 dic)"]
+
+    M1 --> M2 --> M3 --> M4 --> M5
+
+    style M1 fill:#fff5f7,stroke:#E00034,stroke-width:1.5px,color:#1a1a1a
+    style M2 fill:#f8fafc,stroke:#334155,stroke-width:1.5px,color:#1a1a1a
+    style M3 fill:#f0fff4,stroke:#2ea44f,stroke-width:1.5px,color:#1a1a1a
+    style M4 fill:#f1f8ff,stroke:#0366d6,stroke-width:2px,color:#1a1a1a
+    style M5 fill:#E00034,stroke:#b00028,stroke-width:2px,color:#ffffff
+```
+
+<div class="no-katex" markdown="1">
+
+<div style="overflow-x: auto; margin: 1.2rem 0 1.8rem 0;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
+    <thead>
+      <tr style="background: #1e293b; color: #ffffff;">
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 16%;">Periodo (2026)</th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 24%;">Fase del Proyecto</th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 42%;">Hitos y Entregables Ejecutados</th>
+        <th style="padding: 0.65rem; text-align: left; border: 1px solid #0f172a; width: 18%;">Áreas Líderes</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Agosto</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Diseño Conceptual y Cálculo</strong></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Definición del alcance Fórmula 4 (F4), estudio del diseño de referencia, memoria de cálculo de torque/inercia y diagramas eléctricos/bloques iniciales.</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Electrónica y Control · Manufactura</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Septiembre</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Procura y Comunicaciones</strong></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Compra de motorreductores NMRV040, cardán, fuentes 24 V / 30 A y sensado (BOM $16,873.03 MXN); caracterización de buses UART/I2C/SPI/1-Wire, RTT y MQTT.</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Electrónica · Software y Telemetría</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Octubre</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Manufactura Mecánica y CAD</strong></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Preparación de perfiles de aluminio (5–8 oct), corte láser de acero CNC (9 oct), ensamble de chasis y asiento (12 oct), montaje de volante/soportes (21 oct), modelo Simulink y CAD del gabinete (28 oct).</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Manufactura Estructural · CAD/CNC 3D · Electrónica</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Noviembre</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>Gabinete CNC, PID y Validación</strong></td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Fresado CNC de las 4 PCBs (principal, 2× KBPC-5010/C1, auxiliar 12 V) e impresión 3D (2–6 nov); corte láser acrílico y cableado GX-16/XT60 (10–11 nov); control PID 1 kHz, pruebas continuas de 2 h (5–8 A, 0% mareo VR), encuesta N = 10 y pruebas con App ApexMotion (hallazgo H6).</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Todo el equipo (4 Líderes de Área)</td>
+      </tr>
+      <tr style="background: #fff5f7;">
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; font-weight: 700; color: #b00028;">Diciembre</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7; color: #b00028;"><strong>Cierre y Presentación Final</strong></td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7;">Publicación del portal técnico-comercial DELTA, corrida financiera (3 modelos de negocio), video oficial (~5 min) y presentación final con demostración en vivo en el LAM (Universidad Iberoamericana CDMX).</td>
+        <td style="padding: 0.6rem; border: 1px solid #f5c2c7;">Todo el equipo (4 Líderes de Área)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+---
+
 ## Explora la Documentación Completa del Proyecto
 
 El diseño mecánico de partida toma como referencia el trabajo de Lluís Castella Delgado (2025), adaptado y evolucionado por el equipo DELTA. Explora cada sección técnica y comercial del proyecto:
