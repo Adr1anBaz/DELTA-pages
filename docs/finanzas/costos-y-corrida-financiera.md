@@ -591,4 +591,121 @@ Para demostrar la competitividad de **DELTA 2DOF Pro (Edición Fórmula 4)** fre
   </table>
 </div>
 
+---
+
+## 7. Consumo Eléctrico y Costo Operativo Mensual con CFE (México)
+
+Con base en las mediciones experimentales obtenidas en las pruebas continuas de 2 horas (**5 – 8 A pico por motor a 24 V DC**), se calcula la demanda eléctrica real de una estación **DELTA 2DOF Pro** operando en México bajo tarifas vigentes de la **Comisión Federal de Electricidad (CFE)**.
+
+### 7.1. Desglose de Potencia Real por Estación (1 Simulador Completo)
+
+<div style="overflow-x: auto; margin: 1rem 0 1.4rem 0;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.88rem;">
+    <thead>
+      <tr style="background: #1e293b; color: #ffffff;">
+        <th style="padding: 0.6rem; text-align: left; border: 1px solid #0f172a;">Subsistema</th>
+        <th style="padding: 0.6rem; text-align: left; border: 1px solid #0f172a;">Base de Cálculo Real</th>
+        <th style="padding: 0.6rem; text-align: right; border: 1px solid #0f172a;">Potencia Promedio (AC)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Actuadores 2DOF + Fuentes 24 V / 30 A</strong></td>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;">2 motores × 24 V × 6.0 A prom. (picos 8 A) ÷ 85% eficiencia</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">~339 W</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Gabinete de Control y Etapa 12 V</strong></td>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;">ESP32, 2× ventiladores 12 V, 2× tiras LED WS2815 y relé</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">~35 W</td>
+      </tr>
+      <tr style="background: #f1f5f9;">
+        <td style="padding: 0.6rem; border: 1px solid #cbd5e1; font-weight: 700;">Subtotal Plataforma 2DOF + Gabinete (sin PC)</td>
+        <td style="padding: 0.6rem; border: 1px solid #cbd5e1; font-size: 0.82rem; color: #475569;">Equivalente a <strong>0.38 kWh por hora de uso</strong></td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #cbd5e1; font-weight: 800;">~374 W (0.38 kW)</td>
+      </tr>
+      <tr>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Periféricos Direct Drive y Realidad Virtual</strong></td>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;">MOZA Racing Direct Drive (~60 W) + Meta Quest 3 (~15 W)</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">~75 W</td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Estación PC Gamer VR-Ready</strong></td>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;">GPU RTX + CPU ejecutando Assetto Corsa + VR continuo</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">~350 W</td>
+      </tr>
+      <tr style="background: #fff0f2; color: #b00028;">
+        <td style="padding: 0.65rem; border: 1px solid #f5c2c7; font-weight: 800;">TOTAL ESTACIÓN COMPLETA OPERATIVA</td>
+        <td style="padding: 0.65rem; border: 1px solid #f5c2c7; font-size: 0.82rem;"><strong>0.80 kWh por hora de práctica</strong> (~$3.60 MXN/h comercial CFE)</td>
+        <td style="padding: 0.65rem; text-align: right; border: 1px solid #f5c2c7; font-weight: 800;">~799 W (0.80 kW)</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+### 7.2. Proyección de Consumo y Costo Mensual CFE por Escenario de Práctica
+
+Se consideran dos tarifas de referencia de **CFE en México (CDMX, IVA incluido)**:
+- **Tarifa Doméstica 1 (uso residencial / hogar):** promedio referencial **$1.50 MXN / kWh** *(nota: en tarifa DAC sin subsidio el costo asciende a ~$6.50 MXN / kWh)*.
+- **Tarifa Comercial PDBT (academias, escuderías y locales comerciales):** referencia **$4.50 MXN / kWh**.
+
+<div style="overflow-x: auto; margin: 1rem 0 1.4rem 0;">
+  <table style="width: 100%; border-collapse: collapse; font-size: 0.86rem;">
+    <thead>
+      <tr style="background: #E00034; color: #ffffff;">
+        <th style="padding: 0.6rem; text-align: left; border: 1px solid #b00028;">Escenario de Práctica / Operación</th>
+        <th style="padding: 0.6rem; text-align: center; border: 1px solid #b00028;">Uso Mensual</th>
+        <th style="padding: 0.6rem; text-align: right; border: 1px solid #b00028;">Solo 2DOF<br/><small>(0.38 kW)</small></th>
+        <th style="padding: 0.6rem; text-align: right; border: 1px solid #b00028;">Estación Total<br/><small>(0.80 kW)</small></th>
+        <th style="padding: 0.6rem; text-align: right; border: 1px solid #b00028;">Costo CFE Doméstica<br/><small>($1.50/kWh)</small></th>
+        <th style="padding: 0.6rem; text-align: right; border: 1px solid #b00028;">Costo CFE Comercial<br/><small>PDBT ($4.50/kWh)</small></th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Piloto particular (práctica ligera)</strong><br/><span style="font-size: 0.78rem; color: #64748b;"><em>2 h/día · 20 días al mes</em></span></td>
+        <td style="padding: 0.55rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">40 h / mes</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">15.2 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">32.0 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">$48.00 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($2.40 USD)</span></td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$144.00 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($7.20 USD)</span></td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Entrenamiento F4 (Academia / Escudería)</strong><br/><span style="font-size: 0.78rem; color: #64748b;"><em>4 h/día · 26 días al mes</em></span></td>
+        <td style="padding: 0.55rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">104 h / mes</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">39.5 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">83.2 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">$124.80 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($6.24 USD)</span></td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$374.40 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($18.72 USD)</span></td>
+      </tr>
+      <tr>
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Uso comercial intensivo (1 cabina)</strong><br/><span style="font-size: 0.78rem; color: #64748b;"><em>8 h/día · 26 días al mes</em></span></td>
+        <td style="padding: 0.55rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">208 h / mes</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">79.0 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">166.4 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">$249.60 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($12.48 USD)</span></td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$748.80 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($37.44 USD)</span></td>
+      </tr>
+      <tr style="background: #f8fafc;">
+        <td style="padding: 0.55rem; border: 1px solid #e2e8f0;"><strong>Mes completo continuo (1 cabina)</strong><br/><span style="font-size: 0.78rem; color: #64748b;"><em>10 h/día · 30 días al mes</em></span></td>
+        <td style="padding: 0.55rem; text-align: center; border: 1px solid #e2e8f0; font-weight: 700;">300 h / mes</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">114.0 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">240.0 kWh</td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0;">$360.00 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($18.00 USD)</span></td>
+        <td style="padding: 0.55rem; text-align: right; border: 1px solid #e2e8f0; font-weight: 700;">$1,080.00 MXN<br/><span style="font-size: 0.76rem; color: #64748b;">($54.00 USD)</span></td>
+      </tr>
+      <tr style="background: #f0fff4; color: #166534;">
+        <td style="padding: 0.6rem; border: 1px solid #bbf7d0;"><strong>Local Comercial (20 cabinas · 35% ocup.)</strong><br/><span style="font-size: 0.78rem; color: #15803d;"><em>Modelo de Negocio 1 · 1,820 h vendidas/mes</em></span></td>
+        <td style="padding: 0.6rem; text-align: center; border: 1px solid #bbf7d0; font-weight: 800;">1,820 h / mes</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #bbf7d0; font-weight: 700;">691.6 kWh</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #bbf7d0; font-weight: 800;">1,456.0 kWh</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #bbf7d0;">N/A (Comercial)</td>
+        <td style="padding: 0.6rem; text-align: right; border: 1px solid #bbf7d0; font-weight: 800;">$6,552.00 MXN<br/><span style="font-size: 0.76rem;">($327.60 USD)</span></td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+> **Conclusión de eficiencia operativa:** Operar una estación completa de simulación DELTA 2DOF F4 cuesta apenas **$3.60 MXN por hora** en tarifa comercial CFE PDBT (**$1.71 MXN/hora** si se contabiliza únicamente la plataforma 2DOF sin PC). Incluso operando **un mes entero de forma intensiva (208–300 horas/mes)**, el recibo eléctrico es de apenas **$749 a $1,080 MXN/mes**, representando menos del **1%** frente a los ingresos de operación o al costo de una sola jornada real en autódromo.
+
 </div>

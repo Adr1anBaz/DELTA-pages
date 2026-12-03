@@ -107,7 +107,7 @@ Los ensayos con carga real permitieron validar tanto el dimensionamiento mecáni
 | Corriente real por motor | **5 – 8 A pico** | Fuentes: **30 A c/u** · Drivers: **43 A pico** | Opera al **17%–27%** de la fuente (**factor de seguridad > 3.75×**) |
 | Geometría cinemática | **Manivela + barra roscada M10** | Rótulas M10 + transmisión NMRV040 | Tiempos de respuesta rápidos y reacción realista al frenado |
 
-> **Validación de la selección de actuadores:** El hecho de que los motores demanden picos de solo **5 a 8 A** moviendo un conjunto piloto+chasis de **110–120 kg** demuestra que el **balanceo de masas sobre la junta universal 2DOF** y la **relación 40:1 de los reductores NMRV040** fueron dimensionados correctamente: los motores solo vencen el momento de inercia y el desbalanceo dinámico sin trabajar forzados ni sobrecalentarse.
+> **Validación de la selección de actuadores:** El hecho de que los motores demanden picos de solo **5 a 8 A** moviendo un conjunto piloto+chasis de **110–120 kg** demuestra que el **balanceo de masas sobre la junta universal 2DOF** y la **relación 40:1 de los reductores NMRV040** fueron dimensionados correctamente: los motores solo vencen el momento de inercia y el desbalanceo dinámico sin trabajar forzados ni sobrecalentarse. Traducido a consumo de red AC, la plataforma 2DOF demanda apenas **~0.38 kW** (**~0.80 kW** incluyendo PC VR, volante MOZA y Meta Quest 3), equivalente a **~$3.60 MXN por hora de práctica** en tarifa comercial CFE PDBT (ver desglose mensual completo en [Costos y Corrida Financiera]({{ '/costos-cotizacion/#7-consumo-eléctrico-y-costo-operativo-mensual-con-cfe-méxico' | relative_url }})).
 
 ### Visualización Comparativa de Márgenes de Ingeniería (Pruebas de Simulación)
 

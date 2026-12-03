@@ -215,10 +215,14 @@ permalink: /
         <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Espacio libre mínimo <strong>2.2 m × 1.6 m</strong> · Contacto polarizado <strong>120 V AC / 20 A</strong> con tierra física</td>
       </tr>
       <tr>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Consumo Eléctrico y Costo CFE</td>
+        <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>~0.38 kW</strong> solo plataforma 2DOF · <strong>~0.80 kW</strong> estación completa (PC VR + MOZA + Quest 3) → aprox. <strong>$3.60 MXN/hora</strong> (~$374–$749 MXN/mes en tarifa comercial CFE PDBT)</td>
+      </tr>
+      <tr style="background: #f8fafc;">
         <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Seguridad Eléctrica y Operativa</td>
         <td style="padding: 0.6rem; border: 1px solid #e2e8f0;">Paro de emergencia físico (E-Stop) + paro remoto por software + <strong>No-Break / UPS 1500 VA</strong> + 2× PCBs de protección KBPC-5010/C1 + aislamiento USB ADuM3160</td>
       </tr>
-      <tr style="background: #f8fafc;">
+      <tr>
         <td style="padding: 0.6rem; border: 1px solid #e2e8f0; font-weight: 700;">Garantía y Soporte Local</td>
         <td style="padding: 0.6rem; border: 1px solid #e2e8f0;"><strong>12 meses</strong> en estructura, gabinete y PCBs · Soporte técnico directo en CDMX por los 4 líderes de ingeniería</td>
       </tr>
